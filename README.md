@@ -24,7 +24,7 @@ styles.css                      single stylesheet, no build step
 sitemap.xml · robots.txt · .nojekyll
 ```
 
-No build step, no JavaScript, no cookies, no analytics. Edit the HTML and push.
+No build step, no framework, no cookies. One 2 KB cookie-free page counter (GoatCounter) runs in the browser and nothing else does. Edit the HTML and push.
 
 ## Swapping in affiliate codes
 
