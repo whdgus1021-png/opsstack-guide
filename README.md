@@ -53,24 +53,25 @@ Rules that must hold after a swap:
 - keep the disclosure block at the top of each article (`affiliate-disclosure.html` is linked from it);
 - never change the order of a comparison to favour a paying vendor.
 
-## Our own products (since 30 Nov 2026)
+## Our own products (since 30 Nov 2026; Gumroad added 1 Dec 2026)
 
-Two products of ours are sold on Whop and are **not** affiliate links — no `data-aff`, no `rel="sponsored"`, because we are the seller:
+Two products of ours are sold on **Whop** and **Gumroad** and are **not** affiliate links — no `data-aff`, no `rel="sponsored"`, because we are the seller:
 
-| product | price | URL |
-| --- | --- | --- |
-| AI Automation ROI & Ops Cost Calculator Pack (single user) | $49 | `https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/` |
-| AI Automation ROI & Ops Cost Team Pack (unlimited internal users) | $99 | `https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/` |
+| product | price | Whop URL | Gumroad URL |
+| --- | --- | --- | --- |
+| AI Automation ROI & Ops Cost Calculator Pack (single user) | $49 | `https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/` | `https://whdgus7.gumroad.com/l/ai-automation-roi-calculator` |
+| AI Automation ROI & Ops Cost Team Pack (unlimited internal users) | $99 | `https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/` | `https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack` |
 
 Where they appear:
-- `index.html#tools` — the two-card section, linked from the header nav ("Tools") and the footer of every page;
-- each article — one `.callout.good` block placed immediately **before** the closing price note (`<p class="tnote" style="margin-top:2.5em">`), labelled "Our own tool · bought directly, not an affiliate link";
+- `index.html#tools` — the two-card section, linked from the header nav ("Tools") and the footer of every page, with a "Prefer Gumroad?" line carrying both Gumroad links;
+- each article — one `.callout.good` block placed immediately **before** the closing price note (`<p class="tnote" style="margin-top:2.5em">`), labelled "Our own tool · bought directly, not an affiliate link"; the block names the Whop link first and then the two Gumroad links;
 - `affiliate-disclosure.html#ours` and `about.html` state the same in prose.
 
 Rules for the weekly loop:
 - Every **new** article carries the same block, with the first sentence reworded to the article's own cost argument. Copy it from the newest article rather than inventing a new block.
+- The block always names **both stores** (Whop and Gumroad) for both packs; a new article never carries Whop only.
 - Never put our products inside a comparison table, never reorder a table because of them, and never let a product link replace a vendor affiliate link.
-- Prices and product names above are the source of truth; if Whop's page shows a different price, fix this table and every block in the same commit.
+- Prices and product names above are the source of truth; if either store shows a different price, fix this table and every block in the same commit.
 
 ## Adding an article (weekly loop)
 
