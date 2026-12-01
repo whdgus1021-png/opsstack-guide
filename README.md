@@ -9,6 +9,7 @@ Published with GitHub Pages at `https://whdgus1021-png.github.io/opsstack-guide/
 index.html                      home + methodology
 make-vs-zapier-vs-n8n.html      flagship comparison
 zapier-alternatives-task-limits.html
+zapier-pricing-explained.html        all 17 task tiers, cost per 1,000, action rates
 n8n-self-host-vs-cloud.html
 hubspot-starter-vs-free-crm.html
 client-reporting-automation.html
