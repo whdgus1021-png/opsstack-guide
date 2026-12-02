@@ -309,7 +309,7 @@ input[type="number"]:focus, select:focus { outline: 2px solid var(--accent); out
 
 .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 10px; margin-bottom: 18px; }
 .stat { background: #f6f3ec; border: 1px solid var(--rule); border-radius: 9px; padding: 11px 13px; }
-.stat .k { display: block; font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+.stat .k { display: block; font-size: .63rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stat .v { font-size: 1.32rem; font-weight: 650; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
 .stat .sub { display: block; font-size: .74rem; color: var(--muted); margin-top: 2px; }
 .stat.good { background: var(--good-soft); border-color: #c9e3d4; }
