@@ -273,7 +273,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .subscribe-form iframe {
   display: block;
   width: 100%;
-  min-height: 430px;
+  min-height: 376px;
   border: 0;
   background: #fff;
   border-radius: var(--radius);
