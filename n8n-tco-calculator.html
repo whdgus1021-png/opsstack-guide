@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>n8n self-hosted vs Cloud TCO calculator — break-even in minutes a month</title>
+<meta name="description" content="Price a self-hosted n8n against n8n Cloud properly: server, backups, setup and the upkeep hours nobody invoices. The result is the break-even in minutes of maintenance a month, not a slogan.">
+<link rel="canonical" href="https://whdgus1021-png.github.io/opsstack-guide/n8n-tco-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="n8n self-hosted vs Cloud TCO calculator">
+<meta property="og:description" content="The server is the cheap part. This calculator prices the hours, then tells you how many minutes of upkeep self-hosting can afford.">
+<meta property="og:url" content="https://whdgus1021-png.github.io/opsstack-guide/n8n-tco-calculator.html">
+<link rel="stylesheet" href="styles.css?v=20261203a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "n8n self-hosted vs Cloud TCO calculator",
+      "url": "https://whdgus1021-png.github.io/opsstack-guide/n8n-tco-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any browser",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Compares a self-hosted n8n (server, backups, setup and maintenance hours) with n8n Cloud at a given monthly execution volume, and reports the break-even upkeep in minutes per month.",
+      "publisher": { "@type": "Organization", "name": "OpsStack Guide" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "OpsStack Guide", "item": "https://whdgus1021-png.github.io/opsstack-guide/" },
+        { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://whdgus1021-png.github.io/opsstack-guide/#calculators" },
+        { "@type": "ListItem", "position": 3, "name": "n8n TCO calculator", "item": "https://whdgus1021-png.github.io/opsstack-guide/n8n-tco-calculator.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much maintenance does a self-hosted n8n really need?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Plan on one to three hours a month for a single-instance setup: n8n asks to be updated at least monthly, the database needs backups you have actually restored once, and certificates and disk need checking. The month something breaks costs more. Above 50,000 executions a month queue mode adds Postgres and Redis to maintain." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the break-even upkeep against n8n Cloud Pro?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It depends on your hourly value and what the server costs. With a $12 DigitalOcean droplet and its 20% backup charge, the cash line is about $14.40 a month against Cloud Pro at roughly $54: at $65 an hour, self-hosting can absorb about 37 minutes of maintenance a month before Cloud is cheaper. Move the hourly value above $100 and that window closes." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an agency host n8n for its clients?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The Community Edition is licensed under the Sustainable Use License for your own internal business purposes. Running it as a service you sell or host on behalf of clients sits outside that grant and needs a commercial agreement with n8n. Hosting your own agency's workflows is internal use." }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the calculator leave out of the self-hosted bill?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Egress traffic, backup storage once the database grows, a staging copy, monitoring, the cost of an outage nobody noticed, and the hour spent rebuilding an instance whose encryption key was not backed up. It also excludes VAT, which Hetzner and DigitalOcean add depending on your billing country." }
+        },
+        {
+          "@type": "Question",
+          "name": "When is self-hosting the right answer even if it costs more?",
+          "acceptedAnswer": { "@type": "Answer", "text": "When you need something Cloud does not sell at this price: custom nodes, bash and Python steps, credentials that must not leave your infrastructure, an execution ceiling above 50,000 without an Enterprise contract, or a data-residency requirement from a client. Those are reasons to pay more, not reasons to pretend the server is free." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script data-goatcounter="https://opsstackguide.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">OpsStack<span>Guide</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#reviews">Reviews</a>
+      <a href="index.html#calculators">Calculators</a>
+      <a href="index.html#tools">Tools</a>
+      <a href="index.html#method">How we check</a>
+      <a href="index.html#subscribe">Subscribe</a>
+      <a href="about.html">About</a>
+      <a href="affiliate-disclosure.html">Disclosure</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="article-head">
+    <div class="wrap">
+      <p class="eyebrow">Free calculator · n8n hosting</p>
+      <h1>n8n self-hosted vs Cloud, priced with the hours in it</h1>
+      <p class="dek">Every comparison stops at €5.49 against €50 and calls self-hosting cheap. This one adds backups, the setup you only pay once, and the upkeep you pay every month — then turns the answer into minutes of maintenance you can afford.</p>
+      <div class="article-meta">
+        <span class="pill check">Prices checked 2 Dec 2026</span>
+        <span>Free · runs in your browser</span>
+        <span>No sign-up</span>
+      </div>
+      <p class="disclosure">Some links on this site are affiliate links; the calculator is not one and stays free. <a href="affiliate-disclosure.html">How we handle this</a>.</p>
+    </div>
+  </div>
+
+  <div class="wrap layout">
+    <article>
+
+      <div class="verdict">
+        <h3 style="margin-top:0">The short answer</h3>
+        <p>At 10,000 executions a month, a $12 droplet plus backups costs <strong>$14.40 in cash</strong> and Cloud Pro about <strong>$54</strong>. The $40 gap is the whole case for self-hosting — and at $65 an hour it disappears after <strong>37 minutes of maintenance a month</strong>.</p>
+        <p>Which means the question is not "is the server cheaper". It is "will this instance cost me less than half an hour a month, every month, including the bad one". If the answer is no, buy Cloud, unless you need something Cloud does not sell.</p>
+      </div>
+
+      <div class="calc" id="calc">
+        <div class="calc-head">
+          <h2>Your two bills</h2>
+          <p>Change the server and the hours; the cloud side follows your execution volume.</p>
+        </div>
+        <div class="calc-grid">
+          <form id="tcoForm" onsubmit="return false" aria-label="n8n TCO calculator inputs">
+            <div class="field">
+              <div class="label-row"><label for="execs">Executions a month</label><span class="val" id="execsVal">10,000</span></div>
+              <input type="range" id="execs" min="500" max="200000" step="500" value="10000" aria-describedby="execsHint">
+              <span class="hint" id="execsHint">One execution is one complete run, however many nodes. A workflow polling every 5 minutes burns about 8,600 a month.</span>
+            </div>
+            <div class="field">
+              <label for="server">Server</label>
+              <select id="server">
+                <option value="5.49">Hetzner CX22 — €5.49/mo</option>
+                <option value="6.64">Hetzner CX23, 2 vCPU / 4 GB — €6.64/mo</option>
+                <option value="12" selected>DigitalOcean 2 GB / 1 vCPU — $12/mo</option>
+                <option value="24">DigitalOcean 4 GB / 2 vCPU — $24/mo</option>
+                <option value="custom">Another provider — use the field below</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="custom">Your server, if not listed</label>
+              <div class="inline-num"><input type="number" id="custom" min="0" max="2000" step="1" value="12"><span class="unit">$ / month</span></div>
+              <span class="hint">Hetzner is priced in euro; the rate below converts it. Excludes VAT.</span>
+            </div>
+            <div class="field">
+              <div class="label-row"><label for="backups">Backups (about 20% of the server)</label><span class="val"><input type="checkbox" id="backups" checked style="width:18px;height:18px;vertical-align:-3px"></span></div>
+              <span class="hint">Both Hetzner and DigitalOcean bill snapshots/backups at roughly 20% of the server price. Keep it on: an instance without a restore is a demo.</span>
+            </div>
+            <div class="field">
+              <div class="label-row"><label for="hours">Upkeep hours a month</label><span class="val" id="hoursVal">2</span></div>
+              <input type="range" id="hours" min="0" max="20" step="0.5" value="2" aria-describedby="hoursHint">
+              <span class="hint" id="hoursHint">Updates, backups, certificate and disk checks, and the hour something breaks. 1–3 hours is the honest range for one instance.</span>
+            </div>
+            <div class="field">
+              <label for="rate">What an hour of your time is worth</label>
+              <div class="inline-num"><input type="number" id="rate" min="10" max="500" step="5" value="65"><span class="unit">$ / hour</span></div>
+            </div>
+            <div class="field">
+              <label for="setup">Setup hours, one-time</label>
+              <div class="inline-num"><input type="number" id="setup" min="0" max="200" step="1" value="6"><span class="unit">hours</span></div>
+              <span class="hint">Docker, database, nginx or Caddy, TLS, the first workflow and its credentials. Amortised over the first 12 months.</span>
+            </div>
+            <div class="field">
+              <label for="fx">€ → $ rate</label>
+              <div class="inline-num"><input type="number" id="fx" min="0.8" max="1.6" step="0.01" value="1.08"><span class="unit">1 € = 1.08 $</span></div>
+            </div>
+          </form>
+
+          <div>
+            <div class="stat-row" id="stats" aria-live="polite"></div>
+            <div class="table-scroll">
+              <table>
+                <caption id="caption">Monthly, at your inputs</caption>
+                <thead>
+                  <tr><th>Line</th><th class="num">Self-hosted</th><th class="num">n8n Cloud</th></tr>
+                </thead>
+                <tbody id="rows"></tbody>
+              </table>
+            </div>
+            <div class="calc-warn" id="warn" aria-live="polite"></div>
+            <ul class="why-list" id="why" aria-live="polite"></ul>
+            <div class="calc-foot">
+              <p>Server prices exclude VAT. Upkeep hours are your estimate, not a measurement — that is the number this decision turns on.</p>
+              <button type="button" class="copy" id="copyBtn">Copy this as text</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 id="cash">The part that is actually cheap</h2>
+      <p>The server really is the small line. Two providers cover almost every agency instance, and both add about 20% for backups:</p>
+      <div class="table-scroll">
+        <table>
+          <caption>Read 2 December 2026, excluding VAT</caption>
+          <thead><tr><th>Provider</th><th class="num">Server</th><th class="num">Backups</th><th class="num">Cash a month</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Hetzner CX22</td><td class="num">€5.49</td><td class="num">€1.10</td><td class="num">€6.59</td><td>The cheapest tier most small instances use</td></tr>
+            <tr><td>Hetzner CX23</td><td class="num">€6.64</td><td class="num">€1.33</td><td class="num">€7.97</td><td>2 vCPU, 4 GB — room for a bigger database</td></tr>
+            <tr><td>DigitalOcean 2 GB</td><td class="num">$12</td><td class="num">$2.40</td><td class="num">$14.40</td><td>The common default in n8n tutorials</td></tr>
+            <tr><td>DigitalOcean 4 GB</td><td class="num">$24</td><td class="num">$4.80</td><td class="num">$28.80</td><td>When workflows page through large files</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Against Cloud Starter at €20 or Pro at €50, that looks unbeatable — and on cash alone, it is. What the table cannot show is that a server is not a product. It is a small production system you now operate: something to update, something to back up, something that stops at 2 a.m. and something whose TLS certificate expires quietly.</p>
+
+      <h2 id="hours">The part that is not</h2>
+      <p>n8n asks to be updated at least monthly. Add a backup you have restored at least once, a database that grows, disk and memory checks, and the ordinary hour when a credential stops working. One to three hours a month is a fair range for a single instance, and it does not go down over time.</p>
+      <p>Price that at what the hour would otherwise earn. At $65 an hour, two hours is $130 a month against a $40 gap to Cloud Pro. The arithmetic does not bend: self-hosting is a $1,560-a-year decision to save about $475 of subscription — unless the things the subscription does not do are what you actually need.</p>
+
+      <h2 id="breakeven">The break-even, in minutes</h2>
+      <p>Restating the same sum as a question you can answer in a week rather than a year:</p>
+      <blockquote>Self-hosting is cheaper while the upkeep costs less than the gap between the two bills. Break-even minutes a month = (Cloud price − server cash) ÷ your hourly value × 60.</blockquote>
+      <div class="table-scroll">
+        <table>
+          <caption>Against Cloud Pro, on a $12 droplet with backups ($14.40 cash)</caption>
+          <thead><tr><th>Your hourly value</th><th class="num">Break-even upkeep</th><th>Reads as</th></tr></thead>
+          <tbody>
+            <tr><td>$30</td><td class="num">79 min</td><td>A junior spending an hour and a bit a month is still ahead</td></tr>
+            <tr><td>$65</td><td class="num">37 min</td><td>Half an hour a month, forever — including the bad month</td></tr>
+            <tr><td>$100</td><td class="num">24 min</td><td>Only viable if nothing ever goes wrong</td></tr>
+            <tr><td>$150</td><td class="num">16 min</td><td>Buy Cloud and stop negotiating with yourself</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Above 50,000 executions a month the comparison changes shape, because Cloud Pro's self-serve ceiling is 50,000 and the next tier is $144 a month or an Enterprise quote. That is the one volume where self-hosting starts to win on cash as well as control — and it is also where maintenance grows, because queue mode adds Postgres and Redis to look after.</p>
+
+      <h2 id="licence">The licence line an agency must not cross</h2>
+      <p>Self-hosted n8n is not open source in the usual sense. The Sustainable Use License grants use for your own <em>internal business purposes</em>. Running the Community Edition as something you sell, or hosting it on behalf of clients as a service, is outside that grant and needs a commercial agreement with n8n.</p>
+      <p>For an agency this usually means: your own workflows, your own client automations under your own account — internal use. A product where every client gets an n8n instance you operate for them — a conversation with n8n first. Our <a href="n8n-self-host-vs-cloud.html">full n8n comparison</a> covers the licence text and the plan limits in more detail.</p>
+
+      <h2 id="notincluded">What this calculator leaves out</h2>
+      <ul>
+        <li><strong>Egress and storage.</strong> Small at these volumes, not zero once execution data and files accumulate.</li>
+        <li><strong>A staging copy.</strong> Testing a workflow change against production data usually needs a second instance, and nobody costs the second instance.</li>
+        <li><strong>Downtime.</strong> An unnoticed three-day outage that silently stopped a client report costs more than a year of subscription.</li>
+        <li><strong>The lost encryption key.</strong> Credentials are encrypted with the instance key. Rebuild without it and every connection is authorised again. It is not money; it is an afternoon.</li>
+        <li><strong>VAT.</strong> Hetzner and DigitalOcean add it depending on your billing country.</li>
+      </ul>
+
+      <h2 id="when">When to self-host anyway</h2>
+      <p>This is not an argument against self-hosting. It is an argument for doing it for the right reason, because the cost is real and the reason should be worth it:</p>
+      <ul>
+        <li><strong>Custom nodes, bash and Python steps.</strong> Cloud will not run them.</li>
+        <li><strong>Credentials that cannot leave your infrastructure</strong> — a client contract usually says so in writing.</li>
+        <li><strong>More than 50,000 executions without an Enterprise contract</strong>, where Cloud's self-serve grid ends.</li>
+        <li><strong>Data residency</strong>: a server in a country you choose, rather than the region the vendor offers.</li>
+      </ul>
+
+      <h2 id="next">Put your own numbers on the decision</h2>
+      <p>A hosting decision is one line of a bigger model: what the automation returns, what the platform costs, and what the build consumed. Our workbook is that model with the formulas visible, so a partner can audit the assumption instead of trusting the total.</p>
+
+      <div class="callout good">
+        <span class="label">Our own tool &middot; bought directly, not an affiliate link</span>
+        <p><strong>AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</strong> — ten sheets, 394 live formulas: net monthly benefit, payback month, 12-month return, break-even adoption and a sensitivity grid. The <strong>Team Pack ($99)</strong> adds five pre-modelled business cases, a business case template and unlimited internal users. On <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/">Whop</a> or <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-calculator">Gumroad</a>; the Team Pack is <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/">here on Whop</a> and <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack">here on Gumroad</a>. A planning model, not accounting advice.</p>
+      </div>
+
+      <div class="cta-row">
+        <a class="cta" href="automation-cost-calculator.html">Make vs Zapier vs n8n cost &rarr;</a>
+        <a class="cta" href="n8n-self-host-vs-cloud.html">The full n8n comparison</a>
+        <a class="cta" href="automation-roi-calculator.html">What the automation is worth</a>
+      </div>
+
+      <h2 id="faq">Questions this calculator gets</h2>
+      <h3>How many hours a month does self-hosting really take?</h3>
+      <p>One to three for a single instance, and more once queue mode is on. The lower end assumes nothing breaks, which is a monthly assumption rather than a yearly one. Set the slider to 1 and then to 3: the decision usually flips between them, and that is the point.</p>
+      <h3>Isn't Cloud expensive at high volume?</h3>
+      <p>Yes, above 50,000 executions: there is no self-serve plan, so the choice is a $144 tier, an Enterprise quote, or your own server. That is the volume where self-hosting genuinely wins on cash — and where you will also be maintaining Postgres and Redis.</p>
+      <h3>What about Cloud Starter at €20?</h3>
+      <p>Starter's 2,500 executions and five-minute execution cap rarely fit an agency's production work, and its cash line is close to the server's once backups are counted. Against Starter, self-hosting has almost no financial room at all.</p>
+      <h3>Can I host n8n for my clients?</h3>
+      <p>Not under the Community licence as a service you sell. Internal business purposes covers your own agency's workflows; operating instances on behalf of clients needs a commercial agreement with n8n. Read the licence text before designing a product on it.</p>
+      <h3>Does this include the AI model costs?</h3>
+      <p>No. Whether you run Cloud or your own server, model API calls are billed by OpenAI, Anthropic or whoever you use, outside both bills.</p>
+
+      <p class="tnote" style="margin-top:2.5em">Prices from n8n.io/pricing (annual billing: Starter €20, Pro €50; the 50,000-execution tier at $144 monthly), hetzner.com/cloud and digitalocean.com/pricing, all read 2 December 2026. Backup pricing at 20% of the server is how both providers bill it. Licence terms as published by n8n; read the current text before relying on it commercially.</p>
+
+    </article>
+
+    <aside class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#calc">Your two bills</a></li>
+        <li><a href="#cash">The cheap part</a></li>
+        <li><a href="#hours">The expensive part</a></li>
+        <li><a href="#breakeven">Break-even in minutes</a></li>
+        <li><a href="#licence">The licence line</a></li>
+        <li><a href="#notincluded">What it leaves out</a></li>
+        <li><a href="#when">When to self-host</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </aside>
+  </div>
+
+  <section class="subscribe" id="subscribe">
+    <div class="wrap">
+      <div class="subscribe-copy">
+        <p class="eyebrow">The OpsStack Dispatch</p>
+        <h2>One email when a price actually moves</h2>
+        <p>New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.</p>
+        <p>No drip sequence, no daily nudges, no upsell funnel. One click unsubscribes.</p>
+      </div>
+      <div class="subscribe-form">
+        <script id="form-script-tag-26381607" src="https://whdgus1021.systeme.io/public/remote/page/473153063f3a59855b495f23e6f6d78383f70c5d.js"></script>
+        <p class="fine">Your address is stored with systeme.io, our email provider, and used for this list only. See the <a href="privacy.html">privacy page</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./">OpsStack<span>Guide</span></a>
+        <p style="max-width:340px;margin-top:12px">Independent comparisons of the automation and CRM tools small agencies run. Prices verified against vendor pages, dated in every article.</p>
+      </div>
+      <div>
+        <h2>Free calculators</h2>
+        <ul>
+          <li><a href="automation-cost-calculator.html">Make vs Zapier vs n8n cost</a></li>
+          <li><a href="automation-roi-calculator.html">Automation ROI for agencies</a></li>
+          <li><a href="n8n-tco-calculator.html">n8n self-host vs Cloud TCO</a></li>
+        </ul>
+        <h2 style="margin-top:18px">Reviews</h2>
+        <ul>
+          <li><a href="n8n-self-host-vs-cloud.html">n8n self-host vs cloud</a></li>
+          <li><a href="make-vs-zapier-vs-n8n.html">Make vs Zapier vs n8n</a></li>
+          <li><a href="zapier-alternatives-task-limits.html">Zapier alternatives</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="index.html#tools">Our ROI calculator pack</a></li>
+          <li><a href="about.html">About &amp; editorial policy</a></li>
+          <li><a href="affiliate-disclosure.html">Affiliate disclosure</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="https://github.com/whdgus1021-png/opsstack-guide/issues">Report a price change</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 OpsStack Guide. Cookie-free page counts only; the email form is served by systeme.io - see the <a href="privacy.html">privacy page</a>. Prices in USD unless noted, checked 2 December 2026.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var FX_DEFAULT = 1.08;
+  function $(id) { return document.getElementById(id); }
+  function val(id, f) { var v = parseFloat($(id).value); return isFinite(v) ? v : f; }
+  function usd(v) {
+    if (v === null || v === undefined) return "—";
+    var frac = Math.abs(v) < 100 ? 2 : 0;
+    return (v < 0 ? "-$" : "$") + Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: frac, maximumFractionDigits: frac });
+  }
+  function num(n, d) { return n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }); }
+
+  function cloudFor(execs, fx) {
+    if (execs <= 2500) return { name: "Cloud Starter (2,500 executions)", price: 20 * fx, note: "€20 annual · 5 concurrent · 5-minute run cap" };
+    if (execs <= 10000) return { name: "Cloud Pro (10,000 executions)", price: 50 * fx, note: "€50 annual · 20 concurrent · 40-minute runs" };
+    if (execs <= 50000) return { name: "Cloud Pro 50k executions", price: 144, note: "$144 monthly · 50 concurrent" };
+    return { name: "No self-serve plan above 50,000", price: null, note: "Enterprise quote, or the server you are pricing" };
+  }
+
+  function build() {
+    var fx = val("fx", FX_DEFAULT); if (fx <= 0) fx = FX_DEFAULT;
+    var execs = parseInt($("execs").value, 10);
+    var sel = $("server").value;
+    var isEuro = sel !== "custom" && parseFloat(sel) < 10;
+    var serverUSD = sel === "custom" ? val("custom", 12) : (isEuro ? parseFloat(sel) * fx : parseFloat(sel));
+    var backup = $("backups").checked ? serverUSD * 0.20 : 0;
+    var cash = serverUSD + backup;
+    var hours = val("hours", 2);
+    var rate = val("rate", 65);
+    var setup = val("setup", 6);
+    var upkeepCost = hours * rate;
+    var setupAmort = setup * rate / 12;
+    var selfTotal = cash + upkeepCost + setupAmort;
+
+    var cloud = cloudFor(execs, fx);
+
+    $("rows").innerHTML =
+      '<tr><td>Server' + (isEuro ? " (€ → $)" : "") + '</td><td class="num">' + usd(serverUSD) + '</td><td class="num">—</td></tr>' +
+      '<tr><td>Backups</td><td class="num">' + usd(backup) + '</td><td class="num">included</td></tr>' +
+      '<tr><td>Upkeep, ' + num(hours, 1) + ' h × ' + usd(rate) + '</td><td class="num">' + usd(upkeepCost) + '</td><td class="num">included</td></tr>' +
+      '<tr><td>Setup, ' + num(setup, 0) + ' h over 12 months</td><td class="num">' + usd(setupAmort) + '</td><td class="num">—</td></tr>' +
+      '<tr><td><strong>Total a month</strong></td><td class="num"><strong>' + usd(selfTotal) + '</strong></td><td class="num"><strong>' + usd(cloud.price) + '</strong></td></tr>' +
+      '<tr><td>Cash only, no time</td><td class="num">' + usd(cash) + '</td><td class="num">' + usd(cloud.price) + '</td></tr>' +
+      '<tr><td>24 months</td><td class="num">' + usd((cash + upkeepCost) * 24 + setup * rate) + '</td><td class="num">' + usd(cloud.price === null ? null : cloud.price * 24) + '</td></tr>';
+
+    $("caption").textContent = num(execs, 0) + " executions a month · " + cloud.name;
+
+    var breakMinutes = (cloud.price !== null && rate > 0) ? (cloud.price - cash) / rate * 60 : null;
+    var cheaper = cloud.price === null ? "self" : (selfTotal <= cloud.price ? "self" : "cloud");
+
+    $("stats").innerHTML =
+      '<div class="stat"><span class="k">Server cash</span><span class="v">' + usd(cash) + '</span><span class="sub">a month, backups ' + ($("backups").checked ? "on" : "off") + '</span></div>' +
+      '<div class="stat"><span class="k">Upkeep</span><span class="v">' + usd(upkeepCost) + '</span><span class="sub">' + num(hours, 1) + ' h at ' + usd(rate) + '</span></div>' +
+      '<div class="stat"><span class="k">Cloud</span><span class="v">' + usd(cloud.price) + '</span><span class="sub">' + cloud.name.replace(/ \(.*/, "") + '</span></div>' +
+      '<div class="stat ' + (cheaper === "self" ? "good" : "bad") + '"><span class="k">Cheaper all-in</span><span class="v">' + (cheaper === "self" ? "Self-host" : "Cloud") + '</span><span class="sub">' + (cloud.price === null ? "no self-serve cloud plan" : "difference " + usd(Math.abs(selfTotal - cloud.price)) + "/mo") + '</span></div>' +
+      '<div class="stat"><span class="k">Break-even upkeep</span><span class="v">' + (breakMinutes === null ? "—" : (breakMinutes <= 0 ? "Already over" : num(breakMinutes, 0) + " min")) + '</span><span class="sub">a month vs Cloud</span></div>';
+
+    var w = [];
+    if (breakMinutes !== null && breakMinutes <= 0) w.push("At this server and hourly value, self-hosting is already more expensive than Cloud before any maintenance happens. The gap is " + usd(cash - cloud.price) + " a month.");
+    if (breakMinutes !== null && breakMinutes > 0 && breakMinutes < 60) w.push("Self-hosting only pays while upkeep stays under " + num(breakMinutes, 0) + " minutes a month — that includes the month something breaks.");
+    if (execs > 50000) w.push("Above 50,000 executions there is no self-serve n8n Cloud plan, so the cloud column is not a like-for-like price. That volume also means queue mode: Postgres and Redis on the same server.");
+    if (hours < 1) w.push("Under an hour a month of upkeep is optimistic: n8n itself asks to be updated at least monthly.");
+    if (sel === "custom" && !isFinite(parseFloat($("custom").value))) w.push("Enter what your server costs each month in the field above.");
+    $("warn").innerHTML = w.length ? w.map(function (t) { return "<div>• " + t + "</div>"; }).join("") : "";
+
+    $("why").innerHTML =
+      "<li><strong>Cash:</strong> server " + usd(serverUSD) + " + backups " + usd(backup) + " = " + usd(cash) + " a month.</li>" +
+      "<li><strong>Time:</strong> " + num(hours, 1) + " h × " + usd(rate) + " = " + usd(upkeepCost) + ", plus " + usd(setupAmort) + " of setup spread over a year.</li>" +
+      "<li><strong>Cloud:</strong> " + cloud.name + " at " + usd(cloud.price) + " — " + cloud.note + ".</li>" +
+      (breakMinutes !== null && breakMinutes > 0 ? "<li><strong>Break-even:</strong> (" + usd(cloud.price) + " − " + usd(cash) + ") ÷ " + usd(rate) + " × 60 = " + num(breakMinutes, 0) + " minutes of upkeep a month.</li>" : "");
+
+    $("copy").textContent = "Copy this as text";
+    $("copy").classList.remove("done");
+    $("copy").dataset.summary = "OpsStack Guide — n8n hosting estimate (2 Dec 2026)\n" +
+      num(execs, 0) + " executions/month · server " + usd(serverUSD) + " + backups " + usd(backup) + " = " + usd(cash) + " cash\n" +
+      "Upkeep " + num(hours, 1) + " h at " + usd(rate) + " = " + usd(upkeepCost) + "; setup " + num(setup, 0) + " h amortised = " + usd(setupAmort) + "\n" +
+      "Self-hosted all-in: " + usd(selfTotal) + "/mo vs " + cloud.name + ": " + usd(cloud.price) + "/mo\n" +
+      (breakMinutes !== null && breakMinutes > 0 ? "Break-even upkeep: " + num(breakMinutes, 0) + " min/month\n" : "") +
+      "Server prices exclude VAT. Estimates, not a quote.";
+  }
+
+  ["execs", "hours"].forEach(function (id) {
+    $(id).addEventListener("input", function () {
+      $(id + "Val").textContent = num(parseFloat($(id).value), id === "execs" ? 0 : 1);
+      build();
+    });
+  });
+  ["server", "custom", "rate", "setup", "fx"].forEach(function (id) { $(id).addEventListener("input", build); $(id).addEventListener("change", build); });
+  $("backups").addEventListener("change", build);
+
+  $("copy").addEventListener("click", function () {
+    var btn = $("copy"), text = btn.dataset.summary || "";
+    function done() { btn.textContent = "Copied"; btn.classList.add("done"); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { btn.textContent = "Press Ctrl+C"; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Copy failed"; }
+      document.body.removeChild(ta);
+    }
+  });
+
+  build();
+})();
+</script>
+
+</body>
+</html>

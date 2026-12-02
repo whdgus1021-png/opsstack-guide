@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automation ROI calculator for small agencies — hours freed, payback month</title>
+<meta name="description" content="Put the hours your agency loses to reports, onboarding, invoicing and data entry into this free calculator. It separates the value of freed time from the cash you can actually bill, then shows the month the build pays for itself.">
+<link rel="canonical" href="https://whdgus1021-png.github.io/opsstack-guide/automation-roi-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Automation ROI calculator for small agencies">
+<meta property="og:description" content="Hours freed is not money. This calculator keeps the two apart — and shows the month your build pays for itself.">
+<meta property="og:url" content="https://whdgus1021-png.github.io/opsstack-guide/automation-roi-calculator.html">
+<link rel="stylesheet" href="styles.css?v=20261203a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Automation ROI calculator for small agencies",
+      "url": "https://whdgus1021-png.github.io/opsstack-guide/automation-roi-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any browser",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Calculates hours freed, billable cash value, monthly net benefit and payback month for automating recurring agency work such as client reporting, onboarding, invoicing and data entry.",
+      "publisher": { "@type": "Organization", "name": "OpsStack Guide" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "OpsStack Guide", "item": "https://whdgus1021-png.github.io/opsstack-guide/" },
+        { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://whdgus1021-png.github.io/opsstack-guide/#calculators" },
+        { "@type": "ListItem", "position": 3, "name": "Automation ROI calculator", "item": "https://whdgus1021-png.github.io/opsstack-guide/automation-roi-calculator.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does the calculator not treat every freed hour as money?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Because most freed hours turn into capacity, not an invoice. Unless the team was at capacity and turning work away, saved time does not arrive in the bank account: it becomes slack, better margins on fixed-fee work, or simply a shorter week. The calculator asks what share of freed hours you expect to convert to billable work and only counts that share as cash, while showing the full value of the time separately." }
+        },
+        {
+          "@type": "Question",
+          "name": "What share of a repetitive task can realistically be automated?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Between 60% and 85% for recurring work with stable inputs and fixed logic: scheduled reports, invoice generation, onboarding checklists, and copying data between tools. Below 50% is usual when the process changes every week, needs judgement on each run, or has clients who do not format their inputs consistently. Set the coverage per job rather than assuming one number for everything." }
+        },
+        {
+          "@type": "Question",
+          "name": "Should build hours be counted at the billing rate?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Count them at the internal cost of an hour, which is usually below the client rate: wage plus overhead, not the price list. A build that takes 24 hours at $65 costs $1,560 in time even when nobody invoices it, and it is the number the payback month divides by. If you hire the build out, use the invoice instead." }
+        },
+        {
+          "@type": "Question",
+          "name": "What payback period makes an automation worth doing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Under three months is comfortable for anything internal and reversible. Three to six months is normal for work that also removes errors or shortens client turnaround. Beyond six months, the process usually needs simplifying before it is automated, because a workflow that takes half a year to pay back rarely survives long enough to do it." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the calculator include the tools it would need?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, as one monthly figure you enter. If you do not know it yet, price the platform first in our Make vs Zapier vs n8n cost calculator at the run volume the workflow will have; for a typical agency reporting build the platform line lands between $10 and $60 a month." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script data-goatcounter="https://opsstackguide.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">OpsStack<span>Guide</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#reviews">Reviews</a>
+      <a href="index.html#calculators">Calculators</a>
+      <a href="index.html#tools">Tools</a>
+      <a href="index.html#method">How we check</a>
+      <a href="index.html#subscribe">Subscribe</a>
+      <a href="about.html">About</a>
+      <a href="affiliate-disclosure.html">Disclosure</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="article-head">
+    <div class="wrap">
+      <p class="eyebrow">Free calculator · agency operations</p>
+      <h1>What your repetitive work costs, and when the automation pays for itself</h1>
+      <p class="dek">Most ROI sums multiply saved hours by an hourly rate and call the result savings. It is not savings — it is capacity. This one keeps freed time and billable cash apart, prices the build, and gives you the month the thing pays itself back.</p>
+      <div class="article-meta">
+        <span class="pill check">Hour values are yours, not ours</span>
+        <span>Free · runs in your browser</span>
+        <span>No sign-up</span>
+      </div>
+      <p class="disclosure">Some links on this site are affiliate links; the calculator is not one and stays free. <a href="affiliate-disclosure.html">How we handle this</a>.</p>
+    </div>
+  </div>
+
+  <div class="wrap layout">
+    <article>
+
+      <div class="verdict">
+        <h3 style="margin-top:0">How to read the result</h3>
+        <p><strong>Hours freed</strong> is capacity: it is real, but it only becomes money if someone was going to be paid for those hours anyway. <strong>Cash value</strong> applies your conversion share — the part that turns into billable work or a fixed-fee margin you keep. <strong>Net per month</strong> subtracts the tools, the upkeep and the review time you will still spend on exceptions.</p>
+        <p>The number to judge a build by is the <strong>payback month</strong>. Anything under three months is easy to defend; over six usually means the process should be simplified before it is automated.</p>
+      </div>
+
+      <div class="calc" id="calc">
+        <div class="calc-head">
+          <h2>Your monthly repetition</h2>
+          <p>Start with your own hours. Coverage is how much of each job the automation absorbs.</p>
+        </div>
+        <div class="calc-grid">
+          <form id="roiForm" onsubmit="return false" aria-label="ROI calculator inputs">
+            <div class="jobs">
+              <h3>Recurring work</h3>
+              <div class="job-head"><span>Job</span><span>Hours/mo</span><span>Covered</span></div>
+              <div class="job"><label class="jname" for="j1h">Client reporting</label><input type="number" id="j1h" min="0" max="400" step="0.5" value="10" aria-label="Client reporting hours per month"><input type="number" id="j1c" min="0" max="100" step="5" value="80" aria-label="Client reporting coverage percent"></div>
+              <div class="job"><label class="jname" for="j2h">Client onboarding</label><input type="number" id="j2h" min="0" max="400" step="0.5" value="6" aria-label="Client onboarding hours per month"><input type="number" id="j2c" min="0" max="100" step="5" value="70" aria-label="Client onboarding coverage percent"></div>
+              <div class="job"><label class="jname" for="j3h">Invoicing &amp; chasing</label><input type="number" id="j3h" min="0" max="400" step="0.5" value="5" aria-label="Invoicing hours per month"><input type="number" id="j3c" min="0" max="100" step="5" value="75" aria-label="Invoicing coverage percent"></div>
+              <div class="job"><label class="jname" for="j4h">CRM &amp; data sync</label><input type="number" id="j4h" min="0" max="400" step="0.5" value="8" aria-label="CRM and data sync hours per month"><input type="number" id="j4c" min="0" max="100" step="5" value="85" aria-label="CRM and data sync coverage percent"></div>
+              <p class="hint" id="manualTotal" style="margin:4px 0 8px">29 hours a month of repetitive work.</p>
+            </div>
+
+            <div class="field">
+              <label for="rate">Internal cost of an hour</label>
+              <div class="inline-num"><input type="number" id="rate" min="10" max="500" step="1" value="65"><span class="unit">$ / hour</span></div>
+              <span class="hint">Wage plus overhead, not the client rate. What the hour costs you, not what you would charge for it.</span>
+            </div>
+            <div class="field">
+              <label for="convert">Share of freed hours turned into billable work</label>
+              <div class="inline-num"><input type="number" id="convert" min="0" max="100" step="5" value="60"><span class="unit">%</span></div>
+              <span class="hint">At capacity and turning work away? Use 80–100%. Room to spare? 0–40% is honest, and the capacity gain still counts.</span>
+            </div>
+            <div class="field">
+              <label for="tools">Tools per month</label>
+              <div class="inline-num"><input type="number" id="tools" min="0" max="2000" step="5" value="45"><span class="unit">$ / month</span></div>
+              <span class="hint">The automation platform, plus any add-on the workflow needs. <a href="automation-cost-calculator.html">Price the platform</a>.</span>
+            </div>
+            <div class="field">
+              <label for="build">Build hours, one-time</label>
+              <div class="inline-num"><input type="number" id="build" min="0" max="2000" step="1" value="24"><span class="unit">hours</span></div>
+              <span class="hint">Mapping, building, testing with real client data, documenting, training whoever touches it.</span>
+            </div>
+            <div class="field">
+              <label for="upkeep">Upkeep and review, per month</label>
+              <div class="inline-num"><input type="number" id="upkeep" min="0" max="200" step="0.5" value="5"><span class="unit">hours</span></div>
+              <span class="hint">2 hours of maintenance plus the exceptions someone still handles by hand.</span>
+            </div>
+          </form>
+
+          <div>
+            <div class="stat-row" id="stats" aria-live="polite"></div>
+            <div class="table-scroll">
+              <table>
+                <caption id="caption">Where the hours and the money come from</caption>
+                <thead>
+                  <tr><th>Job</th><th class="num">Hours</th><th class="num">Covered</th><th class="num">Freed</th><th class="num">Value at your rate</th></tr>
+                </thead>
+                <tbody id="rows"></tbody>
+              </table>
+            </div>
+            <div class="calc-warn" id="warn" aria-live="polite"></div>
+            <ul class="why-list" id="why" aria-live="polite"></ul>
+            <div class="calc-foot">
+              <p>Estimates from your own inputs. No vendor data, no benchmark averages, nothing sent anywhere.</p>
+              <button type="button" class="copy" id="copyBtn">Copy this as text</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 id="math">The arithmetic, line by line</h2>
+      <p>Four formulas, in the order the calculator applies them. Nothing else is hidden in the result.</p>
+      <div class="table-scroll">
+        <table>
+          <caption>Monthly figures unless noted</caption>
+          <thead><tr><th>Line</th><th>Formula</th></tr></thead>
+          <tbody>
+            <tr><td>Hours freed</td><td>Σ (hours per job × coverage of that job)</td></tr>
+            <tr><td>Value of freed time</td><td>hours freed × internal cost of an hour</td></tr>
+            <tr><td>Cash value</td><td>value of freed time × share converted to billable work</td></tr>
+            <tr><td>Net per month</td><td>cash value − tools − (upkeep hours × hourly cost)</td></tr>
+            <tr><td>Payback</td><td>(build hours × hourly cost) ÷ net per month</td></tr>
+            <tr><td>Twelve-month net</td><td>(net per month × 12) − build cost</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="example">Worked example: the four jobs at the defaults</h2>
+      <p>Ten hours of reporting at 80% coverage frees eight; six hours of onboarding at 70% frees 4.2; five hours of invoicing at 75% frees 3.75; eight hours of data sync at 85% frees 6.8. That is <strong>22.75 hours a month</strong>, or 273 hours a year — five and a half working weeks.</p>
+      <p>At $65 an hour the freed time is worth $1,478.75 a month. Convert 60% of it to billable work and the cash is $887.25. Subtract $45 of tools and five hours of upkeep and review at $65 ($325), and the net is <strong>$517.25 a month</strong>. A 24-hour build costs $1,560 of internal time, so it is recovered in <strong>just over three months</strong>, and the first twelve months come out at <strong>$4,647 net</strong> after paying for the build.</p>
+      <p>Now change one thing: set the conversion share to 20%, which is the honest figure for a studio with spare capacity. The net drops to $7.25 a month and the build never pays back — and that is a true result, not a bad one. You would still get 273 hours a year back, but you would be buying capacity, not profit, and should decide on those terms.</p>
+
+      <h2 id="good">What actually automates well, and what does not</h2>
+      <p>The coverage number is where these sums go wrong, always in the optimistic direction. The work that survives contact with an automation has three properties: the same inputs every time, a decision that can be written as a rule, and a failure that is cheap to notice.</p>
+      <div class="table-scroll">
+        <table>
+          <caption>Typical coverage, from the builds on this site</caption>
+          <thead><tr><th>Work</th><th class="num">Realistic coverage</th><th>What still needs a person</th></tr></thead>
+          <tbody>
+            <tr><td>Scheduled client reports from the same sources</td><td class="num">80–90%</td><td>The sentence at the top that explains an odd number</td></tr>
+            <tr><td>Invoice generation and payment reminders</td><td class="num">75–85%</td><td>Chasing a client who has a real dispute</td></tr>
+            <tr><td>Onboarding checklists and folder setup</td><td class="num">70–80%</td><td>Anything a new client does differently</td></tr>
+            <tr><td>Copying data between CRM, sheets and PM tool</td><td class="num">85–95%</td><td>Deduplication decisions and merged records</td></tr>
+            <tr><td>Proposal writing and scoping</td><td class="num">20–40%</td><td>The scope, the price and the reason to trust you</td></tr>
+            <tr><td>Anything with a client who emails in screenshots</td><td class="num">0–30%</td><td>Reading the intent out of it</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The last row matters more than it looks. A workflow that depends on clients formatting their inputs consistently fails quietly every time one of them does not, and the upkeep hours in the calculator are where that cost lands.</p>
+
+      <h2 id="capacity">The capacity question nobody prices</h2>
+      <p>If your team is not at capacity, freed hours are worth what you would pay for the same time as slack: nothing on the invoice, a lot on the P&amp;L over a year. Two ways to count it, both defensible:</p>
+      <ul>
+        <li><strong>As margin.</strong> On fixed-fee retainers, the same fee against fewer hours is a margin gain of exactly the freed hours × internal cost. Set the conversion share to 100% and it works as a cost saving rather than revenue.</li>
+        <li><strong>As headroom.</strong> Set the conversion to 0% and judge the build on hours alone: 273 hours a year is roughly six weeks of someone's attention, which is usually worth more than $5,000 of build time even if no client ever sees it.</li>
+      </ul>
+      <p>What does not work is adding both. The single most common way agency automation business cases fail is counting the same hour twice — once as revenue and once as saving.</p>
+
+      <h2 id="risks">What this calculator leaves out</h2>
+      <ul>
+        <li><strong>The cost of a wrong run.</strong> An automation that sends the wrong report to eight clients costs more than the hours it saved. Weight the jobs where a mistake is expensive accordingly.</li>
+        <li><strong>Failure detection.</strong> Someone has to notice when the workflow stops. That is part of the upkeep hours, and it is usually underestimated in month one and accurate by month six.</li>
+        <li><strong>Scope creep.</strong> Builds expand: an edge case, a second client's format, a new field. Add 30% to your first build estimate before you believe the payback month.</li>
+        <li><strong>Tax and accounting treatment.</strong> Internal time is not an invoice, and how you book a subscription is your accountant's call, not this calculator's.</li>
+      </ul>
+
+      <h2 id="next">Turn the estimate into a decision</h2>
+      <p>A payback month is enough to start, not enough to convince a partner or a client. The model behind our own workbook has the parts this page keeps short: a sensitivity grid across adoption rates, a twelve-month cash view, and the five stop signals that mean the answer is no.</p>
+
+      <div class="callout good">
+        <span class="label">Our own tool &middot; bought directly, not an affiliate link</span>
+        <p><strong>AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</strong> — ten sheets, 394 live formulas, with net monthly benefit, payback month, 12-month return and break-even adoption. The <strong>Team Pack ($99)</strong> adds five pre-modelled business cases, a one-page business case template and unlimited internal users. On <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/">Whop</a> or <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-calculator">Gumroad</a>; the Team Pack is <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/">here on Whop</a> and <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack">here on Gumroad</a>. A planning model, not accounting or legal advice.</p>
+      </div>
+
+      <div class="cta-row">
+        <a class="cta" href="automation-cost-calculator.html">Price the platform first &rarr;</a>
+        <a class="cta" href="client-reporting-automation.html">Build: the monthly client report</a>
+        <a class="cta" href="n8n-tco-calculator.html">n8n self-hosted vs Cloud TCO</a>
+      </div>
+
+      <h2 id="faq">Questions this calculator gets</h2>
+      <h3>Why not just multiply saved hours by the client rate?</h3>
+      <p>Because that number describes revenue you did not lose, not money you gained. If nobody was going to buy those hours, the client rate overstates the benefit by roughly the conversion share. The full value is still shown — it just is not called cash.</p>
+      <h3>What coverage should I use?</h3>
+      <p>Match it to the job rather than picking one number. Stable, rule-based work with the same sources lands at 75–90%; anything needing judgement on each run sits below 40%. Erring 10 points low is the difference between a business case that survives and one that embarrasses you in month two.</p>
+      <h3>Is a three-month payback good?</h3>
+      <p>For internal work, yes. The build is recovered inside a quarter, and the workflow then contributes margin or capacity every month. Between three and six months is defensible when the automation also removes errors or shortens a client turnaround. Past six months, simplify the process first.</p>
+      <h3>Where do the tool costs come from?</h3>
+      <p>You enter one monthly figure. If you have not chosen a platform yet, the <a href="automation-cost-calculator.html">cost calculator</a> prices Make, Zapier and n8n at the run volume your workflow will have. Most reporting builds land between $10 and $60 a month in platform fees.</p>
+      <h3>Does this work for a single freelancer?</h3>
+      <p>Yes, with a higher conversion share. A solo operator at capacity who turns work away converts saved hours to billable time more directly than a team with slack, which is why the same automation can pay back twice as fast for one and not at all for the other.</p>
+
+      <p class="tnote" style="margin-top:2.5em">The calculator uses only the figures you enter. Coverage ranges come from the builds documented on this site (<a href="client-reporting-automation.html">reporting</a> and <a href="best-crm-automation-stack-under-100.html">stack pricing</a>), not from a vendor survey. Results are estimates; your accountant owns the treatment of internal time.</p>
+
+    </article>
+
+    <aside class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#calc">Your monthly repetition</a></li>
+        <li><a href="#math">The arithmetic</a></li>
+        <li><a href="#example">Worked example</a></li>
+        <li><a href="#good">What automates well</a></li>
+        <li><a href="#capacity">The capacity question</a></li>
+        <li><a href="#risks">What it leaves out</a></li>
+        <li><a href="#next">Turn it into a decision</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </aside>
+  </div>
+
+  <section class="subscribe" id="subscribe">
+    <div class="wrap">
+      <div class="subscribe-copy">
+        <p class="eyebrow">The OpsStack Dispatch</p>
+        <h2>One email when a price actually moves</h2>
+        <p>New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.</p>
+        <p>No drip sequence, no daily nudges, no upsell funnel. One click unsubscribes.</p>
+      </div>
+      <div class="subscribe-form">
+        <script id="form-script-tag-26381607" src="https://whdgus1021.systeme.io/public/remote/page/473153063f3a59855b495f23e6f6d78383f70c5d.js"></script>
+        <p class="fine">Your address is stored with systeme.io, our email provider, and used for this list only. See the <a href="privacy.html">privacy page</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./">OpsStack<span>Guide</span></a>
+        <p style="max-width:340px;margin-top:12px">Independent comparisons of the automation and CRM tools small agencies run. Prices verified against vendor pages, dated in every article.</p>
+      </div>
+      <div>
+        <h2>Free calculators</h2>
+        <ul>
+          <li><a href="automation-cost-calculator.html">Make vs Zapier vs n8n cost</a></li>
+          <li><a href="automation-roi-calculator.html">Automation ROI for agencies</a></li>
+          <li><a href="n8n-tco-calculator.html">n8n self-host vs Cloud TCO</a></li>
+        </ul>
+        <h2 style="margin-top:18px">Reviews</h2>
+        <ul>
+          <li><a href="make-vs-zapier-vs-n8n.html">Make vs Zapier vs n8n</a></li>
+          <li><a href="client-reporting-automation.html">Client reporting guide</a></li>
+          <li><a href="best-crm-automation-stack-under-100.html">CRM + automation under $100</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="index.html#tools">Our ROI calculator pack</a></li>
+          <li><a href="about.html">About &amp; editorial policy</a></li>
+          <li><a href="affiliate-disclosure.html">Affiliate disclosure</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="https://github.com/whdgus1021-png/opsstack-guide/issues">Report a price change</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 OpsStack Guide. Cookie-free page counts only; the email form is served by systeme.io - see the <a href="privacy.html">privacy page</a>. Prices in USD unless noted, checked 2 December 2026.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var JOBS = [
+    { h: "j1h", c: "j1c", name: "Client reporting" },
+    { h: "j2h", c: "j2c", name: "Client onboarding" },
+    { h: "j3h", c: "j3c", name: "Invoicing & chasing" },
+    { h: "j4h", c: "j4c", name: "CRM & data sync" }
+  ];
+  function $(id) { return document.getElementById(id); }
+  function val(id, fallback) { var v = parseFloat($(id).value); return isFinite(v) ? v : fallback; }
+  function num(n, d) {
+    d = d === undefined ? 1 : d;
+    return n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function usd(v, d) {
+    d = d === undefined ? 2 : d;
+    return (v < 0 ? "-$" : "$") + Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+
+  function build() {
+    var rate = val("rate", 65);
+    var convert = Math.min(100, Math.max(0, val("convert", 60))) / 100;
+    var tools = val("tools", 45);
+    var buildH = val("build", 24);
+    var upkeepH = val("upkeep", 5);
+
+    var manual = 0, freed = 0, rows = "";
+    JOBS.forEach(function (j) {
+      var h = Math.max(0, val(j.h, 0));
+      var c = Math.min(100, Math.max(0, val(j.c, 0))) / 100;
+      var f = h * c;
+      manual += h; freed += f;
+      rows += "<tr><td>" + j.name + '</td><td class="num">' + num(h, 1) + '</td><td class="num">' + Math.round(c * 100) + '%</td><td class="num">' + num(f, 1) + '</td><td class="num">' + usd(f * rate, 0) + "</td></tr>";
+    });
+
+    var value = freed * rate;
+    var cash = value * convert;
+    var upkeep = upkeepH * rate;
+    var net = cash - tools - upkeep;
+    var buildCost = buildH * rate;
+    var payback = net > 0 ? buildCost / net : null;
+    var yearNet = net * 12 - buildCost;
+
+    $("manualTotal").textContent = num(manual, 0) + " hours a month of repetitive work" + (manual > 0 ? " — " + Math.round(freed / manual * 100) + "% of it automatable at these coverages." : ".");
+
+    $("rows").innerHTML = rows +
+      '<tr><td><strong>Total</strong></td><td class="num"><strong>' + num(manual, 1) + '</strong></td><td class="num">' + (manual > 0 ? Math.round(freed / manual * 100) + "%" : "—") + '</td><td class="num"><strong>' + num(freed, 1) + '</strong></td><td class="num">' + usd(value, 0) + "</td></tr>";
+
+    $("caption").textContent = "Per month, at " + usd(rate, 0) + " an hour · " + num(freed, 1) + " hours freed out of " + num(manual, 0);
+
+    var paybackTxt = payback === null ? "Never" : (payback < 1 ? "Same month" : num(payback, 1) + " mo");
+    $("stats").innerHTML =
+      '<div class="stat' + (freed > 0 ? " good" : "") + '"><span class="k">Hours freed</span><span class="v">' + num(freed, 1) + '</span><span class="sub">a month · ' + num(freed * 12, 0) + ' a year</span></div>' +
+      '<div class="stat"><span class="k">Cash value</span><span class="v">' + usd(cash, 0) + '</span><span class="sub">' + Math.round(convert * 100) + '% of the freed time</span></div>' +
+      '<div class="stat ' + (net >= 0 ? "good" : "bad") + '"><span class="k">Net per month</span><span class="v">' + usd(net, 0) + '</span><span class="sub">after tools and upkeep</span></div>' +
+      '<div class="stat ' + (payback !== null && payback <= 6 ? "good" : "bad") + '"><span class="k">Payback</span><span class="v">' + paybackTxt + '</span><span class="sub">on ' + usd(buildCost, 0) + ' of build time</span></div>' +
+      '<div class="stat"><span class="k">12-month net</span><span class="v">' + usd(yearNet, 0) + '</span><span class="sub">after paying for the build</span></div>';
+
+    var w = [];
+    if (net <= 0) w.push("At these inputs the build never pays itself back: the cash value (" + usd(cash, 0) + ") does not clear tools and upkeep (" + usd(tools + upkeep, 0) + "). That is a capacity decision, not a profit one — judge it on the " + num(freed * 12, 0) + " hours a year.");
+    if (payback !== null && payback > 6) w.push("A payback of " + num(payback, 1) + " months is long for an automation. Check the coverage figures above before trusting it, and consider automating one job instead of four.");
+    if (buildH < 12 && freed > 20) w.push("A four-job build in under 12 hours is optimistic. Mapping, testing with real client data and training usually add half again to the first estimate.");
+    $("warn").innerHTML = w.length ? w.map(function (t) { return "<div>• " + t + "</div>"; }).join("") : "";
+
+    $("why").innerHTML =
+      "<li><strong>Hours freed:</strong> " + num(freed, 1) + " h/month, worth " + usd(value, 0) + " at " + usd(rate, 0) + "/hour.</li>" +
+      "<li><strong>Cash:</strong> " + Math.round(convert * 100) + "% of that = " + usd(cash, 0) + ". The rest is capacity.</li>" +
+      "<li><strong>Costs:</strong> tools " + usd(tools, 0) + " + upkeep " + num(upkeepH, 1) + " h (" + usd(upkeep, 0) + ") = " + usd(tools + upkeep, 0) + " a month.</li>" +
+      "<li><strong>Build:</strong> " + num(buildH, 0) + " h × " + usd(rate, 0) + " = " + usd(buildCost, 0) + (payback !== null ? ", recovered in " + num(payback, 1) + " months." : ", never recovered at this net.") + "</li>";
+
+    $("copy").textContent = "Copy this as text";
+    $("copy").classList.remove("done");
+    $("copy").dataset.summary = "OpsStack Guide — automation ROI estimate\n" +
+      "Repetitive work: " + num(manual, 1) + " h/mo, " + num(freed, 1) + " h freed (" + (manual > 0 ? Math.round(freed / manual * 100) : 0) + "%)\n" +
+      "Internal rate: " + usd(rate, 0) + "/h; conversion to billable: " + Math.round(convert * 100) + "%\n" +
+      "Value of freed time: " + usd(value, 0) + "/mo; cash value: " + usd(cash, 0) + "/mo\n" +
+      "Tools " + usd(tools, 0) + " + upkeep " + num(upkeepH, 1) + " h = net " + usd(net, 0) + "/mo\n" +
+      "Build " + num(buildH, 0) + " h (" + usd(buildCost, 0) + ")" + (payback !== null ? " → payback " + num(payback, 1) + " months" : " → no payback at this net") + "; 12-month net " + usd(yearNet, 0) + "\n" +
+      "Estimates from our own inputs; not accounting advice.";
+  }
+
+  JOBS.forEach(function (j) { $(j.h).addEventListener("input", build); $(j.c).addEventListener("input", build); });
+  ["rate", "convert", "tools", "build", "upkeep"].forEach(function (id) { $(id).addEventListener("input", build); });
+
+  $("copy").addEventListener("click", function () {
+    var btn = $("copy"), text = btn.dataset.summary || "";
+    function done() { btn.textContent = "Copied"; btn.classList.add("done"); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { btn.textContent = "Press Ctrl+C"; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Copy failed"; }
+      document.body.removeChild(ta);
+    }
+  });
+
+  build();
+})();
+</script>
+
+</body>
+</html>
