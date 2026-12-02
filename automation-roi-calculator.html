@@ -10,7 +10,7 @@
 <meta property="og:title" content="Automation ROI calculator for small agencies">
 <meta property="og:description" content="Hours freed is not money. This calculator keeps the two apart — and shows the month your build pays for itself.">
 <meta property="og:url" content="https://whdgus1021-png.github.io/opsstack-guide/automation-roi-calculator.html">
-<link rel="stylesheet" href="styles.css?v=20261203a">
+<link rel="stylesheet" href="styles.css?v=20261203b">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
 {
@@ -104,15 +104,8 @@
     </div>
   </div>
 
-  <div class="wrap layout">
-    <article>
-
-      <div class="verdict">
-        <h3 style="margin-top:0">How to read the result</h3>
-        <p><strong>Hours freed</strong> is capacity: it is real, but it only becomes money if someone was going to be paid for those hours anyway. <strong>Cash value</strong> applies your conversion share — the part that turns into billable work or a fixed-fee margin you keep. <strong>Net per month</strong> subtracts the tools, the upkeep and the review time you will still spend on exceptions.</p>
-        <p>The number to judge a build by is the <strong>payback month</strong>. Anything under three months is easy to defend; over six usually means the process should be simplified before it is automated.</p>
-      </div>
-
+  <section class="calc-bleed">
+    <div class="wrap">
       <div class="calc" id="calc">
         <div class="calc-head">
           <h2>Your monthly repetition</h2>
@@ -177,6 +170,17 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <div class="wrap layout">
+    <article>
+
+      <div class="verdict">
+        <h3 style="margin-top:0">How to read the result</h3>
+        <p><strong>Hours freed</strong> is capacity: it is real, but it only becomes money if someone was going to be paid for those hours anyway. <strong>Cash value</strong> applies your conversion share — the part that turns into billable work or a fixed-fee margin you keep. <strong>Net per month</strong> subtracts the tools, the upkeep and the review time you will still spend on exceptions.</p>
+        <p>The number to judge a build by is the <strong>payback month</strong>. Anything under three months is easy to defend; over six usually means the process should be simplified before it is automated.</p>
+      </div>
 
       <h2 id="math">The arithmetic, line by line</h2>
       <p>Four formulas, in the order the calculator applies them. Nothing else is hidden in the result.</p>
@@ -198,7 +202,7 @@
       <h2 id="example">Worked example: the four jobs at the defaults</h2>
       <p>Ten hours of reporting at 80% coverage frees eight; six hours of onboarding at 70% frees 4.2; five hours of invoicing at 75% frees 3.75; eight hours of data sync at 85% frees 6.8. That is <strong>22.75 hours a month</strong>, or 273 hours a year — five and a half working weeks.</p>
       <p>At $65 an hour the freed time is worth $1,478.75 a month. Convert 60% of it to billable work and the cash is $887.25. Subtract $45 of tools and five hours of upkeep and review at $65 ($325), and the net is <strong>$517.25 a month</strong>. A 24-hour build costs $1,560 of internal time, so it is recovered in <strong>just over three months</strong>, and the first twelve months come out at <strong>$4,647 net</strong> after paying for the build.</p>
-      <p>Now change one thing: set the conversion share to 20%, which is the honest figure for a studio with spare capacity. The net drops to $7.25 a month and the build never pays back — and that is a true result, not a bad one. You would still get 273 hours a year back, but you would be buying capacity, not profit, and should decide on those terms.</p>
+      <p>Now change one thing: set the conversion share to 20%, which is the honest figure for a studio with spare capacity. The net turns negative — about −$74 a month — so the build never pays back on cash, and that is a true result, not a bad one. You would still get 273 hours a year back, but you would be buying capacity, not profit, and should decide on those terms.</p>
 
       <h2 id="good">What actually automates well, and what does not</h2>
       <p>The coverage number is where these sums go wrong, always in the optimistic direction. The work that survives contact with an automation has three properties: the same inputs every time, a decision that can be written as a rule, and a failure that is cheap to notice.</p>

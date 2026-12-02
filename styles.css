@@ -251,6 +251,9 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 
 /* ---------- calculators ---------- */
 
+.calc-bleed { padding: 34px 0 10px; border-bottom: 1px solid var(--rule); }
+@media (max-width: 600px) { .calc-bleed { padding: 22px 0 8px; } }
+
 .calc {
   background: var(--paper-2);
   border: 1px solid var(--rule-strong);

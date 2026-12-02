@@ -10,7 +10,7 @@
 <meta property="og:title" content="Make vs Zapier vs n8n cost calculator">
 <meta property="og:description" content="Same workflow, three billing units. See what each platform charges at your run volume, and which plan you would actually need.">
 <meta property="og:url" content="https://whdgus1021-png.github.io/opsstack-guide/automation-cost-calculator.html">
-<link rel="stylesheet" href="styles.css?v=20261203a">
+<link rel="stylesheet" href="styles.css?v=20261203b">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
 {
@@ -106,15 +106,8 @@
     </div>
   </div>
 
-  <div class="wrap layout">
-    <article>
-
-      <div class="verdict">
-        <h3 style="margin-top:0">The short answer</h3>
-        <p>For a workflow that runs <strong>2,000 times a month with six modules</strong>, the bill is roughly <strong>$11 on Make, $22 on n8n Cloud and $129 on Zapier</strong>. Nothing about the workflow differs between them; only the unit being counted does.</p>
-        <p>The order changes with shape. Long workflows with many steps favour n8n, because it counts one execution per run no matter how many nodes sit inside it. Small volumes with short workflows favour Make. Zapier is the expensive one almost everywhere on list price — you are paying for connector breadth, not arithmetic.</p>
-      </div>
-
+  <section class="calc-bleed">
+    <div class="wrap">
       <div class="calc" id="calc">
         <div class="calc-head">
           <h2>Your monthly bill</h2>
@@ -164,6 +157,18 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <div class="wrap layout">
+    <article>
+
+      <div class="verdict">
+        <h3 style="margin-top:0">The short answer</h3>
+        <p>For a workflow that runs <strong>2,000 times a month with six modules</strong>, the bill is roughly <strong>$11 on Make, $22 on n8n Cloud and $129 on Zapier</strong>. Nothing about the workflow differs between them; only the unit being counted does.</p>
+        <p>The order changes with shape. Long workflows with many steps favour n8n, because it counts one execution per run no matter how many nodes sit inside it. Small volumes with short workflows favour Make. Zapier is the expensive one almost everywhere on list price — you are paying for connector breadth, not arithmetic.</p>
+      </div>
+
       <p class="tnote">Make's figure holds the published 10,000-credit rate ($0.90 per 1,000 on Core) and adds extra credits at that same rate, which is how Make prices top-ups. Larger prepaid bundles can come in a little cheaper, so at very high credit counts treat the Make line as an upper bound rather than a quote.</p>
 
       <h2 id="counting">What each platform counts, and why the same run has three prices</h2>
