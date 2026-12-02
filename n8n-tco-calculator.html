@@ -402,7 +402,7 @@
       '<div class="stat"><span class="k">Upkeep</span><span class="v">' + usd(upkeepCost) + '</span><span class="sub">' + num(hours, 1) + ' h at ' + usd(rate) + '</span></div>' +
       '<div class="stat"><span class="k">Cloud</span><span class="v">' + usd(cloud.price) + '</span><span class="sub">' + cloud.name.replace(/ \(.*/, "") + '</span></div>' +
       '<div class="stat ' + (cheaper === "self" ? "good" : "bad") + '"><span class="k">Cheaper all-in</span><span class="v">' + (cheaper === "self" ? "Self-host" : "Cloud") + '</span><span class="sub">' + (cloud.price === null ? "no self-serve cloud plan" : "difference " + usd(Math.abs(selfTotal - cloud.price)) + "/mo") + '</span></div>' +
-      '<div class="stat"><span class="k">Break-even upkeep</span><span class="v">' + (breakMinutes === null ? "—" : (breakMinutes <= 0 ? "Already over" : num(breakMinutes, 0) + " min")) + '</span><span class="sub">a month vs Cloud</span></div>';
+      '<div class="stat"><span class="k">Break-even</span><span class="v">' + (breakMinutes === null ? "—" : (breakMinutes <= 0 ? "Already over" : num(breakMinutes, 0) + " min")) + '</span><span class="sub">a month vs Cloud</span></div>';
 
     var w = [];
     if (breakMinutes !== null && breakMinutes <= 0) w.push("At this server and hourly value, self-hosting is already more expensive than Cloud before any maintenance happens. The gap is " + usd(cash - cloud.price) + " a month.");
