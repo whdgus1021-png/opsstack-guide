@@ -398,11 +398,12 @@
     var makeCorePer = makeCost(credits, 0.90, 9) * s.orgs;
     var makeProPer = makeCost(credits, 1.60, 16) * s.orgs;
     rows.push({
-      name: "Make", plan: (credits > 10000 ? "Core + " + num(credits - 10000) + " extra credits" : "Core, 10,000 credits") + (s.orgs > 1 ? " × " + s.orgs + " organisations" : ""),
+      name: "Make", short: "Make Core",
+      plan: (credits > 10000 ? "Core + " + num(credits - 10000) + " extra credits" : "Core, 10,000 credits") + (s.orgs > 1 ? " × " + s.orgs + " organisations" : ""),
       units: num(credits * s.orgs) + " credits", cost: makeCorePer, note: credits <= 1000 ? "Free plan's 1,000 credits would just cover this, but only two active scenarios." : ""
     });
     rows.push({
-      name: "Make", plan: "Pro ($1.60 per 1,000 credits)" + (s.orgs > 1 ? " × " + s.orgs : ""),
+      name: "Make", short: "Make Pro", plan: "Pro ($1.60 per 1,000 credits)" + (s.orgs > 1 ? " × " + s.orgs : ""),
       units: num(credits * s.orgs) + " credits", cost: makeProPer, note: "Only needed for priority execution or custom variables."
     });
 
@@ -410,25 +411,25 @@
     var zp = tier(ZAP_PRO, tasks);
     var zt = tier(ZAP_TEAM, tasks);
     rows.push({
-      name: "Zapier", plan: zp ? "Professional, " + zp.label : "No published Professional tier",
+      name: "Zapier", short: "Zapier Professional", plan: zp ? "Professional, " + zp.label : "No published Professional tier",
       units: num(tasks) + " tasks", cost: zp ? zp.price : null,
       note: tasks <= 100 && s.steps <= 2 ? "Free covers this: 100 tasks, two-step Zaps." : "Trigger not counted; AI steps bill 3 or 5 tasks."
     });
     rows.push({
-      name: "Zapier", plan: zt ? "Team, " + zt.label : "No published Team tier",
+      name: "Zapier", short: "Zapier Team", plan: zt ? "Team, " + zt.label : "No published Team tier",
       units: num(tasks) + " tasks", cost: zt ? zt.price : null, note: "25 users, shared Zaps and connections, SAML SSO."
     });
 
     // n8n Cloud
     var n8 = [];
-    if (s.runs <= 2500) n8.push({ label: "n8n Cloud Starter", plan: eur(20) + " annual", cost: 20 * s.fx, note: "5 concurrent, 5-minute execution cap, 7-day logs." });
-    if (s.runs <= 10000) n8.push({ label: "n8n Cloud Pro", plan: eur(50) + " annual", cost: 50 * s.fx, note: "40-minute runs, 3 projects, 30-day logs." });
-    if (s.runs <= 50000) n8.push({ label: "n8n Cloud Pro 50k", plan: "$144 monthly", cost: 144, note: "The 50,000-execution tier is priced monthly on n8n's page." });
+    if (s.runs <= 2500) n8.push({ label: "n8n Cloud Starter", short: "n8n Starter", plan: eur(20) + " annual", cost: 20 * s.fx, note: "5 concurrent, 5-minute execution cap, 7-day logs." });
+    if (s.runs <= 10000) n8.push({ label: "n8n Cloud Pro", short: "n8n Pro", plan: eur(50) + " annual", cost: 50 * s.fx, note: "40-minute runs, 3 projects, 30-day logs." });
+    if (s.runs <= 50000) n8.push({ label: "n8n Cloud Pro 50k", short: "n8n Pro 50k", plan: "$144 monthly", cost: 144, note: "The 50,000-execution tier is priced monthly on n8n's page." });
     n8.forEach(function (r) {
-      rows.push({ name: r.label.replace("n8n Cloud ", ""), plan: r.label + " — " + r.plan, units: num(s.runs) + " executions", cost: r.cost, note: r.note, n8: true });
+      rows.push({ name: r.short, short: r.short, plan: r.label + " — " + r.plan, units: num(s.runs) + " executions", cost: r.cost, note: r.note, n8: true });
     });
     if (s.runs > 50000) {
-      rows.push({ name: "n8n Cloud", plan: "No self-serve plan above 50,000", units: num(s.runs) + " executions", cost: null, note: "Enterprise quote, or a server of your own." });
+      rows.push({ name: "n8n Cloud", short: "n8n Cloud", plan: "No self-serve plan above 50,000", units: num(s.runs) + " executions", cost: null, note: "Enterprise quote, or a server of your own." });
     }
 
     var best = null;
@@ -450,7 +451,7 @@
     var makeRow = rows[0], zapRow = rows[2];
     var gap = (makeRow && zapRow && zapRow.cost && makeRow.cost) ? zapRow.cost / makeRow.cost : null;
     el.stats.innerHTML =
-      '<div class="stat good"><span class="k">Lowest here</span><span class="v">' + (best ? usd(best.cost) : "—") + '</span><span class="sub">' + (best ? best.plan.split(",")[0].split(" (")[0] : "no published plan") + ' per month</span></div>' +
+      '<div class="stat good"><span class="k">Lowest here</span><span class="v">' + (best ? usd(best.cost) : "—") + '</span><span class="sub">' + (best ? best.short : "no published plan") + ' per month</span></div>' +
       '<div class="stat"><span class="k">Your units</span><span class="v">' + num(credits) + '</span><span class="sub">Make credits; ' + num(tasks) + ' Zapier tasks</span></div>' +
       '<div class="stat"><span class="k">Zapier ÷ Make</span><span class="v">' + (gap ? (gap >= 100 ? Math.round(gap) : gap.toFixed(1)) + "×" : "—") + '</span><span class="sub">same workflow, list price</span></div>' +
       '<div class="stat"><span class="k">Per 1,000 runs</span><span class="v">' + (best ? usd(best.cost / s.runs * 1000) : "—") + '</span><span class="sub">at the cheapest plan above</span></div>';
@@ -468,7 +469,7 @@
     el.why.innerHTML =
       "<li><strong>Make:</strong> " + num(s.runs) + " runs × " + s.steps + " credits = " + num(credits) + " credits" + (s.orgs > 1 ? " × " + s.orgs + " organisations" : "") + " → " + usd(makeCorePer) + "</li>" +
       "<li><strong>Zapier:</strong> " + num(s.runs) + " runs × " + (s.steps - 1) + " billable actions = " + num(tasks) + " tasks" + (zp ? " → the " + zp.label + " tier, " + usd(zp.price) : " → beyond the published grid") + "</li>" +
-      "<li><strong>n8n:</strong> " + num(s.runs) + " runs = " + num(s.runs) + " executions, whatever the step count" + (n8.length ? " → " + n8[n8.length - 1].label + " at " + usd(n8[n8.length - 1].cost) : "") + "</li>";
+      "<li><strong>n8n:</strong> " + num(s.runs) + " runs = " + num(s.runs) + " executions, whatever the step count" + (n8.length ? " → the cheapest rung that fits is " + n8[0].short + " at " + usd(n8[0].cost) : " → no self-serve plan") + "</li>";
 
     el.caption.textContent = "Estimated monthly cost at " + num(s.runs) + " runs × " + s.steps + " steps" + (s.orgs > 1 ? ", " + s.orgs + " Make organisations" : "") + " · annual billing · prices checked 2 Dec 2026";
 
@@ -476,9 +477,11 @@
     el.copy.classList.remove("done");
     el.copy.dataset.summary = "OpsStack Guide — automation cost check (prices checked 2 Dec 2026)\n" +
       num(s.runs) + " runs/month × " + s.steps + " steps = " + num(credits) + " Make credits / " + num(tasks) + " Zapier tasks" + (s.orgs > 1 ? " / " + s.orgs + " Make organisations" : "") + "\n" +
-      rows.filter(function (r) { return r.cost !== null; }).map(function (r) { return "  " + r.name + " " + r.plan.split(",")[0] + ": " + usd(r.cost) + "/month"; }).join("\n") +
+      rows.filter(function (r) { return r.cost !== null; }).map(function (r) { return "  " + r.short + ": " + usd(r.cost) + "/month"; }).join("\n") +
       "\nAnnual billing, list prices, excluding VAT and AI add-ons. Estimates, not a quote.";
   }
+
+  build();
 
   [el.runs, el.steps, el.orgs].forEach(function (input) {
     input.addEventListener("input", function () {

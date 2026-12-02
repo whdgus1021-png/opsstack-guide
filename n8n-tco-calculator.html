@@ -179,7 +179,7 @@
             <ul class="why-list" id="why" aria-live="polite"></ul>
             <div class="calc-foot">
               <p>Server prices exclude VAT. Upkeep hours are your estimate, not a measurement — that is the number this decision turns on.</p>
-              <button type="button" class="copy" id="copyBtn">Copy this as text</button>
+              <button type="button" class="copy" id="copy">Copy this as text</button>
             </div>
           </div>
         </div>
@@ -423,6 +423,8 @@
       (breakMinutes !== null && breakMinutes > 0 ? "Break-even upkeep: " + num(breakMinutes, 0) + " min/month\n" : "") +
       "Server prices exclude VAT. Estimates, not a quote.";
   }
+
+  build();
 
   ["execs", "hours"].forEach(function (id) {
     $(id).addEventListener("input", function () {

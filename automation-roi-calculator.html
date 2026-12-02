@@ -172,7 +172,7 @@
             <ul class="why-list" id="why" aria-live="polite"></ul>
             <div class="calc-foot">
               <p>Estimates from your own inputs. No vendor data, no benchmark averages, nothing sent anywhere.</p>
-              <button type="button" class="copy" id="copyBtn">Copy this as text</button>
+              <button type="button" class="copy" id="copy">Copy this as text</button>
             </div>
           </div>
         </div>
@@ -413,6 +413,8 @@
       "Build " + num(buildH, 0) + " h (" + usd(buildCost, 0) + ")" + (payback !== null ? " → payback " + num(payback, 1) + " months" : " → no payback at this net") + "; 12-month net " + usd(yearNet, 0) + "\n" +
       "Estimates from our own inputs; not accounting advice.";
   }
+
+  build();
 
   JOBS.forEach(function (j) { $(j.h).addEventListener("input", build); $(j.c).addEventListener("input", build); });
   ["rate", "convert", "tools", "build", "upkeep"].forEach(function (id) { $(id).addEventListener("input", build); });
