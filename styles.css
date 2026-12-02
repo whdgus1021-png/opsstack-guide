@@ -307,7 +307,7 @@ input[type="number"]:focus, select:focus { outline: 2px solid var(--accent); out
 .job-head { display: grid; grid-template-columns: minmax(0, 1fr) 62px 62px; gap: 8px; font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
 .job-head span:not(:first-child) { text-align: right; }
 
-.stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 10px; margin-bottom: 18px; }
+.stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 10px; margin-bottom: 18px; }
 .stat { background: #f6f3ec; border: 1px solid var(--rule); border-radius: 9px; padding: 11px 13px; }
 .stat .k { display: block; font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
 .stat .v { font-size: 1.32rem; font-weight: 650; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
