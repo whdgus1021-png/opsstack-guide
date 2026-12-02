@@ -143,7 +143,7 @@
               <table>
                 <caption id="tableCaption">Estimated monthly cost, annual billing, prices checked 2 December 2026</caption>
                 <thead>
-                  <tr><th>Platform</th><th>Plan it needs</th><th class="num">Units</th><th class="num">Per month</th><th class="num">Per 1,000 runs</th></tr>
+                  <tr><th>Platform</th><th>Plan</th><th class="num">Units</th><th class="num">Per month</th><th class="num">Per 1,000 runs</th></tr>
                 </thead>
                 <tbody id="rows"></tbody>
               </table>
@@ -157,6 +157,7 @@
           </div>
         </div>
       </div>
+      <p class="tnote" style="margin-top:14px">Make's figure holds the published 10,000-credit rate ($0.90 per 1,000 on Core) and adds extra credits at that same rate, which is how Make prices top-ups. Larger prepaid bundles can come in a little cheaper, so at very high credit counts treat the Make line as an upper bound rather than a quote.</p>
     </div>
   </section>
 
@@ -169,7 +170,6 @@
         <p>The order changes with shape. Long workflows with many steps favour n8n, because it counts one execution per run no matter how many nodes sit inside it. Small volumes with short workflows favour Make. Zapier is the expensive one almost everywhere on list price — you are paying for connector breadth, not arithmetic.</p>
       </div>
 
-      <p class="tnote">Make's figure holds the published 10,000-credit rate ($0.90 per 1,000 on Core) and adds extra credits at that same rate, which is how Make prices top-ups. Larger prepaid bundles can come in a little cheaper, so at very high credit counts treat the Make line as an upper bound rather than a quote.</p>
 
       <h2 id="counting">What each platform counts, and why the same run has three prices</h2>
       <p>The three vendors are not selling the same thing. Make sells credits, Zapier sells tasks and n8n sells executions. One run of the six-module workflow in the example above — trigger, read a row, look up a contact, create a record, update a sheet, post to Slack — is billed like this:</p>
@@ -409,7 +409,7 @@
     });
     rows.push({
       name: "Make", short: "Make Pro", plan: "Pro ($1.60 per 1,000 credits)" + (s.orgs > 1 ? " × " + s.orgs : ""),
-      units: num(credits * s.orgs) + " credits", cost: makeProPer, note: "Only needed for priority execution or custom variables."
+      units: num(credits * s.orgs) + " credits", cost: makeProPer, note: "Next tier up: priority execution, custom variables, 250 MB files."
     });
 
     // Zapier
@@ -422,14 +422,22 @@
     });
     rows.push({
       name: "Zapier", short: "Zapier Team", plan: zt ? "Team, " + zt.label : "No published Team tier",
-      units: num(tasks) + " tasks", cost: zt ? zt.price : null, note: "25 users, shared Zaps and connections, SAML SSO."
+      units: num(tasks) + " tasks", cost: zt ? zt.price : null, note: "Next tier up: 25 users, shared Zaps and connections, SAML SSO."
     });
 
     // n8n Cloud
     var n8 = [];
-    if (s.runs <= 2500) n8.push({ label: "n8n Cloud Starter", short: "n8n Starter", plan: eur(20) + " annual", cost: 20 * s.fx, note: "5 concurrent, 5-minute execution cap, 7-day logs." });
-    if (s.runs <= 10000) n8.push({ label: "n8n Cloud Pro", short: "n8n Pro", plan: eur(50) + " annual", cost: 50 * s.fx, note: "40-minute runs, 3 projects, 30-day logs." });
-    if (s.runs <= 50000) n8.push({ label: "n8n Cloud Pro 50k", short: "n8n Pro 50k", plan: "$144 monthly", cost: 144, note: "The 50,000-execution tier is priced monthly on n8n's page." });
+    var N8 = [
+      { label: "n8n Cloud Starter", short: "n8n Starter", cap: 2500, plan: eur(20) + " annual", cost: 20 * s.fx, note: "5 concurrent, 5-minute execution cap, 7-day logs." },
+      { label: "n8n Cloud Pro", short: "n8n Pro", cap: 10000, plan: eur(50) + " annual", cost: 50 * s.fx, note: "40-minute runs, 3 projects, 30-day logs." },
+      { label: "n8n Cloud Pro 50k", short: "n8n Pro 50k", cap: 50000, plan: "$144 monthly", cost: 144, note: "The 50,000-execution tier is priced monthly on n8n's page." }
+    ];
+    var firstFit = null;
+    for (var k = 0; k < N8.length; k++) { if (s.runs <= N8[k].cap) { firstFit = k; break; } }
+    if (firstFit !== null) {
+      n8.push(N8[firstFit]);
+      if (N8[firstFit + 1]) { var up = N8[firstFit + 1]; n8.push({ label: up.label, short: up.short, plan: up.plan, cost: up.cost, note: "Next tier up: " + up.note.charAt(0).toLowerCase() + up.note.slice(1) }); }
+    }
     n8.forEach(function (r) {
       rows.push({ name: r.short, short: r.short, plan: r.label + " — " + r.plan, units: num(s.runs) + " executions", cost: r.cost, note: r.note, n8: true });
     });
