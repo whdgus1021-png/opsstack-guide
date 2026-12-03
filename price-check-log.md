@@ -50,3 +50,10 @@ Record annual and monthly prices separately, and mark promotions.
 6. ClickUp: end of the struck-through "regular price" discount on Core ($12) and Business ($25); completion of the new-plan migration.
 7. systeme.io: whether the sub-account limits stay per-sub-account as the plans change.
 8. GoHighLevel: whether the yearly-only display on the plan cards changes and whether the monthly FAQ prices move.
+
+| 2026-12-03 | HubSpot | https://www.hubspot.com/pricing/sales, /pricing/marketing | Tier cards + monthly/annual toggle + onboarding notices | Sales Starter $7 offer / $20 list, $10 monthly; Sales Professional $90/seat annual, $100 monthly, + $1,500 required onboarding; Enterprise $150/seat; Marketing Professional $800/mo annual (3 seats incl., +$45/seat), + $3,000 required onboarding; Marketing Enterprise $3,600/mo. Structure changed: Professional is now per-seat on Sales. |
+| 2026-12-03 | Pipedrive | https://www.pipedrive.com/en/pricing | Plan cards, annual/monthly toggle | Lite $14/$20, Growth $39/$49, Premium $59/$69, Ultimate $79/$99 (annual/monthly, per seat). "Save up to 42%". Unchanged vs 11-28 notes. |
+| 2026-12-03 | Zoho CRM | https://www.zoho.com/crm/zohocrm-pricing.html | Plan cards, annual/monthly toggle | Standard $14/$20, Professional $23/$29, Enterprise $40/$50, Ultimate $52/$65 (annual/monthly, per seat). |
+| 2026-12-03 | GoHighLevel | https://www.gohighlevel.com/pricing | Plan cards (yearly display) + add-on list | Plans now shown as $970/$2,970/$4,970 per YEAR (~$81/$247/$414 monthly equivalent); display changed from monthly pricing read earlier. Add-ons: AI Employee $50–97/mo per sub-account, HIPAA $297/mo, etc. |
+| 2026-12-03 | systeme.io | https://systeme.io/pricing | Plan cards + FAQ (page "Last updated: April 2026") | Free $0 (2,000 contacts) / Startup $17 / Webinar $47 / Unlimited $97; unlimited sub-accounts on all plans. Unchanged. |
+| 2026-12-03 | ActiveCampaign | https://www.activecampaign.com/pricing | Plan cards | Annual dollar prices render blank (JS), only "billed yearly for 1,000 contacts" shows; not quoted. |
