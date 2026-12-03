@@ -54,14 +54,17 @@ Rules that must hold after a swap:
 - keep the disclosure block at the top of each article (`affiliate-disclosure.html` is linked from it);
 - never change the order of a comparison to favour a paying vendor.
 
-## Our own products (since 30 Nov 2026; Gumroad added 1 Dec 2026)
+## Our own products (since 30 Nov 2026; Gumroad added 1 Dec 2026; PyoHanjang add-on added 4 Dec 2026)
 
-Two products of ours are sold on **Whop** and **Gumroad** and are **not** affiliate links — no `data-aff`, no `rel="sponsored"`, because we are the seller:
+Our products are sold on **Whop**, **Gumroad** and the **Edge add-on store** and are **not** affiliate links — no `data-aff`, no `rel="sponsored"`, because we are the seller:
 
 | product | price | Whop URL | Gumroad URL |
 | --- | --- | --- | --- |
 | AI Automation ROI & Ops Cost Calculator Pack (single user) | $49 | `https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/` | `https://whdgus7.gumroad.com/l/ai-automation-roi-calculator` |
 | AI Automation ROI & Ops Cost Team Pack (unlimited internal users) | $99 | `https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/` | `https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack` |
+| PyoHanjang — web table to Excel (Edge add-on) | free | — | Pro licence $9: `https://whdgus7.gumroad.com/l/pyohanjang-pro` |
+
+Edge store listing for the free add-on: `https://microsoftedge.microsoft.com/addons/detail/jgmfhjfmmcipaddpobefghkopkilaoen` (privacy policy page `pyohanjang-privacy.html`). It is a top-of-funnel product: free install, $9 Pro upgrade. Articles about tables, spreadsheets and copy-paste work end with a one-line mention of it; the ROI packs keep their own `.callout.good` block.
 
 Where they appear:
 - `index.html#tools` — the two-card section, linked from the header nav ("Tools") and the footer of every page, with a "Prefer Gumroad?" line carrying both Gumroad links;
