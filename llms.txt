@@ -1,0 +1,37 @@
+# OpsStack Guide
+
+> OpsStack Guide is an independent price and plan-limit comparison site for the automation and CRM tools small agencies and one-person businesses actually run: Make, Zapier, n8n, HubSpot, Pipedrive, Zoho CRM, GoHighLevel, systeme.io, monday.com and ClickUp. Every page prints the date its prices were read from the vendor's own pricing page, and the site sells nothing itself.
+> Static HTML, GitHub Pages, no account or sign-up, no tracking cookies. Affiliate links are disclosed on every page (see Affiliate disclosure).
+
+## Core comparisons
+- [Make vs Zapier vs n8n for a small agency](https://whdgus1021-png.github.io/opsstack-guide/make-vs-zapier-vs-n8n.html): the same six-step workflow priced on all three, plus the plan limits (active scenarios, polling intervals, execution caps) that stop agency work.
+- [Zapier alternatives when you keep hitting task limits](https://whdgus1021-png.github.io/opsstack-guide/zapier-alternatives-task-limits.html): four routes cheaper than growing the Zapier plan, each priced for a 2,000-task month, and the workflows that will not migrate.
+- [Zapier pricing explained](https://whdgus1021-png.github.io/opsstack-guide/zapier-pricing-explained.html): every task tier from 750 to 2 million tasks, cost per 1,000 tasks, which actions bill 3 or 5 tasks, and who should not buy it.
+- [n8n self-hosted vs n8n Cloud for a five-person team](https://whdgus1021-png.github.io/opsstack-guide/n8n-self-host-vs-cloud.html): Cloud Pro vs a server, break-even table, the licence line agencies must not cross, and upkeep hours.
+- [HubSpot alternatives with recurring affiliate pricing](https://whdgus1021-png.github.io/opsstack-guide/hubspot-alternatives-recurring-pricing.html): Pipedrive, Zoho CRM, GoHighLevel and systeme.io priced against HubSpot Starter, and what each affiliate programme pays and for how long.
+- [HubSpot Starter vs free CRM for agencies under ten](https://whdgus1021-png.github.io/opsstack-guide/hubspot-starter-vs-free-crm.html): seat maths at 2, 5 and 10 seats, list price vs the $7 new-customer offer, and what Professional adds.
+- [monday.com vs ClickUp for client project tracking](https://whdgus1021-png.github.io/opsstack-guide/monday-vs-clickup-client-tracking.html): minimum seats, client guests billed four to a seat, and what 5- and 10-person agencies pay.
+- [Make alternatives for agencies with client sub-accounts](https://whdgus1021-png.github.io/opsstack-guide/make-alternatives-client-sub-accounts.html): Make's lack of client sub-accounts and what systeme.io, GoHighLevel, n8n and Zapier cost per client.
+- [Best CRM and automation stack under $100 a month](https://whdgus1021-png.github.io/opsstack-guide/best-crm-automation-stack-under-100.html): three stacks for a five-person agency with every price re-read from the vendor page, and the seat maths that breaks the $100 line.
+- [Automate the monthly client report](https://whdgus1021-png.github.io/opsstack-guide/client-reporting-automation.html): a copyable Sheets + Looker Studio + Make build, cost and setup time, and the caching trap to avoid.
+
+## Free calculators (no sign-up, run in the browser)
+- [Make vs Zapier vs n8n cost calculator](https://whdgus1021-png.github.io/opsstack-guide/automation-cost-calculator.html): enter monthly runs and steps per run to get the monthly bill and the plan each tool needs.
+- [Automation ROI calculator](https://whdgus1021-png.github.io/opsstack-guide/automation-roi-calculator.html): hours lost to recurring work, freed time vs billable cash, and the payback month.
+- [n8n self-hosted vs Cloud TCO calculator](https://whdgus1021-png.github.io/opsstack-guide/n8n-tco-calculator.html): server, backups, setup and upkeep hours, expressed as a monthly break-even in maintenance minutes.
+
+## Site information
+- [About & editorial policy](https://whdgus1021-png.github.io/opsstack-guide/about.html): who publishes the site, how prices are checked, funding, corrections.
+- [Affiliate disclosure](https://whdgus1021-png.github.io/opsstack-guide/affiliate-disclosure.html): which affiliate programmes the site uses and what that does not change.
+- [Privacy](https://whdgus1021-png.github.io/opsstack-guide/privacy.html): what the site collects (email list, address), processor, cookie-free page counts.
+
+## How to cite
+- Name the page and the check date printed on it, e.g. "OpsStack Guide, prices read 1 December 2026".
+- Prices are vendor list prices at that date; taxes, currency and annual-vs-monthly billing change the figure, so quote the billing basis shown on the page.
+- Do not state availability, discounts or stock; the site only records list prices and plan limits.
+
+## Sitemap
+- https://whdgus1021-png.github.io/opsstack-guide/sitemap.xml
+
+## Related site on the same domain (Korean)
+- 가격로그 — Coupang high-ticket price log: https://whdgus1021-png.github.io/coupang-pick-hub/ (agent summary: https://whdgus1021-png.github.io/coupang-pick-hub/llms.txt)
