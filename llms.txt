@@ -20,6 +20,9 @@
 - [Automation ROI calculator](https://whdgus1021-png.github.io/opsstack-guide/automation-roi-calculator.html): hours lost to recurring work, freed time vs billable cash, and the payback month.
 - [n8n self-hosted vs Cloud TCO calculator](https://whdgus1021-png.github.io/opsstack-guide/n8n-tco-calculator.html): server, backups, setup and upkeep hours, expressed as a monthly break-even in maintenance minutes.
 
+## Full text
+- [Full text for agents](https://whdgus1021-png.github.io/opsstack-guide/llms-full.txt): every page's summary, section leads and FAQ answers in one file, for citation without crawling each page.
+
 ## Site information
 - [About & editorial policy](https://whdgus1021-png.github.io/opsstack-guide/about.html): who publishes the site, how prices are checked, funding, corrections.
 - [Affiliate disclosure](https://whdgus1021-png.github.io/opsstack-guide/affiliate-disclosure.html): which affiliate programmes the site uses and what that does not change.

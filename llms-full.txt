@@ -1,0 +1,830 @@
+# OpsStack Guide — full text
+
+> OpsStack Guide is an independent publication that prices the automation and CRM tools small agencies run (Make, Zapier, n8n, HubSpot, Pipedrive, Zoho CRM, GoHighLevel, systeme.io, monday.com, ClickUp). Each page prints the date its prices were read from the vendor's own pricing page. The site sells no software: it records list prices and plan limits, and is funded by disclosed affiliate links.
+
+Canonical: https://whdgus1021-png.github.io/opsstack-guide/
+Agent summary: https://whdgus1021-png.github.io/opsstack-guide/llms.txt
+Sitemap: https://whdgus1021-png.github.io/opsstack-guide/sitemap.xml
+Generated: 2026-12-08
+
+How to cite: name the page and the check date printed on it — "OpsStack Guide, prices read <date>". Prices are vendor list prices at that date; billing term, currency and tax change the figure. Do not state stock or availability.
+
+Related site on the same domain (Korean): 가격로그 — Coupang high-ticket price log, https://whdgus1021-png.github.io/coupang-pick-hub/llms.txt
+
+---
+
+## OpsStack Guide — automation tools for small agencies, priced honestly
+URL: https://whdgus1021-png.github.io/opsstack-guide/
+Last checked: 2026-12-08
+Summary: Independent price and plan-limit comparisons of the automation and CRM tools small agencies run — Make, Zapier, n8n, HubSpot — prices read first-hand.
+Headline: The automation stack a small agency actually runs, priced honestly.
+
+### Everything we publish, prices checked November–December 2026
+Three automation engines, three different ways to charge you: credits, tasks, executions. Unit-cost maths at 2,000 and 10,000 runs, plus the limits that actually bite — 15-minute polling, 2-scenario caps, 5-minute execution ceilings.
+
+### Run the numbers before you buy the plan
+Each one applies the vendors' own counting rules — credits, tasks, executions — to numbers you enter. Nothing is sent anywhere, nothing asks for an email, and every price is dated with the day we read it off the pricing page.
+
+### Run the arithmetic on your own stack
+Every article here ends with a unit cost rather than a sticker price. This is that model as a spreadsheet you can fill with your own numbers: what the manual process costs, what the build costs across seven phases, what the running month costs with the oversight nobody budgets for, and the month it pays back.
+
+### How these numbers were checked
+Every price and limit on this site comes from the vendor's own pricing page or product documentation, opened on the date printed at the top of each article. Where a vendor shows two prices, we record both: the annual-billing rate and the monthly one, because "from $19.99" usually means "billed for a year, up front".
+
+### Who this is for — and who it is not
+This site is written for the person who owns operations at a studio of three to fifty people: the one who inherits "the automations", pays the software bill, and has to explain to a client why the weekly report arrived on Thursday. Typically that means an agency, a small SaaS, or a solo consultant with subcontractors.
+
+### What does OpsStack Guide check on a pricing page?
+Every price comes from the vendor's own pricing page or documentation, opened on the date printed at the top of the article. Where a vendor shows two prices we record both, the annual and the monthly rate, then convert them into cost per 1,000 operations, per seat or per client — and write down the limits that stop real work: active workflows, polling intervals, execution time caps, seats and contact counts.
+
+### How do Make, Zapier and n8n charge differently?
+Zapier bills per task and charges 3 to 5 tasks for some premium actions. Make bills operations and limits its free tier to two active workflows with a 15-minute minimum interval. n8n bills per execution, and a €12 server can replace the €50 Cloud plan for a team that accepts the upkeep. The same six-step workflow is priced on all three engines in our main comparison.
+
+### Do affiliate links change which tool ranks first?
+No. Affiliate links are disclosed on every page and never change the order: if a tool we earn nothing from fits better, it goes first and the article says why. Prices and limits are copied from the vendor's public page, not from a partner dashboard.
+
+### How often are the prices on this site re-checked?
+Every article prints the date its prices were read, plan prices are re-checked once a quarter, and a vendor repackaging triggers a check straight away. Corrections are dated inside the article and can be reported on the public GitHub repository.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: What does OpsStack Guide check on a pricing page?
+A: Every price comes from the vendor's own pricing page or documentation, opened on the date printed at the top of the article. Where a vendor shows two prices we record both, the annual and the monthly rate, then convert them into cost per 1,000 operations, per seat or per client — and write down the limits that stop real work: active workflows, polling intervals, execution time caps, seats and contact counts.
+
+Q: How do Make, Zapier and n8n charge differently?
+A: Zapier bills per task and charges 3 to 5 tasks for some premium actions. Make bills operations and limits its free tier to two active workflows with a 15-minute minimum interval. n8n bills per execution, and a €12 server can replace the €50 Cloud plan for a team that accepts the upkeep. The same six-step workflow is priced on all three engines in our main comparison.
+
+Q: Do affiliate links change which tool ranks first?
+A: No. Affiliate links are disclosed on every page and never change the order: if a tool we earn nothing from fits better, it goes first and the article says why. Prices and limits are copied from the vendor's public page, not from a partner dashboard.
+
+Q: How often are the prices on this site re-checked?
+A: Every article prints the date its prices were read, plan prices are re-checked once a quarter, and a vendor repackaging triggers a check straight away. Corrections are dated inside the article and can be reported on the public GitHub repository.
+
+---
+
+## systeme.io vs Kajabi: what each costs a small agency
+URL: https://whdgus1021-png.github.io/opsstack-guide/systeme-io-vs-kajabi-pricing.html
+Last checked: 2026-12-08
+Summary: systeme.io runs $0–$97 a month, Kajabi $143–$399. Plan limits, cost per 1,000 contacts and the bill for eight client accounts, read 8 December 2026.
+Headline: systeme.io vs Kajabi: what a five-person agency actually pays
+
+### What do systeme.io and Kajabi cost per month in 2026?
+systeme.io prices by contact count: Free covers 2,000, Startup $17 a month covers 5,000, Webinar $47 covers 10,000 and Unlimited $97 removes the cap. Pay yearly and it charges ten months for twelve — "2 months free" — which is $170, $470 and $970 a year, or $14.17, $39.17 and $80.83 a month.
+
+### Which plan limits actually decide it?
+Contact count is the headline limit on both platforms, but the limits that stop work sit elsewhere: funnels and courses per plan, admin seats, whether an affiliate programme is included, and whether clients can have their own account. systeme.io's cheap plans give more of those; Kajabi's cheap plans hold automation and affiliate features back to Growth.
+
+### What does 1,000 contacts cost on each plan?
+Once you divide the annual price by the contacts included, the middle tiers are where the two platforms come closest and the entry tiers are where they diverge most. systeme.io Webinar lands at $3.92 per 1,000 contacts, Kajabi Growth at $7.96 — but Kajabi Basic is $57.20 per 1,000 against systeme.io Startup's $2.83.
+
+### What does eight client accounts cost?
+Only one of these two products sells client sub-accounts. systeme.io includes unlimited sub-accounts on every plan, so eight clients sit inside one subscription; Kajabi has no sub-account model, so eight clients mean eight subscriptions, eight billing relationships and eight logins to maintain.
+
+### Where a 5% fee changes the answer
+Kartra and Podia are the two other platforms that turn up in this search, and both put a percentage on the lowest tier. Kartra Essentials is $59 a month ($52 annual) with 5% of your sales, and Podia Mover is $49 ($42 annual) with 5%; the next tier up on each removes the fee. That makes the cheap plan a trap for anyone selling steadily: on Kartra the fee-free Starter plan costs $47 a month more than Essentials ($99 against $52), so 5% of $940 in monthly sales is exactly the difference.
+
+### What Kajabi gives you for the extra money
+Kajabi's price buys course and community machinery systeme.io does not have at any price: live cohort courses (Growth and up), up to three communities and websites on Pro, a branded mobile app in the app stores on Pro, API access on Pro, and AI features on every tier. Its card rate improves with the plan too — 2.9%, 2.8% and 2.7% plus 30¢ through Kajabi Payments — and admin seats are 2, 11 and 26.
+
+### Who should not buy this
+Do not buy Kajabi Basic if you need automation, an affiliate programme or clients. Basic has restricted automations, no affiliate programme of your own, two admins and one workspace. The features that make Kajabi worth its price sit on Growth ($199 annual), $118 a month more than systeme.io Unlimited — and still without a client sub-account.
+
+### If you recommend these tools to clients
+systeme.io pays 60% of every subscription for as long as the customer stays; its programme page says joining is free with no application and referrals are tagged for life. That is the most generous recurring term we have verified on any funnel builder, and it is why this site can afford to write about a $17 product. Kajabi's programme is murkier: its partner terms state 30% of all fees with a 60-day hold and a $100 minimum payout, while its help-centre overview describes tiers — a first-month bounty for up to four 
+
+### FAQ
+At every tier. Annual billing: Startup $14.17 a month for 5,000 contacts against Basic $143 for 2,500; Unlimited $80.83 for unlimited contacts against Pro $399 for 100,000. systeme.io also has a free plan; Kajabi starts with a 14-day trial.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: Is systeme.io cheaper than Kajabi?
+A: Yes, at every tier. On annual billing systeme.io's Startup plan is $14.17 a month for 5,000 contacts against Kajabi Basic at $143 a month for 2,500 contacts. systeme.io's top plan, Unlimited, is $80.83 a month when billed yearly ($97 monthly) and removes the contact limit; Kajabi's top plan is $399 a month yearly ($499 monthly) for 100,000 contacts. systeme.io also has a free plan and Kajabi does not, only a 14-day trial.
+
+Q: How much does Kajabi cost per month in 2026?
+A: Kajabi lists three plans: Basic at $179 a month, or $143 a month billed annually at $1,716; Growth at $249 monthly, or $199 monthly billed annually at $2,388; and Pro at $499 monthly, or $399 monthly billed annually at $4,788. Contacts included are 2,500, 25,000 and 100,000, and admin seats are 2, 11 and 26.
+
+Q: Does systeme.io give each client their own account?
+A: Yes. Every systeme.io plan, including the free one, lets the owner create unlimited sub-accounts, and systeme.io states that each sub-account is a full account with the same limits as the parent plan. Kajabi sells one workspace per subscription and does not offer client sub-accounts, so eight client sites mean eight Kajabi subscriptions and eight logins.
+
+Q: Which is better for selling courses, systeme.io or Kajabi?
+A: Kajabi is deeper for course businesses: live cohort courses, multiple communities per brand, a branded mobile app on Pro, Cofounder AI features on every plan, and more admin seats per tier. systeme.io is enough for a funnel, a course and email marketing at a tenth of Kajabi's entry price, but it has no cohort scheduling, no branded app on the mid tiers and a much shallower reporting layer.
+
+---
+
+## HubSpot alternatives with recurring affiliate pricing (2026)
+URL: https://whdgus1021-png.github.io/opsstack-guide/hubspot-alternatives-recurring-pricing.html
+Last checked: 2026-12-03
+Summary: Pipedrive, Zoho CRM, GoHighLevel and systeme.io priced against HubSpot Starter on 3 Dec 2026, plus what each affiliate programme really pays and for how long.
+Headline: HubSpot alternatives: what a small agency pays, and who pays you for recommending it
+
+### Who is actually leaving HubSpot, and why?
+The search for "HubSpot alternative" rarely comes from teams that outgrew the free tier. It comes from three specific moments: the free CRM's two-user wall, the renewal shock of a new-customer discount, and the realisation that Starter's automation is deliberately shallow. On 3 December 2026 HubSpot's own pages still sell Starter at $7 per seat per month to new customers on annual billing — a list price of $20 struck through — and $10 month-to-month. Five seats cost $35 a month at the offer price, $100 at list.
+
+### What each alternative costs a five-person agency
+Zoho CRM Standard is the cheapest real CRM of the four: $14 per seat per month on annual billing, $20 monthly, which is $70 a month for five people. Pipedrive's Growth plan — the lowest tier with automation — is $39 per seat annually ($49 monthly), or $195 for five. GoHighLevel sells three plans shown on its pricing page as yearly sums ($970, $2,970 and $4,970 a year), which is roughly $81, $247 and $414 a month; the Starter plan covers one business, and unlimited client sub-accounts begin on the $297-a-month-equiv
+
+### The limits that actually decide it
+Price per seat is the wrong number until you know what each plan stops doing. These are the walls we found on the same pages, the same day.
+
+### A real bill: eight clients, five staff
+Take a five-person studio serving eight clients. In HubSpot Starter everyone shares one pipeline, and "Client A's deals" is a filter. In GoHighLevel Unlimited or systeme.io, each client gets their own sub-account with its own pipelines, forms and email sending — the thing Make users buy sub-accounts for in our Make alternatives piece.
+
+### The affiliate programmes: who pays recurring, and for how long
+If you also publish, consult or recommend stacks, the commission structure is worth reading before you standardise on a tool — not because it should pick your stack, but because two tools that cost the same are not the same deal when one returns 60% for life. We checked each programme's own terms on 3 December 2026.
+
+### Which one fits which agency
+Zoho CRM Standard is the pick when the need is a plain CRM that five people can afford: $70 a month, multiple pipelines, built-in calling, forms, forecasting — the least money for the most CRM. Its weakness is everything around the CRM: funnels, email campaigns and client separation live in other Zoho products at extra cost.
+
+### Who should not buy this
+Do not switch off HubSpot Starter if the offer price is doing its job. Five seats at $35 a month is cheaper than every alternative here, and the pain that drives switches — automation depth, contact tiers, attribution — has not arrived yet. Put the renewal date ($100 at list) in the calendar and revisit then.
+
+### How this connects to the rest of the stack
+A CRM decision lands on the same desk as the automation decision. If you are pricing engines to move data in and out of whichever CRM you pick, our Make vs Zapier vs n8n comparison prices the same workflow on all three, and the cost calculator runs your own volume through their billing models. For the reporting side, the client reporting build covers the part agencies actually bill for. And if the stack needs to stay under a hard budget, CRM + automation under $100 assembles the pieces.
+
+### FAQ
+Zoho CRM Standard, at $70 a month for five seats on annual billing ($14 per seat). Pipedrive Growth is $195, GoHighLevel Starter is roughly $81 a month equivalent, and systeme.io Startup is $17 — though the last two are not pipeline-first CRMs. HubSpot Starter at its current offer is still cheaper than all of them at $35, until its limits bind.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: What is the cheapest HubSpot alternative for a five-person agency?
+A: Zoho CRM Standard is the cheapest of the four we priced: $70 a month for five seats on annual billing ($14 per seat). Pipedrive Growth is $195, GoHighLevel is $97 a month for unlimited sub-accounts, and HubSpot Starter on its current new-customer offer is $35 for five seats — still the cheapest paid option, provided the team stays inside its limits.
+
+Q: Which CRM affiliate programme pays recurring commissions for life?
+A: systeme.io pays 60% recurring commissions for the lifetime of every referral, with no application and no approval, and attributes a lead to you permanently. Whop pays a default 30% that sellers can change. Pipedrive pays 20% of first-year revenue (30% after a track record) — recurring during that first year, then it stops. GoHighLevel pays a 40% recurring commission, and Zoho's programme could not be verified on 3 December 2026.
+
+Q: How much does GoHighLevel cost per month?
+A: The plan cards on gohighlevel.com/pricing are shown as yearly payments: $970, $2,970 and $4,970 a year. Divided across twelve months that is roughly $81, $247 and $414 a month. The middle plan is the one agencies buy, because it includes unlimited sub-accounts and SaaS-mode reselling is on the plan above it.
+
+Q: Is systeme.io a real CRM replacement for an agency?
+A: Only partly. It has contact records, pipelines and unlimited sub-accounts on every plan starting from the free tier, which is what client separation costs money for elsewhere. It has no deal forecasting, no built-in calling and weaker reporting than Pipedrive or Zoho. Agencies use it for funnels, email and client sub-accounts, and keep a proper CRM in front of the pipeline.
+
+---
+
+## Make vs Zapier vs n8n for a small agency (2026 price & limit comparison)
+URL: https://whdgus1021-png.github.io/opsstack-guide/make-vs-zapier-vs-n8n.html
+Last checked: 2026-12-08
+Summary: Make charges credits, Zapier tasks, n8n executions. The same 6-step workflow priced on all three, plus the plan limits that stop agency work.
+Headline: Make vs Zapier vs n8n for a small agency
+
+### The verdict in 60 seconds
+Choose Make if you want a visual builder, multi-step workflows and unlimited teammates on the cheapest real plan. At $9/month (annual) for 10,000 credits it is the best value in this table by a wide margin, and the free tier is generous enough to evaluate properly.
+
+### Three tools, three billing units — and why it matters
+The pricing pages look similar and are not. Make sells credits, and every module that runs inside a scenario burns at least one. Zapier sells tasks, and each successful action step burns one (the trigger itself does not). n8n sells executions, and one execution is one complete run of a workflow no matter how many nodes are inside it.
+
+### What each plan actually includes (November 2026)
+Make switched its billing unit from "operations" to "credits" — its pricing FAQ dates the change to 27 August. The numbers below are the ones its pricing slider shows at the 10,000-credit level, with annual billing selected.
+
+### The same workflow, priced three ways
+Normalise to cost per 1,000 workflow runs of the six-step onboarding flow above, holding the assumptions still: 6 credits per run on Make, 5 tasks per run on Zapier (trigger free, one step short-circuited by a filter), 1 execution per run on n8n.
+
+### What actually breaks in an agency, not in a demo
+Agencies break automation in four specific places, and the plan grid rarely shows any of them.
+
+### Which one, for which agency
+If the person maintaining the automations is a designer or an account manager with no patience for a canvas, Make's model — bundles, iterators, and module-by-module data mapping — will generate support tickets. Zapier's linear step list is objectively easier to hand over. Also skip Make if you need a specific niche connector: by Make's own count it connects over 1,000 third-party apps, against Zapier's 9,000+.
+
+### What we would do with a $50/month budget
+Make Core at $9 as the workhorse, and put the remaining $41 toward the tools the automations connect to rather than a second automation engine. Add n8n Community on a $12 droplet only when a specific workflow needs custom code, long-running waits, or data that cannot leave your own infrastructure — and keep the two systems apart by giving each a clear job, so nobody has to remember which tool owns which workflow.
+
+### FAQ
+Per unit of work, yes, by roughly 27x at comparable tiers: $0.90 per 1,000 credits on Make Core against $24.50 per 1,000 tasks on Zapier Professional at its 2,000-task tier ($49/month, yearly billing). The units are not identical — Make counts the trigger module, Zapier does not — but no reasonable reading closes a gap that size.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: Is Make cheaper than Zapier?
+A: Per unit of work, yes, by roughly 27x at comparable tiers. Make's Core plan is $9/month (annual billing) for 10,000 credits at $0.90 per 1,000 credits; Zapier's Professional plan costs $49/month (yearly billing) for 2,000 tasks, $24.50 per 1,000 tasks. Make counts every module including the trigger while Zapier counts action steps, but no reasonable reading closes a gap that size.
+
+Q: Do I need a paid Zapier plan for multi-step Zaps?
+A: Yes. Free is 100 tasks/month and two-step Zaps only. Multi-step, webhooks, filters, paths and premium apps all begin on Professional, where the floor is $19.99/month for 100 tasks and 2,000 tasks costs $49/month with yearly billing.
+
+Q: Can n8n run on a cheap VPS?
+A: Yes. The Community Edition is the same workflow engine self-hosted, and its requirements are modest. A 2 GB / 1 vCPU instance at $12/month on DigitalOcean, or a Hetzner shared-vCPU server from €5.49/month excl. VAT, is enough for a five-person team running dozens of workflows, as long as everything runs in the default mode. Queue mode for heavy concurrency is a paid Business feature.
+
+Q: Can a small agency run several clients' automations in one account?
+A: Make allows unlimited users on every plan including Free, so a whole team can share one paid workspace, but there is no per-client billing split. n8n gives every plan unlimited users and separates work into projects: 1 on Starter, 3 on Pro. Zapier's cheaper plans are effectively single-user and Team at $69/month includes 25 users with shared folders.
+
+---
+
+## Zapier alternatives when you keep hitting task limits (2026)
+URL: https://whdgus1021-png.github.io/opsstack-guide/zapier-alternatives-task-limits.html
+Last checked: 2026-12-08
+Summary: Your Zaps ran out of tasks mid-month. Four routes cheaper than growing the Zapier plan, what each charges for a 2,000-task month, and what will not migrate.
+Headline: Zapier alternatives when you keep hitting task limits
+
+### First: is it really the task limit?
+Zapier's own pricing page says that hitting your task allowance switches the account to pay-as-you-go unless you turn that behaviour off or move up a tier. So "our Zaps stopped" is often two different incidents: a genuine stop (because overage was disabled) or a bill that quietly grew. Open the billing page and look at what happened before you plan a migration around the wrong problem.
+
+### Four routes, priced on the same month
+The unit of comparison is a 2,000-task month with yearly billing, because that is a tier Zapier will actually show you a price for. A six-step workflow at 400 runs a month lands there with room to spare.
+
+### Make: the default switch
+Make is what most agencies mean when they say "we moved off Zapier". The visual canvas takes an afternoon to learn, and after that the economics are hard to argue with: 10,000 credits for $9, unlimited users on every plan, and scheduling down to one minute on Core.
+
+### n8n: the option that stops metering your work
+n8n charges per execution — one complete run — so workflow length is free. If your Zapier bill is driven by long, step-heavy workflows rather than by sheer volume, that single design choice can remove most of the cost.
+
+### systeme.io: only if the automations are marketing
+systeme.io is not a Zapier replacement — it has no 9,000-app connector library. It replaces the marketing half of your stack: landing pages, email campaigns, funnels, courses, booking and an affiliate program, with an automation builder on top.
+
+### What will not migrate
+Workflow logic is portable in the sense that it can be rebuilt. These are not portable at all:
+
+### When staying is the right call
+Stay on Zapier if your automations depend on tools with thin integration coverage — niche CRMs, industry-specific apps, older SaaS — or if the person who maintains them is not the person who enjoys building systems. Zapier's value is that a failure is legible to a non-technical owner: a step, an error, a log line, a fix. Make's canvas is more powerful and less forgiving; n8n is more powerful still and assumes you can read a stack trace.
+
+### FAQ
+Zapier's pricing page states that reaching the limit switches the account to pay-as-you-go unless you turn that off or move to a higher tier. So check the billing settings before concluding that a workflow was paused.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: What happens when a Zapier plan runs out of tasks?
+A: Zapier's pricing page states that reaching a task limit switches the account to pay-as-you-go unless you turn that off or move to a higher tier. So the Zaps may not stop; the bill changes shape instead. Check billing settings before concluding that a workflow was paused by the task limit.
+
+Q: Which Zapier alternative is cheapest for a small agency?
+A: Make Core at $9/month (annual billing) for 10,000 credits covers about 1,600 runs of a six-step workflow. n8n Cloud Starter at €20/month and n8n self-hosted on a $12 server are the next cheapest, and both count a whole run as one execution rather than counting steps.
+
+Q: Can Zapier Tables and Interfaces be moved to Make or n8n?
+A: Not directly. Tables, Interfaces, Forms, Agents and MCP are Zapier platform features with no import path; the data can be exported as CSV but the forms and pages have to be rebuilt. Workflow logic itself ports, usually as a rebuild rather than a conversion.
+
+---
+
+## n8n self-hosted vs n8n Cloud for a 5-person team (2026 cost breakdown)
+URL: https://whdgus1021-png.github.io/opsstack-guide/n8n-self-host-vs-cloud.html
+Last checked: 2026-12-08
+Summary: €50/month for n8n Cloud Pro or €5.49–12 for a server, plus the hours nobody costs in. Break-even table, the licence line, and the limit that decides it.
+Headline: n8n self-hosted vs n8n Cloud for a five-person team
+
+### The two numbers people compare
+Sources: n8n.io/pricing and digitalocean.com/pricing/droplets, hetzner.com/cloud, all read 22 November 2026. EUR prices are n8n's; cloud hosting is billed in USD at DigitalOcean and EUR at Hetzner.
+
+### Pricing the hours nobody invoices
+A self-hosted n8n instance is a small production system. In a normal month it needs: Docker image and n8n version updates (they ship frequently), a database backup you have actually restored once, a certificate that renews itself, disk and memory checks, and an hour of attention when something breaks at the worst moment. For a five-person team that is realistically 1.5–3 hours a month, spiking on the month something goes wrong.
+
+### The limits that decide this before price does
+Cloud Starter caps a single execution at five minutes; Pro allows 40. Self-hosted has no cap beyond your own configuration. Any workflow that pages through a few thousand spreadsheet rows, generates a large PDF, or waits for a human approval will hit Starter's cap and fail mid-run. If that is your workload, Starter is not a cheaper Pro — it is a different product.
+
+### The licence line agencies must not cross
+Self-hosted n8n ships under the Sustainable Use License, which grants use for your own internal business purposes. Running n8n as a service for other businesses — hosting a client's workflows on your instance, or reselling it as part of a managed service — is outside that grant and requires a commercial agreement with n8n. Hosting your own agency's automations is internal use; hosting your client's automations on the same box is where the line sits.
+
+### If you do self-host, get these right
+Back up the encryption key with the database. Credentials are encrypted with the instance key. Rebuild without it and every connection has to be re-authorised — the data is not gone, but your whole integration layer is.
+
+### What we would pick
+Start on Cloud Starter for a month with two real client workflows. You will learn whether your slowest workflow fits in five minutes and how often you hit concurrency before you have paid for a server or committed to maintenance. Move to Pro, or to a self-hosted instance, with evidence in hand instead of a spreadsheet guess.
+
+### FAQ
+Under the Sustainable Use License, self-hosted n8n is licensed for your own internal business purposes. Hosting it as a service you sell, or running client-owned automations on your instance, is outside that grant and needs a commercial agreement with n8n.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: Can an agency host n8n for its clients?
+A: Under the Sustainable Use License, self-hosted n8n is licensed for your own internal business purposes. Running it as a service you sell or host on behalf of clients is outside that grant and needs a commercial agreement with n8n. Hosting your own agency's workflows is internal use.
+
+Q: How much server does n8n need for five people?
+A: A 2 GB RAM instance is the usual starting point for a small team in default mode: $12/month at DigitalOcean, or a Hetzner shared-vCPU server from €5.49/month excluding VAT. Move to 4 GB when you start paging through large spreadsheets or running many concurrent executions.
+
+Q: What happens if I lose the n8n encryption key?
+A: Credentials stored in n8n are encrypted with the instance key. If that key is not backed up and the instance is rebuilt without it, the stored credentials cannot be decrypted and every connection has to be authorised again. Back up the key alongside the database, not inside the same snapshot.
+
+---
+
+## HubSpot Starter vs free CRM for agencies under 10 (2026)
+URL: https://whdgus1021-png.github.io/opsstack-guide/hubspot-starter-vs-free-crm.html
+Last checked: 2026-11-22
+Summary: HubSpot's free CRM stops at two users, so seats decide it. What 2, 5 and 10 seats cost at list, at the $7 new-customer offer, and what Professional adds.
+Headline: HubSpot Starter vs the free CRM, for agencies under ten
+
+### What the free CRM actually includes
+HubSpot's free CRM is not a trial. It includes contact and company records, deals, tasks, email templates and tracked email, forms, and the Smart CRM database — for up to two users. It has no time limit.
+
+### What Starter adds, and what it costs
+Starter is sold per seat. HubSpot's pricing page shows a $20 per seat per month list price struck through against the current offer, which is up to 65% off for new customers: $7 per seat per month with an annual commitment, or $10 month-to-month.
+
+### The Professional cliff, now priced by the seat
+There is still nothing between Starter and Professional, but the shape of the gap changed at the end of November 2026. Professional used to be one package: $1,300 a month billed annually with six Core Seats, and $45 for each seat beyond that. Since then it is sold per seat — Sales Hub Professional starts at $90 a seat a month on annual billing, $100 month-to-month — and every Professional contract carries a required one-time onboarding fee of $1,500.
+
+### What ten seats could buy instead
+If the job is "track leads, send email, keep the team in one place", two cheaper routes do most of it:
+
+### Who should not use HubSpot at all
+Agencies tracking projects, not deals. HubSpot is a CRM with a project-shaped hole. If your daily question is "what stage is the Henderson website at", you want a project tool with a client list, not a deal pipeline where every client is one card.
+
+### If you do buy Starter, set it up like this
+Decide who gets a seat. Seats are the cost driver. Designers who only need to see a client's history do not need one; the person who owns inbound does.
+
+### FAQ
+Two. Above that you need paid seats, and a Starter Core Seat lists at $20 per seat per month — currently $7 with an annual commitment for new customers, or $10 month-to-month.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: How many users does HubSpot's free CRM include?
+A: Two. Everything above that needs paid seats, and a Starter Core Seat lists at $20 per seat per month, currently offered to new customers at $7 per seat per month with an annual commitment, or $10 month-to-month.
+
+Q: When does HubSpot Professional make sense for an agency?
+A: Rarely below fifteen people or five figures of monthly retainer work. Sales Hub Professional is $90 per seat per month on annual billing ($100 month-to-month) plus a required one-time onboarding fee of $1,500, so ten seats is $12,300 in the first year against $2,400 for ten Starter seats at list.
+
+---
+
+## Automate the monthly client report: Sheets + Looker Studio + Make (2026 guide)
+URL: https://whdgus1021-png.github.io/opsstack-guide/client-reporting-automation.html
+Last checked: 2026-12-08
+Summary: A copyable build for agencies: one data sheet, one dashboard, one scheduled workflow. $9/month for eight clients, a day to set up, caching trap avoided.
+Headline: Automate the monthly client report
+
+### What it costs to run, per client
+Make Core: $9/month with annual billing for 10,000 credits, $0.90 per additional 1,000. A month-end workflow that runs once per client per month — a handful of modules, maybe 30–60 credits each — leaves most of the allowance unused. The credits become the constraint only if you also run per-row syncs.
+
+### Step 1: fix the schema before you touch a chart
+The reason most reporting builds collapse is that every client gets a slightly different sheet, so every month is a small bespoke job. Pick one row shape and refuse to change it per client. Ours looks like this:
+
+### Step 2: one sheet, or a tab per client?
+We default to the flat tab. One data source in Looker Studio, one filter dimension, and a month-end append that touches one row per client per channel. Access separation, if a client insists on it, is a separate file with an IMPORTRANGE — not a separate schema.
+
+### Step 3: build one report, copy it
+Connect Looker Studio to the sheet once. Then build a single page that answers six things and stop:
+
+### Step 4: the month-end workflow
+The Make scenario does four small things and stops. Keep it that small; the temptation to make it clever is what turns a reporting pipeline into a maintenance item.
+
+### What it actually takes, month to month
+At eight clients that is the difference between about 18 hours and about 3 hours a month. The saving is real, but notice which part did not disappear: the ten minutes where someone decides whether the number is believable. Automating that away is how agencies send reports with a tracking gap in them and spend the next call apologising.
+
+### When to stop building and buy
+This build has a ceiling, and it is roughly 20 clients or three stakeholders per client. Past that you want white-labelled domains, per-client logins, scheduled PDFs with your logo, and a way to let a client's marketing manager log in without seeing anyone else's numbers. Those are paid features in dedicated reporting tools, and at that point the subscription is cheaper than the maintenance.
+
+### FAQ
+$9/month in total: Make Core at $9 (annual billing, 10,000 credits). Sheets and Looker Studio are free. At eight clients that is about $1.13 per client per month.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: How much does an automated client reporting stack cost?
+A: Google Sheets and Looker Studio are free; the only subscription is Make Core at $9/month with annual billing for 10,000 credits. A month-end report workflow for eight clients consumes a few hundred credits, so the stack runs at about $9/month in total, roughly $1.13 per client.
+
+Q: Why does my Looker Studio report show old numbers?
+A: Looker Studio caches the data behind a report rather than reading the source sheet on every page load. Google Sheets data sources use a freshness setting measured in hours, so a number you changed ten minutes ago may not appear yet. Set data freshness explicitly on the data source, and use the Extract Data connector only for snapshots you intend to freeze.
+
+---
+
+## monday.com vs ClickUp for client project tracking (2026)
+URL: https://whdgus1021-png.github.io/opsstack-guide/monday-vs-clickup-client-tracking.html
+Last checked: 2026-11-24
+Summary: Three seats minimum on monday.com, none on ClickUp, and client guests billed four to a seat. What 5- and 10-person agencies pay, checked 5 Dec 2026.
+Headline: monday.com vs ClickUp for tracking client projects
+
+### The plans, and the limits that decide them
+Both price per seat and bury the same three things: a seat floor, a guest rule and a monthly automation allowance — read from each vendor's page on 5 December 2026, yearly and monthly.
+
+### Client access is what changes the bill
+Agencies buy these tools so a client can open a link and see where the retainer stands. That is a guest in both products — handled very differently.
+
+### What a five- and a ten-person agency pays
+Two examples from the table, with clients only looking or commenting: five people with five clients and ten client users; ten with eight clients and sixteen.
+
+### Where they differ once you are inside
+Automations. monday.com has none on Free or Basic; Standard gives 250 automation and 250 integration actions a month, and its own help centre warns that allowance is usually gone within days once a recipe notifies several people or maps several columns. Pro multiplies it by a hundred. For client tracking — status emails, deadline moves, form submissions — that is the limit that pushes Standard buyers to Pro. ClickUp counts actions per Workspace: 1,000 on Core with 500 active rules, 10,000 on Business with unlimited
+
+### Who should not buy this
+Not monday.com if you are two people and the seat floor stings, if you expect automations on the cheapest paid plan (Basic has none), or if more than three clients need guest access on Standard — the fourth starts eating seats. Not if your reporting build makes many API calls a day on Standard.
+
+### What we would pick
+Run both free plans on the same two client projects for a fortnight, inviting one client as a viewer. You will learn whether the team thinks in boards or spaces and how many automations a normal week burns — before either vendor has your card.
+
+### FAQ
+Yes, three on every paid plan. Free allows two; above that the seat selector starts at three, so a two-person studio pays for three. ClickUp publishes no seat minimum and bills per paid user, though the whole Workspace moves at once.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: Does monday.com have a minimum number of seats?
+A: Yes, three on every paid plan. Free allows two users; above that the pricing page's seat selector starts at three, so a two-person studio pays the three-seat price. ClickUp publishes no seat minimum and bills per paid user, upgrading the whole Workspace at once.
+
+Q: How many client guests can I add for free?
+A: On monday.com, Standard includes three guests free, then every four guests count as one billed seat, so ten guests cost two seats; Pro and Enterprise allow unlimited guests. On ClickUp, view-only guests are unlimited on paid plans, and permission-controlled guest seats are five plus two per additional paid user on Core, ten plus five on Business.
+
+Q: Which is cheaper for five people and ten client users?
+A: Almost a tie on the plans built for client access. monday.com Standard with seven seats is $84 a month billed yearly; ClickUp Business with five seats and thirty guest seats is $85. ClickUp Core at $45 is half the price, but dashboards are trial-only and timesheets start at Business.
+
+Q: Can I track client projects on monday.com Basic?
+A: Not really. Automations and integrations start on Standard, and shareable boards and guests are not part of Basic at all; it adds unlimited viewers, unlimited items and 5 GB of storage over Free. Any client-facing workflow needs Standard or Pro.
+
+Q: Which one is better for client reporting?
+A: monday.com's multi-board dashboards start at Standard. ClickUp lists dashboards as a trial on Free and Core and includes them from Business, so a reporting view across several client projects means Business at $17 per user per month billed yearly.
+
+---
+
+## Best CRM and automation stack under $100 a month
+URL: https://whdgus1021-png.github.io/opsstack-guide/best-crm-automation-stack-under-100.html
+Last checked: 2026-11-26
+Summary: Three stacks for a five-person agency, every price re-read from the vendor pages on 26 November 2026: what fits inside $100 and the seat maths that breaks it.
+Headline: The best CRM and automation stack under $100 a month
+
+### What does each layer of the stack cost in November 2026?
+The stack is three meters, not one: a CRM bills per seat, an automation tool per unit of work, a project tool per seat again. Today the cheapest credible reading of each is $7, $9 and $0, and the most useful is $7, about $22 and $9.
+
+### Which build actually fits under $100?
+Two builds fit comfortably, and a third only if you pay for three project seats instead of five. The lean build is $44, the balanced one $83.87, and the same balanced build with every member on a paid project seat crosses at $101.87. The free build works only at two people.
+
+### What does a run, a seat and a client actually cost?
+Make Core works out at $0.90 per 1,000 credits, n8n Cloud Starter at roughly $8.75 per 1,000 executions, and the balanced build at $10.48 per client a month for eight clients. Those are the three figures worth arguing about at renewal, because each fails differently.
+
+### Where does the $100 break first?
+Seats and the CRM's list price break it long before automation volume does. Three pressure points, in the order a growing agency meets them.
+
+### Who should not buy this
+Not the $44 build if you are two people — HubSpot free plus Make free is enough and costs nothing; if you need forecasting, sequences or conversation intelligence, which start on Sales Hub Professional at $90 a seat; or if a client contract demands SSO, audit logs or a named support contact.
+
+### How the pieces connect
+Connect the CRM first, then one report workflow, then the board. The CRM holds the records every automation reads, so it fixes your field names; the report is the first workflow worth automating because it has a deadline; the board comes last, because built first it becomes a second place where status has to be updated by hand.
+
+### FAQ
+For five people, HubSpot Sales Hub Starter at the $7 new-customer offer ($35 for five seats, annual) plus Make Core at $9 comes to $44, with Looker Studio and ClickUp's free plan covering reports and boards. Every figure was read from the vendor pages on 26 November 2026.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: What is the cheapest CRM and automation stack under $100 a month?
+A: For five people, HubSpot Sales Hub Starter at the current $7-per-seat new-customer offer ($35 for five seats, annual) plus Make Core at $9 a month comes to $44, with Google Looker Studio and ClickUp's free plan covering reporting and project boards at no cost. Every price was read on 26 November 2026.
+
+Q: Can a five-person agency run on free plans alone?
+A: Not the CRM. HubSpot's free tier stops at two users, which rules out a five-person team logging in. Make's free plan gives 1,000 credits but allows only two active scenarios and runs no more often than every 15 minutes. ClickUp Free Forever, with unlimited members and 100 automation actions a month, does hold project boards for a team that size.
+
+Q: Is Make or n8n cheaper per run?
+A: They charge different things. Make Core is $9 for 10,000 credits, or $0.90 per 1,000 credits, and most module actions cost one credit. n8n Cloud Starter is 20 euros for 2,500 executions, about $8.75 per 1,000, but an execution covers a whole multi-step workflow. A long workflow is far cheaper on n8n; a short, chatty one that runs often is cheaper on Make.
+
+Q: What pushes this stack over $100 a month?
+A: Seats. The fifth paid ClickUp seat adds $18 and takes the balanced build to $101.87, and HubSpot reverting from the $7 offer to its $20 list price adds $65 at five seats. Automation volume is the last thing to bind: 10,000 Make credits cover roughly 13 clients running a monthly report plus a daily three-step sync.
+
+---
+
+## Make alternatives for agencies with client sub-accounts
+URL: https://whdgus1021-png.github.io/opsstack-guide/make-alternatives-client-sub-accounts.html
+Last checked: 2026-11-28
+Summary: Make has no client sub-accounts: one team on Core and Pro, separate billing only per organisation. What systeme.io, HighLevel, n8n and Zapier cost per client.
+Headline: Make alternatives for agencies that need client sub-accounts
+
+### Does Make have client sub-accounts?
+No. Make has organisations and teams, and neither is a client sub-account. An organisation is the container that carries the pricing plan and the billing; a team is where the scenarios, connections, webhooks, data stores and keys live. The distinction matters because only one of those two can be multiplied cheaply, and it is not the one that carries authority over a client's data.
+
+### Which alternatives give an agency real client sub-accounts?
+Two of the five tools sell true sub-accounts — systeme.io and GoHighLevel — and both are marketing platforms with an automation layer, not automation engines. n8n sells projects, capped by plan. Zapier sells seats and folders on Team, and calls its separation Workspaces only on Enterprise. Make sells organisations. The table below compares what each one meters, how many client spaces you get, and what eight clients would cost.
+
+### What do eight clients actually cost on each?
+Eight clients cost $17 a month on systeme.io Startup, $29 on one Make Teams account, $72 as eight Make Core organisations, $297 on GoHighLevel Unlimited and $69 on Zapier Team — per client that is $2.13, $3.63, $9.00, $37.13 and $8.63. Divide the plan by the client count and the ranking changes completely from the sticker prices, which is why the per-client figure is the only one worth putting in a proposal.
+
+### Where does the sub-account model break?
+It breaks at three points: shared metering, client access, and what happens when the client leaves. Each platform fails differently, and the failure usually shows up in month three rather than at signup.
+
+### Who should not buy this
+Not systeme.io if the work is integration-led rather than funnel-led. Its unlimited sub-accounts are the best value here, and its connector set is a fraction of Make's 3,500 apps. Also not it if a client's automation needs more than a handful of rules on the free plan — one automation rule is the whole free allowance.
+
+### How to decide in one afternoon
+Start from who must be logged in, then from who pays, and only then from the price. Those three answers pick the tool faster than any feature comparison, because they eliminate whole categories.
+
+### Where to read next
+The engines themselves, priced per run: Make vs Zapier vs n8n. The CRM that usually sits in front: HubSpot Starter vs the free CRM. The full stack under a budget: CRM and automation under $100 a month. Client project boards and their guest billing: monday.com vs ClickUp. The report those clients receive: Sheets + Looker Studio + Make.
+
+### FAQ
+No. Make's container is the organisation — one plan, one billing relationship, one credit pool — and teams inside it hold the scenarios and connections. Plans below Teams allow a single team, so Core and Pro cannot separate one client's connections from another's. Teams at $29 a month allows several teams with team roles.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: Does Make have client sub-accounts?
+A: No. Make's container is the organisation: one pricing plan, one billing relationship and one credit pool per organisation. Inside it, teams hold the scenarios, connections, webhooks and data stores. Plans below Teams allow only one team, so a Core or Pro account cannot separate one client's connections from another's. The Teams plan, $29 a month at 10,000 credits on annual billing, allows several teams with team roles.
+
+Q: What is the cheapest way to separate eight clients on Make?
+A: Eight separate organisations on Core cost $72 a month at annual billing and give each client its own plan, billing and credit pool. One organisation on the Teams plan costs $29 and gives each client a team, but the 10,000 credits are shared and per-team credit caps are Enterprise-only. A client small enough for two active scenarios and 15-minute polling can sit in its own free organisation at $0.
+
+Q: Which alternatives actually give unlimited client sub-accounts?
+A: systeme.io includes unlimited sub-accounts on every plan, free included, and each sub-account carries the parent plan's limits at no extra cost. GoHighLevel gives three sub-accounts on Agency Starter at $97 a month and unlimited on Agency Unlimited at $297. n8n limits projects by plan: one on Starter, three on Pro, six on Business, unlimited only on Enterprise. Zapier has no sub-accounts at all below Enterprise, where it calls them Workspaces.
+
+Q: Is a client sub-account the same as a client login?
+A: Not always. systeme.io sub-accounts and GoHighLevel sub-accounts are accounts a client can sign into. Make teams and n8n projects separate data and credentials for your own staff, and a client sees them only if you create a user for them. That difference decides whether the client can log in at all or just receives an email report.
+
+Q: Can I run one n8n instance per client instead of paying for projects?
+A: Yes, and it is the cheapest isolation available: n8n's Community edition is free to self-host, and team projects are the feature it lacks, which a single-client instance does not need. Eight small servers start around 5.49 euros each a month, roughly $48 in total at 1 EUR = $1.0957. What you pay instead is the work of running, updating and monitoring eight installs.
+
+---
+
+## Zapier pricing explained: tasks, tiers and what you pay
+URL: https://whdgus1021-png.github.io/opsstack-guide/zapier-pricing-explained.html
+Last checked: 2026-12-01
+Summary: Every Zapier task tier from 750 to 2 million, read on 1 December 2026: cost per 1,000 tasks, the actions that bill 3 or 5, and who should not buy it.
+Headline: Zapier pricing explained: what a task really costs
+
+### What does Zapier cost in December 2026?
+Zapier sells four plans: Free at $0 with 100 tasks a month and one seat, Professional from $19.99 (750 tasks, annual), Team from $69 (2,000 tasks, annual, 25 users), and Enterprise by quote. On the three paid plans you choose the task tier yourself, and the tier sets the price.
+
+### What does each task tier cost, and what is the price per 1,000 tasks?
+Annual billing runs from $26.65 per 1,000 tasks at the 750-task entry to $1.69 per 1,000 at 2 million tasks. The first step is the steepest: 10,000 tasks costs $12.90 per 1,000, already less than half the entry rate, and 100,000 tasks costs $4.89.
+
+### What counts as a task, and which actions cost more than one?
+An app action costs one task, and a trigger, Filter, Formatter, Path, Delay or sub-Zap costs none. AI by Zapier is where a step stops being one task: one task on a standard model, three on an advanced model, five on a premium one, plus the same rate again for every tool call the model makes.
+
+### What does a five-person studio actually pay?
+A studio with ten clients on a monthly report, 60 leads a month and 25 invoice reminders uses about 270 tasks, which is the 750-task Professional plan at $19.99. Put a premium AI model with three tool calls on each incoming lead and the same studio needs 1,470 tasks, which is the 2,000-task tier at $49.
+
+### What happens when you run out of tasks?
+Zaps keep running, the overflow is billed per task at a higher rate than your plan's own, and everything stops at three times your plan's task limit. Pay-per-task billing is on by default for accounts created after January 2024.
+
+### Who should not buy Zapier
+Not Professional if two or more people need to log in: it is a one-seat plan, and the next seat is Team at $69. Not Zapier at all if a step needs code longer than 30 seconds, if each client needs a separate isolated account, or if the workflow is a chain of AI agents rather than app-to-app moves.
+
+### How Zapier's per-task bill compares
+Make charges $9 for 10,000 credits, or $0.90 per 1,000, with unlimited users on every plan; n8n Cloud charges €20 for 2,500 executions with unlimited users and unlimited steps. Zapier's entry plan is $19.99 for 750 tasks and one seat. The gap is an order of magnitude; what Zapier sells is the app library and a workflow nobody has to host.
+
+### FAQ
+Professional starts at $19.99 a month on annual billing for 750 tasks, $129 for 10,000 and $489 for 100,000. Team starts at $69 for 2,000 tasks with 25 users and reaches $599 at 100,000. Free covers 100 tasks and one seat. All figures read from zapier.com/pricing on 1 December 2026.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: How much does Zapier cost per month?
+A: Professional starts at $19.99 a month on annual billing for 750 tasks and rises to $129 for 10,000 tasks and $489 for 100,000. Team starts at $69 for 2,000 tasks with 25 users and reaches $599 at 100,000 tasks. Free covers 100 tasks a month and one seat. Prices read from zapier.com/pricing on 1 December 2026.
+
+Q: Is it cheaper per task to buy a bigger Zapier tier?
+A: Yes, sharply. The 750-task plan costs $26.65 per 1,000 tasks, the 10,000-task plan $12.90 and the 2 million-task plan $1.69. The step from 750 to 2,000 tasks alone cuts the unit rate by 8 per cent, and every tier after that falls further.
+
+Q: How many tasks does an AI step use in Zapier?
+A: One task on a standard model, three on an advanced model and five on a premium model, charged again at the same rate for every tool call the model makes. A premium model with three tool calls therefore costs 20 tasks for one step, against 1 for a Slack message.
+
+Q: What happens when a Zapier plan runs out of tasks?
+A: Zaps keep running and the overflow is billed per task at a higher rate than the plan's own, up to three times the plan's task limit, after which they pause until the next period. Pay-per-task billing is on by default for accounts created after January 2024 and can be switched off, in which case Zaps stop at the plan limit instead.
+
+---
+
+## Make vs Zapier vs n8n cost calculator — your monthly bill at your volume
+URL: https://whdgus1021-png.github.io/opsstack-guide/automation-cost-calculator.html
+Last checked: 2026-12-08
+Summary: Enter monthly runs and steps per run: this free calculator prices Make, Zapier and n8n Cloud on annual billing and names the plan each one needs.
+Headline: What Make, Zapier and n8n would charge you a month, at your volume
+
+### Your monthly bill
+Everything is calculated in this page. No account, nothing sent anywhere.
+
+### What each platform counts, and why the same run has three prices
+The three vendors are not selling the same thing. Make sells credits, Zapier sells tasks and n8n sells executions. One run of the six-module workflow in the example above — trigger, read a row, look up a contact, create a record, update a sheet, post to Slack — is billed like this:
+
+### Worked example: 2,000 runs of a six-step workflow
+The Zapier number is not a mistake or a scare quote. 2,000 runs × 5 tasks is 10,000 tasks, and Zapier's published annual rate at that tier is $129. The same work on Make needs 12,000 credits, which is one $9 plan plus two top-up bundles. If your team only ever builds short workflows, this is the whole decision in one line.
+
+### Where the order flips
+Volumes move the ranking. Holding the workflow at six steps and pricing each platform on its cheapest published plan that fits:
+
+### If every client needs its own workspace
+Agencies hit a cost wall that has nothing to do with volume. Make bills per organisation: one plan, one credit pool, one bill. Separate a client's connections and credits into their own organisation and you buy a second plan, however small its usage. Eight clients at Core is $72 a month before anyone has run a scenario.
+
+### The limits the monthly bill does not show
+A plan that fits your volume on paper can still be the wrong plan, because the ceiling that stops real work is usually not the volume one:
+
+### What this calculator leaves out
+VAT and sales tax. Every figure is the vendor's list price before tax, which differs by country and by whether you can reclaim it.
+
+### What to do with the number
+The calculator tells you what the platform charges. The harder figure is what the workflow is worth: the hours it gives back, the hours it takes to build, and the month it pays for itself. That is the model behind our own workbook — the same arithmetic these articles run on, with your numbers in it.
+
+### Questions this calculator gets
+Per unit of work, yes — by roughly a factor of ten at 2,000 runs of a six-step workflow. The reasons are structural: Make bills the trigger as one cheap credit, and its per-credit rate at the 10,000-credit position is $0.90 against Zapier's $12.90 per 1,000 tasks at the 10,000-task tier. What you buy with the difference is connector coverage, a simpler failure model and a much larger library of pre-built Zaps.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: Is Make really cheaper than Zapier?
+A: Per unit of work, usually yes. At 2,000 runs of a six-step workflow, Make Core comes to about $11 a month and Zapier Professional to $129, because Make counts the trigger as a cheap credit while Zapier prices 10,000 tasks at its published tier. The catch is not the arithmetic: Make's free tier caps you at two active scenarios, and its plan structure charges per organisation when clients need separated workspaces.
+
+Q: Why does n8n become the cheapest option at high volume?
+A: n8n Cloud bills one execution for a whole run, however many nodes it contains. A twenty-step workflow costs the same as a two-step one. On Make that same run consumes twenty credits and on Zapier nineteen tasks, so as steps per run grow the price gap widens in n8n's favour until its self-serve ceiling at 50,000 executions a month.
+
+Q: Are these monthly or annual prices?
+A: Every figure is annual billing, which all three vendors discount: Make shows a 15% saving, n8n's Starter is 20 euros a month billed yearly against roughly 24 monthly, and Zapier's task tiers are published on the annual rate. Paying monthly raises the bill on all three, so treat the result as the price of committing for a year.
+
+Q: Does one AI step really cost five tasks on Zapier?
+A: It depends on the model tier. A standard AI by Zapier step counts as one task, an advanced model counts three plus three per tool call, and a premium model counts five plus five per tool call. Bringing your own OpenAI or Anthropic key counts one task plus one per tool call, and you pay the model provider separately.
+
+Q: Should I self-host n8n to avoid this bill entirely?
+A: Only if the hours are genuinely free. The licence costs nothing and a 2 GB server is about $12 a month, but updates, backups and the month something breaks are real time. We price that in a separate calculator on this site: n8n self-hosted vs Cloud TCO.
+
+---
+
+## Automation ROI calculator for small agencies — hours freed, payback month
+URL: https://whdgus1021-png.github.io/opsstack-guide/automation-roi-calculator.html
+Last checked: 2026-12-08
+Summary: Put the hours your agency loses to reports and data entry into this free calculator: freed time versus billable cash, and the month the build pays back.
+Headline: What your repetitive work costs, and when the automation pays for itself
+
+### Your monthly repetition
+Start with your own hours. Coverage is how much of each job the automation absorbs.
+
+### The arithmetic, line by line
+Four formulas, in the order the calculator applies them. Nothing else is hidden in the result.
+
+### Worked example: the four jobs at the defaults
+Ten hours of reporting at 80% coverage frees eight; six hours of onboarding at 70% frees 4.2; five hours of invoicing at 75% frees 3.75; eight hours of data sync at 85% frees 6.8. That is 22.75 hours a month, or 273 hours a year — five and a half working weeks.
+
+### What actually automates well, and what does not
+The coverage number is where these sums go wrong, always in the optimistic direction. The work that survives contact with an automation has three properties: the same inputs every time, a decision that can be written as a rule, and a failure that is cheap to notice.
+
+### The capacity question nobody prices
+If your team is not at capacity, freed hours are worth what you would pay for the same time as slack: nothing on the invoice, a lot on the P&L over a year. Two ways to count it, both defensible:
+
+### What this calculator leaves out
+The cost of a wrong run. An automation that sends the wrong report to eight clients costs more than the hours it saved. Weight the jobs where a mistake is expensive accordingly.
+
+### Turn the estimate into a decision
+A payback month is enough to start, not enough to convince a partner or a client. The model behind our own workbook has the parts this page keeps short: a sensitivity grid across adoption rates, a twelve-month cash view, and the five stop signals that mean the answer is no.
+
+### Questions this calculator gets
+Because that number describes revenue you did not lose, not money you gained. If nobody was going to buy those hours, the client rate overstates the benefit by roughly the conversion share. The full value is still shown — it just is not called cash.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: Why does the calculator not treat every freed hour as money?
+A: Because most freed hours turn into capacity, not an invoice. Unless the team was at capacity and turning work away, saved time does not arrive in the bank account: it becomes slack, better margins on fixed-fee work, or simply a shorter week. The calculator asks what share of freed hours you expect to convert to billable work and only counts that share as cash, while showing the full value of the time separately.
+
+Q: What share of a repetitive task can realistically be automated?
+A: Between 60% and 85% for recurring work with stable inputs and fixed logic: scheduled reports, invoice generation, onboarding checklists, and copying data between tools. Below 50% is usual when the process changes every week, needs judgement on each run, or has clients who do not format their inputs consistently. Set the coverage per job rather than assuming one number for everything.
+
+Q: Should build hours be counted at the billing rate?
+A: Count them at the internal cost of an hour, which is usually below the client rate: wage plus overhead, not the price list. A build that takes 24 hours at $65 costs $1,560 in time even when nobody invoices it, and it is the number the payback month divides by. If you hire the build out, use the invoice instead.
+
+Q: What payback period makes an automation worth doing?
+A: Under three months is comfortable for anything internal and reversible. Three to six months is normal for work that also removes errors or shortens client turnaround. Beyond six months, the process usually needs simplifying before it is automated, because a workflow that takes half a year to pay back rarely survives long enough to do it.
+
+Q: Does the calculator include the tools it would need?
+A: Yes, as one monthly figure you enter. If you do not know it yet, price the platform first in our Make vs Zapier vs n8n cost calculator at the run volume the workflow will have; for a typical agency reporting build the platform line lands between $10 and $60 a month.
+
+---
+
+## n8n self-hosted vs Cloud TCO calculator — break-even in minutes a month
+URL: https://whdgus1021-png.github.io/opsstack-guide/n8n-tco-calculator.html
+Last checked: 2026-12-08
+Summary: Price self-hosted n8n against n8n Cloud: server, backups, setup and upkeep hours. The result is a break-even in maintenance minutes a month, not a slogan.
+Headline: n8n self-hosted vs Cloud, priced with the hours in it
+
+### Your two bills
+Change the server and the hours; the cloud side follows your execution volume.
+
+### The part that is actually cheap
+The server really is the small line. Two providers cover almost every agency instance, and both add about 20% for backups:
+
+### The part that is not
+n8n asks to be updated at least monthly. Add a backup you have restored at least once, a database that grows, disk and memory checks, and the ordinary hour when a credential stops working. One to three hours a month is a fair range for a single instance, and it does not go down over time.
+
+### The break-even, in minutes
+Restating the same sum as a question you can answer in a week rather than a year:
+
+### The licence line an agency must not cross
+Self-hosted n8n is not open source in the usual sense. The Sustainable Use License grants use for your own internal business purposes. Running the Community Edition as something you sell, or hosting it on behalf of clients as a service, is outside that grant and needs a commercial agreement with n8n.
+
+### What this calculator leaves out
+Egress and storage. Small at these volumes, not zero once execution data and files accumulate.
+
+### When to self-host anyway
+This is not an argument against self-hosting. It is an argument for doing it for the right reason, because the cost is real and the reason should be worth it:
+
+### Put your own numbers on the decision
+A hosting decision is one line of a bigger model: what the automation returns, what the platform costs, and what the build consumed. Our workbook is that model with the formulas visible, so a partner can audit the assumption instead of trusting the total.
+
+### Questions this calculator gets
+One to three for a single instance, and more once queue mode is on. The lower end assumes nothing breaks, which is a monthly assumption rather than a yearly one. Set the slider to 1 and then to 3: the decision usually flips between them, and that is the point.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: How much maintenance does a self-hosted n8n really need?
+A: Plan on one to three hours a month for a single-instance setup: n8n asks to be updated at least monthly, the database needs backups you have actually restored once, and certificates and disk need checking. The month something breaks costs more. Above 50,000 executions a month queue mode adds Postgres and Redis to maintain.
+
+Q: What is the break-even upkeep against n8n Cloud Pro?
+A: It depends on your hourly value and what the server costs. With a $12 DigitalOcean droplet and its 20% backup charge, the cash line is about $14.40 a month against Cloud Pro at roughly $54: at $65 an hour, self-hosting can absorb about 37 minutes of maintenance a month before Cloud is cheaper. Move the hourly value above $100 and that window closes.
+
+Q: Can an agency host n8n for its clients?
+A: The Community Edition is licensed under the Sustainable Use License for your own internal business purposes. Running it as a service you sell or host on behalf of clients sits outside that grant and needs a commercial agreement with n8n. Hosting your own agency's workflows is internal use.
+
+Q: What does the calculator leave out of the self-hosted bill?
+A: Egress traffic, backup storage once the database grows, a staging copy, monitoring, the cost of an outage nobody noticed, and the hour spent rebuilding an instance whose encryption key was not backed up. It also excludes VAT, which Hetzner and DigitalOcean add depending on your billing country.
+
+Q: When is self-hosting the right answer even if it costs more?
+A: When you need something Cloud does not sell at this price: custom nodes, bash and Python steps, credentials that must not leave your infrastructure, an execution ceiling above 50,000 without an Enterprise contract, or a data-residency requirement from a client. Those are reasons to pay more, not reasons to pretend the server is free.
+
+---
+
+## About & editorial policy — OpsStack Guide
+URL: https://whdgus1021-png.github.io/opsstack-guide/about.html
+Last checked: 2026-11-22
+Summary: Who publishes OpsStack Guide, how prices are checked, how the site is funded, and how corrections work.
+Headline: About OpsStack Guide
+
+### What this is
+OpsStack Guide publishes comparisons and build guides for the person who owns operations at a three-to-fifty-person agency: the one who set up the automations, pays the software bill, and gets asked why the monthly report was late.
+
+### Who writes it
+OpsStack Guide is written and maintained by its editors, who build and run these automations in their own work. We do not publish personal biographies or client names, and we do not name the agencies whose workflows informed a comparison. When an article describes an operational failure — a task limit hit mid-delivery, a dashboard showing stale numbers — it is a pattern we have seen or reproduced, not a quotation from a named client.
+
+### How prices are checked
+Primary sources only. Vendor pricing pages, product documentation and — where a vendor publishes one — the legal price catalog. Never another review site's table.
+
+### How it is funded
+Through affiliate commissions. If you subscribe to a tool after following a link from this site, the vendor may pay us a percentage at no additional cost to you. We take no payment for placement, no sponsored articles, and no vendor review of drafts before publication. The affiliate disclosure lists the programmes we work with and what that means for you.
+
+### Corrections
+Prices move. If something on this site no longer matches the vendor's page, open an issue on the public repository with the page and what you see. Substantive corrections are applied to the article with the date, rather than silently edited out.
+
+### Contact
+The repository's issue tracker is the contact channel: github.com/whdgus1021-png/opsstack-guide/issues. It is public, which keeps corrections visible and means we do not ask readers for personal details to reach us.
+
+### Disclaimer
+Nothing here is legal, tax or financial advice. Software pricing and licensing change without notice, and licence terms — especially the self-hosting terms of open-core products — must be read at the source before you depend on them commercially. We link to the primary documents wherever a claim depends on one.
+
+---
+
+## Affiliate disclosure — OpsStack Guide
+URL: https://whdgus1021-png.github.io/opsstack-guide/affiliate-disclosure.html
+Last checked: 2026-11-22
+Summary: How OpsStack Guide earns money, which affiliate programmes it uses, and what that does and does not affect in our reviews.
+Headline: Affiliate disclosure
+
+### The short version
+OpsStack Guide earns money through affiliate commissions. If you click a link to a product on this site and then buy a subscription, the vendor may pay us a percentage of that subscription, usually for the first year and sometimes for the life of the account. You pay the same price you would pay without us. The commission comes out of the vendor's marketing budget, not your invoice.
+
+### Programmes we take part in
+Where a link on this site is an affiliate link, it points to the vendor's own sign-up page with an identifier attached. Links to these vendors may carry that identifier:
+
+### Our own products
+We sell two spreadsheet tools of our own on Whop and Gumroad: the AI Automation ROI & Ops Cost Calculator Pack at $49 and a Team Pack at $99. Links to them appear on the home page and in a labelled block near the end of our articles. They are not affiliate links: we are the seller, and the money is ours whether or not you ever click. They are planning models, not accounting or legal advice.
+
+### What that does not buy
+No paid placement. Nobody can pay to appear in an article, to move up a table, or to be described as a "best buy".
+
+### How you can tell
+Outbound links to a vendor's sign-up or pricing page are marked rel="sponsored" in the page source, which is the machine-readable version of this disclosure. Article pages carry a short disclosure above the first section, not buried in a footer.
+
+### The rules we are following
+This disclosure follows the US Federal Trade Commission's guidance on endorsements and testimonials (16 CFR Part 255), which requires a clear and conspicuous disclosure of material connections between a publisher and the products it recommends. Readers in the EU and UK have equivalent disclosure requirements under consumer protection rules; the same text applies.
+
+### What we do not do
+We do not buy traffic, run pop-ups that hide content behind an email address, or use tracking pixels. Our own pages set no cookies. Page views are counted with a cookie-free analytics script that stores no personal data, sets no cookie and needs no consent banner; it tells us how many people read a page and where they arrived from, nothing about who they are. The email signup form at the foot of a page is served by our email provider and is the only part of the site that asks for anything; the privacy page says wha
+
+### Questions
+Ask in the public issue tracker: github.com/whdgus1021-png/opsstack-guide/issues.
+
+---
+
+## Privacy — OpsStack Guide
+URL: https://whdgus1021-png.github.io/opsstack-guide/privacy.html
+Last checked: 2026-11-22
+Summary: What OpsStack Guide collects: the email list and the address you give it, systeme.io as the processor, cookie-free page counts, hosting logs, and how to unsubscribe or ask for erasure.
+Headline: Privacy
+
+### What we do not collect
+Our own pages set no cookies, no tracking pixels, no advertising tags and no user accounts. There is no comment system, and nothing on this site profiles you across pages. Reading an article requires nothing from you and records nothing about you beyond the page count below.
+
+### The email list
+If you fill in the form at the bottom of a page — your first name, last name and email address, with the consent box ticked — we store that address so we can send you the OpsStack Dispatch: an email when a new comparison is published or a vendor changes a plan price.
+
+### Hosting logs
+The site is served by GitHub Pages. GitHub records technical information about requests to its infrastructure — typically IP address, user agent, and the time of the request — as part of operating the service and defending it against abuse. That processing is GitHub's, governed by the GitHub Privacy Statement, and we do not receive those logs in a form that identifies readers.
+
+### Affiliate links
+When you click a link to a vendor's site, you leave this site and the vendor's own privacy policy applies. If the link carries an affiliate identifier, the vendor records that the visit came through this site — usually as a cookie on the vendor's domain, which is how the commission is attributed. That cookie belongs to the vendor, not to us. What we receive is aggregate: a count of referrals and conversions, not who you are.
+
+### Files and tools you open
+The spreadsheet template linked from the client reporting guide is a static CSV file, and the price-check checklist is a normal page. Opening either tells us nothing: there is no download counter and no script on the link.
+
+### If you contact us
+The contact channel is a public GitHub issue tracker. Anything you post there is public and is stored by GitHub under its terms. Please do not put personal information in an issue; if something requires privacy — an email list request, a deletion — say so without details and we will find another way.
+
+### Your rights
+For readers who never subscribed, we hold no personal data, so there is nothing to export or erase. For the email list, under the GDPR and comparable regimes you can ask to see what is held about you, have it corrected, or have it erased; ask through the channel above and it will be done. Unsubscribing is immediate and needs no request. Where the data is held by GitHub, systeme.io or a vendor you visited, a request can also go to them directly.
+
+### Changes
+The cookie-free page counter was added in November 2026. The email list and its form, processed through systeme.io, were added on 2 December 2026; this page was updated the same day, before the form went live. If the site adds anything else that touches reader data — comments, another script, another processor — this page will describe it before the feature goes live, and the date at the top will change.
+
+---
+
+## Contact — OpsStack Guide
+URL: https://whdgus1021-png.github.io/opsstack-guide/contact.html
+Last checked: 2026-12-07
+Summary: How to reach OpsStack Guide: price corrections through the public issue tracker, licence and download support for the ROI calculator pack and PyoHanjang Pro, and privacy requests.
+Headline: Contact OpsStack Guide
+
+### A price is wrong, or a page needs fixing
+Open an issue on the public repository with the page address and what you see on the vendor's site. That is the fastest channel and it keeps the correction visible to the next reader. Substantive corrections are applied with the date rather than silently edited out.
+
+### A purchase, licence key or download
+AI Automation ROI & Ops Cost pack ($49 / $99): sold on Whop and Gumroad. Reply to the receipt email you got from the store; it reaches the same inbox as this site and keeps the order reference attached.
+
+### Privacy and data requests
+The site counts page views without cookies and stores no reader profile — the privacy page lists exactly what is recorded. If a request needs privacy, write through one of the two channels above and say what you need without putting personal details in the public issue.
+
+### What we do not offer
+No phone support, no direct messages and no paid placement. We do not take payment for a place in a comparison table, and we do not review drafts with a vendor before publication.
