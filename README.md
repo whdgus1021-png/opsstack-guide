@@ -16,6 +16,8 @@ client-reporting-automation.html
 monday-vs-clickup-client-tracking.html
 best-crm-automation-stack-under-100.html   stack pricing under $100/month
 make-alternatives-client-sub-accounts.html  client sub-accounts across Make, systeme.io, GoHighLevel, n8n, Zapier
+systeme-io-vs-kajabi-pricing.html     funnel builder pricing, cost per 1,000 contacts, eight-client bill
+skool-vs-circle-vs-whop-fees.html     paid-community platforms: fees, break-even revenue, bill at 40 and 200 members
 about.html                      editorial policy
 affiliate-disclosure.html       FTC 16 CFR 255 disclosure
 privacy.html
@@ -40,6 +42,9 @@ Every outbound vendor link that can become an affiliate link carries `data-aff="
 | `hubspot` | HubSpot | `https://www.hubspot.com/products/crm?<param>` |
 | `monday` | monday.com | monday.com affiliate link once a code exists; official pricing URL until then |
 | `clickup` | ClickUp | ClickUp affiliate link once a code exists; official pricing URL until then |
+| `skool` | Skool | `https://www.skool.com/?<param>` (40% recurring; code pending) |
+| `circle` | Circle | official URL until a code exists |
+| `whop` | Whop | official URL until a code exists (Whop pays sellers' affiliates, not the platform) |
 
 To apply a code to the whole site, replace the `href` of every link with a given `data-aff` value:
 

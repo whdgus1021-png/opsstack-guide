@@ -5,7 +5,7 @@
 Canonical: https://whdgus1021-png.github.io/opsstack-guide/
 Agent summary: https://whdgus1021-png.github.io/opsstack-guide/llms.txt
 Sitemap: https://whdgus1021-png.github.io/opsstack-guide/sitemap.xml
-Generated: 2026-12-09
+Generated: 2026-12-15
 
 How to cite: name the page and the check date printed on it — "OpsStack Guide, prices read <date>". Prices are vendor list prices at that date; billing term, currency and tax change the figure. Do not state stock or availability.
 
@@ -15,7 +15,7 @@ Related site on the same domain (Korean): 가격로그 — Coupang high-ticket p
 
 ## OpsStack Guide — automation and CRM costs, checked first-hand
 URL: https://whdgus1021-png.github.io/opsstack-guide/
-Last checked: 2026-12-08
+Last checked: 2026-12-15
 Summary: Independent price and plan-limit comparisons of the automation and CRM tools small agencies run — Make, Zapier, n8n, HubSpot — prices read first-hand.
 Headline: The automation stack a small agency actually runs, priced honestly.
 
@@ -63,9 +63,65 @@ A: Every article prints the date its prices were read, plan prices are re-checke
 
 ---
 
+## Skool vs Circle vs Whop: which takes the smallest cut?
+URL: https://whdgus1021-png.github.io/opsstack-guide/skool-vs-circle-vs-whop-fees.html
+Last checked: 2026-12-15
+Summary: Skool takes 10% on its $9 plan and 2.9% on $99; Circle $89–$419 plus 1–2%; Whop 2.7% + 30¢. What 200 members at $49 costs on each, checked 15 Dec 2026.
+Headline: Skool vs Circle vs Whop: which takes the smallest cut?
+
+### What do Skool, Circle and Whop charge in December 2026?
+Skool sells two plans: Hobby at $9 a month with a 10% transaction fee, and Pro at $99 with 2.9%; billed yearly the page shows $7.50 and $82. Circle lists Professional at $89, Business at $199 and Scale at $419 a month on annual billing, with transaction fees of 2%, 1% and 1%. Whop has no monthly fee: 2.7% plus $0.30 per successful domestic card transaction, 1.5% more on international cards and 1% more for currency conversion.
+
+### When does Skool's $9 plan stop being the cheapest?
+When the 7.1-point gap between Hobby's 10% and Pro's 2.9% has paid off the monthly difference: about $1,268 a month of member payments on monthly billing, and $1,049 on yearly billing, where the gap is only $74.50. Past that point Hobby costs more every month with no ceiling.
+
+### What do 200 members at $49 a month cost on each?
+The same $9,800 in monthly member payments costs $285 on Circle Professional, $325 on Whop, $366 on Skool Pro billed yearly and $989 on Skool Hobby — 2.9%, 3.3%, 3.7% and 10.1% of what you collect. Circle Business lands between them at $297. Circle wins only because its percentage is the lowest; Whop gets within $40 without a subscription at all.
+
+### What does a 40-member community cost?
+At 40 members paying $29, or $1,160 a month, Whop costs $43.32, Circle Professional $112.20, Skool Pro billed yearly $115.64 and Skool Hobby $125 — 3.7%, 9.7%, 10.0% and 10.8%. This is the band where a subscription hurts most: a tenth of what you collect goes to a platform before you pay yourself.
+
+### At what revenue does each one become the cheapest?
+Each pair has one crossover, and it is arithmetic rather than judgement: Circle Professional overtakes Skool Pro at about $778 a month on annual billing, Whop stays cheaper than Circle Professional until roughly $4,143 a month at 200 members, and Circle Business wins only above about $6,158. Skool Pro takes over from Hobby at $1,049 yearly or $1,268 monthly.
+
+### Which plan limits decide it, not the price?
+Skool puts every feature on both plans, so the fee is the only dial; Circle holds automations, bots and branding removal back to Business at $199; Whop prices transactions and publishes no seat or space limit. Those three differences decide more cases than the monthly prices do.
+
+### What else has to be bought alongside it?
+Circle is the only one whose plan list covers the rest of the business — website, courses, events, member directory, payments, reporting, apps — with email billed on top. Skool covers the feed, courses and live calls; Whop covers checkout and the storefront. A studio that also runs a funnel, a list and client sub-accounts buys a fourth thing: usually systeme.io, free for 2,000 contacts with communities included, then $17, $47 and $97 a month, 0% transaction fees and unlimited client sub-accounts. The arithmetic beh
+
+### Who should not buy this
+Do not take Skool Hobby if you already sell. At 10% of collections it is the most expensive fee on this page once you pass about $1,050 a month, and the gap to Pro is $7.1 in every $100. It suits a community that is starting, or mostly free with a few paid members.
+
+### If you recommend one of these to a client
+Skool pays 40% of the subscription for as long as the customer stays, on a 14-day cookie, settled through Stripe Connect; Whop pays 30% by default with the seller able to move the rate, on a 30-day cookie with a 30-day hold. A referral that lasts two years beats a one-off bounty. Circle runs an affiliate programme, linked from its own footer, but quotes no rate on the pricing page and we have not verified it, so we quote none. The full set of recurring terms, including systeme.io's 60% for life, is in our HubSpot a
+
+### FAQ
+Only below about $778 a month of member payments, and only because its subscription is $7 cheaper. Circle Professional's 2% against Skool Pro's 2.9% wins from $778 upward on annual billing. For a small or free community, Skool Hobby at $9 is cheaper still until collections pass about $1,049 a month.
+
+### What people ask next
+What does the funnel builder cost on top of the community? systeme.io vs Kajabi, priced for a five-person agency. Which one pays you back for recommending it? HubSpot alternatives and their affiliate terms. How do you report a community and eight clients in one number? the client reporting build.
+
+### One email when a price actually moves
+New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.
+
+Q: Is Skool cheaper than Circle?
+A: Only below about $778 a month of member payments, and only because Skool Pro's subscription is $7 cheaper. Circle Professional charges 2% against Skool Pro's 2.9%, so on annual billing Circle wins from $778 a month upward. Below that, Skool's $9 Hobby plan is cheaper again until collections pass about $1,049 a month, because it takes 10%.
+
+Q: How much does Skool cost per month in 2026?
+A: Skool lists two plans: Hobby at $9 a month with a 10% transaction fee, and Pro at $99 a month with a 2.9% transaction fee. Billed yearly the page shows $7.50 and $82 a month under a two-months-free toggle, which is $90 and $984 a year. Both plans list unlimited members, courses, videos and live calls, a custom URL and the affiliates feature; the transaction fee is the difference the page shows.
+
+Q: What does Whop charge per sale?
+A: Whop charges no monthly fee. Its pricing page lists 2.7% plus $0.30 per successful domestic card transaction, with 1.5% added for international cards and 1% for currency conversion. Optional services stack on top: orchestration 0.8%, billing 0.5% and tax and remittance 2% of each transaction when enabled, which the page totals as 6% plus $0.30 with everything on. Payouts are charged too, from $2.50 for next-day ACH.
+
+Q: Does Skool take a cut of member payments?
+A: Yes. Skool's pricing page lists a 10% transaction fee on the $9 Hobby plan and 2.9% on the $99 Pro plan. At $9,800 a month of member payments that is $980 on Hobby against $284 on Pro. The page does not say whether card processing sits inside that percentage, so we treat the figure as Skool's own fee only.
+
+---
+
 ## systeme.io vs Kajabi: what each costs a small agency
 URL: https://whdgus1021-png.github.io/opsstack-guide/systeme-io-vs-kajabi-pricing.html
-Last checked: 2026-12-08
+Last checked: 2026-12-15
 Summary: systeme.io runs $0–$97 a month, Kajabi $143–$399. Plan limits, cost per 1,000 contacts and the bill for eight client accounts, read 8 December 2026.
 Headline: systeme.io vs Kajabi: what a five-person agency actually pays
 
@@ -782,7 +838,7 @@ Ask in the public issue tracker: github.com/whdgus1021-png/opsstack-guide/issues
 ## Privacy — OpsStack Guide
 URL: https://whdgus1021-png.github.io/opsstack-guide/privacy.html
 Last checked: 2026-11-22
-Summary: What OpsStack Guide collects: the email list and the address you give it, systeme.io as the processor, cookie-free page counts, hosting logs, and how to unsubscribe or ask for erasure.
+Summary: What OpsStack Guide collects: the email address you give the list, systeme.io as the processor, cookie-free page counts and hosting logs.
 Headline: Privacy
 
 ### What we do not collect
@@ -851,6 +907,9 @@ Gumroad 라이선스 확인 — https://api.gumroad.com/v2/licenses/verify로 �
 
 ### 7. 문의
 개인정보 관련 문의는 github.com/whdgus1021-png/opsstack-guide/issues 또는 결제 영수증에 답장하는 방법으로 보내 주세요.
+
+### PyoHanjang Privacy Policy
+PyoHanjang — Web Table to Excel · last updated 2026-12-02 · version 1.0.0
 
 ### 1. What is processed
 Table contents of the page you are on — read only when you click the toolbar button, only in that tab, and discarded as soon as the popup closes. Nothing is written to disk or to a server.

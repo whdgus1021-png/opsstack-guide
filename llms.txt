@@ -14,6 +14,7 @@
 - [Make alternatives for agencies with client sub-accounts](https://whdgus1021-png.github.io/opsstack-guide/make-alternatives-client-sub-accounts.html): Make's lack of client sub-accounts and what systeme.io, GoHighLevel, n8n and Zapier cost per client.
 - [Best CRM and automation stack under $100 a month](https://whdgus1021-png.github.io/opsstack-guide/best-crm-automation-stack-under-100.html): three stacks for a five-person agency with every price re-read from the vendor page, and the seat maths that breaks the $100 line.
 - [Automate the monthly client report](https://whdgus1021-png.github.io/opsstack-guide/client-reporting-automation.html): a copyable Sheets + Looker Studio + Make build, cost and setup time, and the caching trap to avoid.
+- [Skool vs Circle vs Whop: which takes the smallest cut?](https://whdgus1021-png.github.io/opsstack-guide/skool-vs-circle-vs-whop-fees.html): paid-community platform fees read 15 December 2026, the bill at 40 and 200 paying members, and the monthly revenue at which each platform becomes the cheapest.
 
 ## Free calculators (no sign-up, run in the browser)
 - [Make vs Zapier vs n8n cost calculator](https://whdgus1021-png.github.io/opsstack-guide/automation-cost-calculator.html): enter monthly runs and steps per run to get the monthly bill and the plan each tool needs.
