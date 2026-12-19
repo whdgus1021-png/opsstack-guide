@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
-<link rel="stylesheet" href="styles.css?v=20261209a">
+<link rel="stylesheet" href="styles.css?v=20261219a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
 {
@@ -48,27 +48,27 @@
         {
           "@type": "Question",
           "name": "Is Make really cheaper than Zapier?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Per unit of work, usually yes. At 2,000 runs of a six-step workflow, Make Core comes to about $11 a month and Zapier Professional to $129, because Make counts the trigger as a cheap credit while Zapier prices 10,000 tasks at its published tier. The catch is not the arithmetic: Make's free tier caps you at two active scenarios, and its plan structure charges per organisation when clients need separated workspaces." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Per unit of work, yes — by roughly a factor of ten at 2,000 runs of a six-step workflow. The reasons are structural: Make bills the trigger as one cheap credit, and its per-credit rate at the 10,000-credit position is $0.90 against Zapier's $12.90 per 1,000 tasks at the 10,000-task tier. What you buy with the difference is connector coverage, a simpler failure model and a much larger library of pre-built Zaps." }
         },
         {
           "@type": "Question",
-          "name": "Why does n8n become the cheapest option at high volume?",
-          "acceptedAnswer": { "@type": "Answer", "text": "n8n Cloud bills one execution for a whole run, however many nodes it contains. A twenty-step workflow costs the same as a two-step one. On Make that same run consumes twenty credits and on Zapier nineteen tasks, so as steps per run grow the price gap widens in n8n's favour until its self-serve ceiling at 50,000 executions a month." }
+          "name": "Why is n8n cheaper at high volume?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Because the execution is not divisible. A twenty-node workflow is one execution, so a heavy workflow that would cost 20 credits on Make or 19 tasks on Zapier still costs one unit. At ten steps and 50,000 runs a month, n8n's 50,000-execution tier is $144 against Make's $450 on the same arithmetic." }
         },
         {
           "@type": "Question",
-          "name": "Are these monthly or annual prices?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Every figure is annual billing, which all three vendors discount: Make shows a 15% saving, n8n's Starter is 20 euros a month billed yearly against roughly 24 monthly, and Zapier's task tiers are published on the annual rate. Paying monthly raises the bill on all three, so treat the result as the price of committing for a year." }
+          "name": "Are these annual or monthly prices?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Annual, throughout. The vendors discount for prepayment: Make shows 15%, n8n's Starter drops from $24 billed monthly to €20 billed yearly, and Zapier publishes its task tiers on the annual rate. Monthly billing raises all three, Zapier's lower tiers most of all." }
         },
         {
           "@type": "Question",
-          "name": "Does one AI step really cost five tasks on Zapier?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It depends on the model tier. A standard AI by Zapier step counts as one task, an advanced model counts three plus three per tool call, and a premium model counts five plus five per tool call. Bringing your own OpenAI or Anthropic key counts one task plus one per tool call, and you pay the model provider separately." }
+          "name": "What does one AI step cost?",
+          "acceptedAnswer": { "@type": "Answer", "text": "On Zapier, a standard AI by Zapier step is one task, an advanced model is three plus three per tool call, and a premium model is five plus five per tool call. Bringing your own OpenAI or Anthropic key is one task plus one per tool call, and you pay the provider separately. On Make, AI-provider actions can consume more than one credit each." }
         },
         {
           "@type": "Question",
-          "name": "Should I self-host n8n to avoid this bill entirely?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Only if the hours are genuinely free. The licence costs nothing and a 2 GB server is about $12 a month, but updates, backups and the month something breaks are real time. We price that in a separate calculator on this site: n8n self-hosted vs Cloud TCO." }
+          "name": "Should I self-host n8n instead?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The licence is free and the server is about $12 a month. The decision is whether your upkeep hours are worth less than the difference to n8n Cloud, which is often only $30–40 a month. The TCO calculator gives you the break-even in minutes per month." }
         }
       ]
     }
@@ -274,7 +274,7 @@
       <h3>What does one AI step cost?</h3>
       <p>On Zapier, a standard AI by Zapier step is one task, an advanced model is three plus three per tool call, and a premium model is five plus five per tool call. Bringing your own OpenAI or Anthropic key is one task plus one per tool call, and you pay the provider separately. On Make, AI-provider actions can consume more than one credit each.</p>
       <h3>Should I self-host n8n instead?</h3>
-      <p>The licence is free and the server is about $12 a month. The decision is whether your upkeep hours are worth less than the difference to n8n Cloud — which is often only $30–40 a month. The <a href="n8n-tco-calculator.html">TCO calculator</a> gives you the break-even in minutes per month.</p>
+      <p>The licence is free and the server is about $12 a month. The decision is whether your upkeep hours are worth less than the difference to n8n Cloud, which is often only $30–40 a month. The <a href="n8n-tco-calculator.html">TCO calculator</a> gives you the break-even in minutes per month.</p>
 
       <p class="tnote" style="margin-top:2.5em">Prices read from make.com/pricing, zapier.com/pricing and n8n.io/pricing on 2 December 2026, annual billing. Zapier's task-tier table is the one in our <a href="zapier-pricing-explained.html">pricing breakdown</a>, checked 1 December 2026. Calculator results are estimates, not a quote; vendor prices change without notice.</p>
 

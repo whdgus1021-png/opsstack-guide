@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
-<link rel="stylesheet" href="styles.css?v=20261209a">
+<link rel="stylesheet" href="styles.css?v=20261219a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
 {
@@ -46,28 +46,28 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Why does the calculator not treat every freed hour as money?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Because most freed hours turn into capacity, not an invoice. Unless the team was at capacity and turning work away, saved time does not arrive in the bank account: it becomes slack, better margins on fixed-fee work, or simply a shorter week. The calculator asks what share of freed hours you expect to convert to billable work and only counts that share as cash, while showing the full value of the time separately." }
+          "name": "Why not just multiply saved hours by the client rate?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Because that number describes revenue you did not lose, not money you gained. If nobody was going to buy those hours, the client rate overstates the benefit by roughly the conversion share. The full value is still shown; it is just not called cash." }
         },
         {
           "@type": "Question",
-          "name": "What share of a repetitive task can realistically be automated?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Between 60% and 85% for recurring work with stable inputs and fixed logic: scheduled reports, invoice generation, onboarding checklists, and copying data between tools. Below 50% is usual when the process changes every week, needs judgement on each run, or has clients who do not format their inputs consistently. Set the coverage per job rather than assuming one number for everything." }
+          "name": "What coverage should I use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Match it to the job rather than picking one number. Stable, rule-based work with the same sources lands at 75–90%; anything needing judgement on each run sits below 40%. Erring 10 points low is the difference between a business case that survives and one that embarrasses you in month two." }
         },
         {
           "@type": "Question",
-          "name": "Should build hours be counted at the billing rate?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Count them at the internal cost of an hour, which is usually below the client rate: wage plus overhead, not the price list. A build that takes 24 hours at $65 costs $1,560 in time even when nobody invoices it, and it is the number the payback month divides by. If you hire the build out, use the invoice instead." }
+          "name": "Is a three-month payback good?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For internal work, yes. The build is recovered inside a quarter, and the workflow then contributes margin or capacity every month. Between three and six months is defensible when the automation also removes errors or shortens a client turnaround. Past six months, simplify the process first." }
         },
         {
           "@type": "Question",
-          "name": "What payback period makes an automation worth doing?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Under three months is comfortable for anything internal and reversible. Three to six months is normal for work that also removes errors or shortens client turnaround. Beyond six months, the process usually needs simplifying before it is automated, because a workflow that takes half a year to pay back rarely survives long enough to do it." }
+          "name": "Where do the tool costs come from?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You enter one monthly figure. If you have not chosen a platform yet, the cost calculator prices Make, Zapier and n8n at the run volume your workflow will have. Most reporting builds land between $10 and $60 a month in platform fees." }
         },
         {
           "@type": "Question",
-          "name": "Does the calculator include the tools it would need?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, as one monthly figure you enter. If you do not know it yet, price the platform first in our Make vs Zapier vs n8n cost calculator at the run volume the workflow will have; for a typical agency reporting build the platform line lands between $10 and $60 a month." }
+          "name": "Does this work for a single freelancer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, with a higher conversion share. A solo operator at capacity who turns work away converts saved hours to billable time more directly than a team with slack, which is why the same automation can pay back twice as fast for one and not at all for the other." }
         }
       ]
     }
@@ -260,7 +260,7 @@
 
       <h2 id="faq">Questions this calculator gets</h2>
       <h3>Why not just multiply saved hours by the client rate?</h3>
-      <p>Because that number describes revenue you did not lose, not money you gained. If nobody was going to buy those hours, the client rate overstates the benefit by roughly the conversion share. The full value is still shown — it just is not called cash.</p>
+      <p>Because that number describes revenue you did not lose, not money you gained. If nobody was going to buy those hours, the client rate overstates the benefit by roughly the conversion share. The full value is still shown; it is just not called cash.</p>
       <h3>What coverage should I use?</h3>
       <p>Match it to the job rather than picking one number. Stable, rule-based work with the same sources lands at 75–90%; anything needing judgement on each run sits below 40%. Erring 10 points low is the difference between a business case that survives and one that embarrasses you in month two.</p>
       <h3>Is a three-month payback good?</h3>

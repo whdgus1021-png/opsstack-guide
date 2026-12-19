@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
-<link rel="stylesheet" href="styles.css?v=20261209a">
+<link rel="stylesheet" href="styles.css?v=20261219a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
 {
@@ -46,28 +46,28 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How much maintenance does a self-hosted n8n really need?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Plan on one to three hours a month for a single-instance setup: n8n asks to be updated at least monthly, the database needs backups you have actually restored once, and certificates and disk need checking. The month something breaks costs more. Above 50,000 executions a month queue mode adds Postgres and Redis to maintain." }
+          "name": "How many hours a month does self-hosting really take?",
+          "acceptedAnswer": { "@type": "Answer", "text": "One to three for a single instance, and more once queue mode is on. The lower end assumes nothing breaks, which is a monthly assumption rather than a yearly one. Set the slider to 1 and then to 3: the decision usually flips between them, and that is the point." }
         },
         {
           "@type": "Question",
-          "name": "What is the break-even upkeep against n8n Cloud Pro?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It depends on your hourly value and what the server costs. With a $12 DigitalOcean droplet and its 20% backup charge, the cash line is about $14.40 a month against Cloud Pro at roughly $54: at $65 an hour, self-hosting can absorb about 37 minutes of maintenance a month before Cloud is cheaper. Move the hourly value above $100 and that window closes." }
+          "name": "Isn't Cloud expensive at high volume?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, above 50,000 executions: there is no self-serve plan, so the choice is a $144 tier, an Enterprise quote, or your own server. That is the volume where self-hosting genuinely wins on cash, and where you will also be maintaining Postgres and Redis." }
         },
         {
           "@type": "Question",
-          "name": "Can an agency host n8n for its clients?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The Community Edition is licensed under the Sustainable Use License for your own internal business purposes. Running it as a service you sell or host on behalf of clients sits outside that grant and needs a commercial agreement with n8n. Hosting your own agency's workflows is internal use." }
+          "name": "What about Cloud Starter at €20?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Starter's 2,500 executions and five-minute execution cap rarely fit an agency's production work, and its cash line is close to the server's once backups are counted. Against Starter, self-hosting has almost no financial room at all." }
         },
         {
           "@type": "Question",
-          "name": "What does the calculator leave out of the self-hosted bill?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Egress traffic, backup storage once the database grows, a staging copy, monitoring, the cost of an outage nobody noticed, and the hour spent rebuilding an instance whose encryption key was not backed up. It also excludes VAT, which Hetzner and DigitalOcean add depending on your billing country." }
+          "name": "Can I host n8n for my clients?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not under the Community licence as a service you sell. Internal business purposes covers your own agency's workflows; operating instances on behalf of clients needs a commercial agreement with n8n. Read the licence text before designing a product on it." }
         },
         {
           "@type": "Question",
-          "name": "When is self-hosting the right answer even if it costs more?",
-          "acceptedAnswer": { "@type": "Answer", "text": "When you need something Cloud does not sell at this price: custom nodes, bash and Python steps, credentials that must not leave your infrastructure, an execution ceiling above 50,000 without an Enterprise contract, or a data-residency requirement from a client. Those are reasons to pay more, not reasons to pretend the server is free." }
+          "name": "Does this include the AI model costs?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Whether you run Cloud or your own server, model API calls are billed by OpenAI, Anthropic or whoever you use, outside both bills." }
         }
       ]
     }
@@ -211,7 +211,7 @@
       </div>
       <p>Against Cloud Starter at €20 or Pro at €50, that looks unbeatable — and on cash alone, it is. What the table cannot show is that a server is not a product. It is a small production system you now operate: something to update, something to back up, something that stops at 2 a.m. and something whose TLS certificate expires quietly.</p>
 
-      <h2 id="hours">The part that is not</h2>
+      <h2 id="upkeep-hours">The part that is not on the bill</h2>
       <p>n8n asks to be updated at least monthly. Add a backup you have restored at least once, a database that grows, disk and memory checks, and the ordinary hour when a credential stops working. One to three hours a month is a fair range for a single instance, and it does not go down over time.</p>
       <p>Price that at what the hour would otherwise earn. At $65 an hour, two hours is $130 a month against a $40 gap to Cloud Pro. The arithmetic does not bend: self-hosting is a $1,560-a-year decision to save about $475 of subscription — unless the things the subscription does not do are what you actually need.</p>
 
@@ -272,7 +272,7 @@
       <h3>How many hours a month does self-hosting really take?</h3>
       <p>One to three for a single instance, and more once queue mode is on. The lower end assumes nothing breaks, which is a monthly assumption rather than a yearly one. Set the slider to 1 and then to 3: the decision usually flips between them, and that is the point.</p>
       <h3>Isn't Cloud expensive at high volume?</h3>
-      <p>Yes, above 50,000 executions: there is no self-serve plan, so the choice is a $144 tier, an Enterprise quote, or your own server. That is the volume where self-hosting genuinely wins on cash — and where you will also be maintaining Postgres and Redis.</p>
+      <p>Yes, above 50,000 executions: there is no self-serve plan, so the choice is a $144 tier, an Enterprise quote, or your own server. That is the volume where self-hosting genuinely wins on cash, and where you will also be maintaining Postgres and Redis.</p>
       <h3>What about Cloud Starter at €20?</h3>
       <p>Starter's 2,500 executions and five-minute execution cap rarely fit an agency's production work, and its cash line is close to the server's once backups are counted. Against Starter, self-hosting has almost no financial room at all.</p>
       <h3>Can I host n8n for my clients?</h3>
@@ -289,7 +289,7 @@
       <ol>
         <li><a href="#calc">Your two bills</a></li>
         <li><a href="#cash">The cheap part</a></li>
-        <li><a href="#hours">The expensive part</a></li>
+        <li><a href="#upkeep-hours">The expensive part</a></li>
         <li><a href="#breakeven">Break-even in minutes</a></li>
         <li><a href="#licence">The licence line</a></li>
         <li><a href="#notincluded">What it leaves out</a></li>
