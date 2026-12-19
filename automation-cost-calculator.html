@@ -122,9 +122,9 @@
         <div class="calc-grid">
           <form id="costForm" onsubmit="return false" aria-label="Cost calculator inputs">
             <div class="field">
-              <div class="label-row"><label for="runs">Workflow runs a month</label><span class="val" id="runsVal">2,000</span></div>
+              <div class="label-row"><label for="runs">Workflow runs a month (all clients combined)</label><span class="val" id="runsVal">2,000</span></div>
               <input type="range" id="runs" min="100" max="100000" step="100" value="2000" aria-describedby="runsHint">
-              <span class="hint" id="runsHint">One run is one item processed: an order, a form entry, an email. A polling check that finds nothing is free on Zapier and n8n.</span>
+              <span class="hint" id="runsHint">One run is one item processed: an order, a form entry, an email. Enter the total across every client; the organisation slider below splits that total evenly for Make. A polling check that finds nothing is free on Zapier and n8n.</span>
             </div>
             <div class="field">
               <div class="label-row"><label for="steps">Steps per run, trigger included</label><span class="val" id="stepsVal">6</span></div>
@@ -134,7 +134,7 @@
             <div class="field">
               <div class="label-row"><label for="orgs">Client organisations on Make</label><span class="val" id="orgsVal">1</span></div>
               <input type="range" id="orgs" min="1" max="10" step="1" value="1" aria-describedby="orgsHint">
-              <span class="hint" id="orgsHint">Make bills per organisation, not per user. One per client if each client needs a separate credit pool and bill.</span>
+              <span class="hint" id="orgsHint">Make bills per organisation, not per user — one plan, one credit pool, one bill. The total runs above are split evenly across these organisations for the Make prices (each pays its own plan minimum). Zapier and n8n see the total, since they share one pool.</span>
             </div>
             <div class="field">
               <label for="fx">€ → $ rate used for n8n</label>
@@ -406,21 +406,24 @@
 
   function build() {
     var s = state();
-    var credits = s.runs * s.steps;
+    var credits = s.runs * s.steps;              // total across all clients
     var tasks = s.runs * Math.max(0, s.steps - 1);
+    var creditsPerOrg = credits / s.orgs;        // each Make organisation carries an even share
     var rows = [];
 
-    // Make
-    var makeCorePer = makeCost(credits, 0.90, 9) * s.orgs;
-    var makeProPer = makeCost(credits, 1.60, 16) * s.orgs;
+    // Make — one plan and credit pool per organisation; the total runs are split evenly between them.
+    var makeCoreOrg = makeCost(creditsPerOrg, 0.90, 9);
+    var makeProOrg = makeCost(creditsPerOrg, 1.60, 16);
+    var makeCorePer = makeCoreOrg * s.orgs;
+    var makeProPer = makeProOrg * s.orgs;
     rows.push({
       name: "Make", short: "Make Core",
-      plan: (credits > 10000 ? "Core + " + num(credits - 10000) + " extra credits" : "Core, 10,000 credits") + (s.orgs > 1 ? " × " + s.orgs + " organisations" : ""),
-      units: num(credits * s.orgs) + " credits", cost: makeCorePer, note: credits <= 1000 ? "Free plan's 1,000 credits would just cover this, but only two active scenarios." : ""
+      plan: (creditsPerOrg > 10000 ? "Core + " + num(Math.round(creditsPerOrg - 10000)) + " extra credits" : "Core, 10,000 credits") + (s.orgs > 1 ? " per organisation × " + s.orgs + " (" + num(Math.round(creditsPerOrg)) + " credits each)" : ""),
+      units: num(credits) + " credits" + (s.orgs > 1 ? " (" + num(Math.round(creditsPerOrg)) + " per org)" : ""), cost: makeCorePer, note: creditsPerOrg <= 1000 ? "Free plan's 1,000 credits would just cover this, but only two active scenarios." : ""
     });
     rows.push({
-      name: "Make", short: "Make Pro", plan: "Pro ($1.60 per 1,000 credits)" + (s.orgs > 1 ? " × " + s.orgs : ""),
-      units: num(credits * s.orgs) + " credits", cost: makeProPer, note: "Next tier up: priority execution, custom variables, 250 MB files."
+      name: "Make", short: "Make Pro", plan: "Pro ($1.60 per 1,000 credits)" + (s.orgs > 1 ? " per organisation × " + s.orgs + " (" + num(Math.round(creditsPerOrg)) + " credits each)" : ""),
+      units: num(credits) + " credits" + (s.orgs > 1 ? " (" + num(Math.round(creditsPerOrg)) + " per org)" : ""), cost: makeProPer, note: "Next tier up: priority execution, custom variables, 250 MB files."
     });
 
     // Zapier
@@ -476,13 +479,13 @@
     var gap = (makeRow && zapRow && zapRow.cost && makeRow.cost) ? zapRow.cost / makeRow.cost : null;
     el.stats.innerHTML =
       '<div class="stat good"><span class="k">Lowest here</span><span class="v">' + (best ? usd(best.cost) : "—") + '</span><span class="sub">' + (best ? best.short : "no published plan") + ' per month</span></div>' +
-      '<div class="stat"><span class="k">Your units</span><span class="v">' + num(credits) + '</span><span class="sub">Make credits; ' + num(tasks) + ' Zapier tasks</span></div>' +
+      '<div class="stat"><span class="k">Your units</span><span class="v">' + num(credits) + '</span><span class="sub">Make credits' + (s.orgs > 1 ? ' across ' + s.orgs + ' organisations' : '') + '; ' + num(tasks) + ' Zapier tasks</span></div>' +
       '<div class="stat"><span class="k">Zapier ÷ Make</span><span class="v">' + (gap ? (gap >= 100 ? Math.round(gap) : gap.toFixed(1)) + "×" : "—") + '</span><span class="sub">same workflow, list price</span></div>' +
       '<div class="stat"><span class="k">Per 1,000 runs</span><span class="v">' + (best ? usd(best.cost / s.runs * 1000) : "—") + '</span><span class="sub">at the cheapest plan above</span></div>';
 
     // warnings
     var w = [];
-    if (s.orgs > 1) w.push("Make is priced here as " + s.orgs + " organisations — " + s.orgs + " separate plans and credit pools, which is what a client-separated setup needs.");
+    if (s.orgs > 1) w.push("Make is priced as " + s.orgs + " separate organisations — one plan and credit pool each. The " + num(s.runs) + " runs a month are the total across all clients, split evenly: " + num(Math.round(creditsPerOrg)) + " credits per organisation, " + usd(makeCoreOrg) + " each on Core (" + usd(makeCorePer) + " total). Zapier and n8n are priced on the same total in one shared pool.");
     if (s.runs > 2500 && s.runs <= 10000) w.push("n8n Starter's 2,500-execution allowance does not cover this volume, so Pro is the real starting point on n8n.");
     if (s.runs > 50000) w.push("Above 50,000 executions a month n8n has no self-serve plan; the comparison is Make, Zapier, or self-hosting.");
     if (s.steps > 12) w.push("At " + s.steps + " steps, Make's per-module credits and Zapier's per-action tasks scale with every step you add. n8n's bill does not move at all.");
@@ -491,16 +494,16 @@
 
     // why list
     el.why.innerHTML =
-      "<li><strong>Make:</strong> " + num(s.runs) + " runs × " + s.steps + " credits = " + num(credits) + " credits" + (s.orgs > 1 ? " × " + s.orgs + " organisations" : "") + " → " + usd(makeCorePer) + "</li>" +
+      "<li><strong>Make:</strong> " + num(s.runs) + " runs × " + s.steps + " credits = " + num(credits) + " credits" + (s.orgs > 1 ? " total, split across " + s.orgs + " organisations (" + num(Math.round(creditsPerOrg)) + " credits each, " + usd(makeCoreOrg) + " each)" : "") + " → " + usd(makeCorePer) + "</li>" +
       "<li><strong>Zapier:</strong> " + num(s.runs) + " runs × " + (s.steps - 1) + " billable actions = " + num(tasks) + " tasks" + (zp ? " → the " + zp.label + " tier, " + usd(zp.price) : " → beyond the published grid") + "</li>" +
       "<li><strong>n8n:</strong> " + num(s.runs) + " runs = " + num(s.runs) + " executions, whatever the step count" + (n8.length ? " → the cheapest rung that fits is " + n8[0].short + " at " + usd(n8[0].cost) : " → no self-serve plan") + "</li>";
 
-    el.caption.textContent = "Estimated monthly cost at " + num(s.runs) + " runs × " + s.steps + " steps" + (s.orgs > 1 ? ", " + s.orgs + " Make organisations" : "") + " · annual billing · prices checked 2 Dec 2026";
+    el.caption.textContent = "Estimated monthly cost at " + num(s.runs) + " runs × " + s.steps + " steps" + (s.orgs > 1 ? " total, split across " + s.orgs + " Make organisations" : "") + " · annual billing · prices checked 2 Dec 2026";
 
     el.copy.textContent = "Copy this as text";
     el.copy.classList.remove("done");
     el.copy.dataset.summary = "OpsStack Guide — automation cost check (prices checked 2 Dec 2026)\n" +
-      num(s.runs) + " runs/month × " + s.steps + " steps = " + num(credits) + " Make credits / " + num(tasks) + " Zapier tasks" + (s.orgs > 1 ? " / " + s.orgs + " Make organisations" : "") + "\n" +
+      num(s.runs) + " runs/month × " + s.steps + " steps = " + num(credits) + " Make credits / " + num(tasks) + " Zapier tasks" + (s.orgs > 1 ? " (total across all clients; Make split across " + s.orgs + " organisations, " + num(Math.round(creditsPerOrg)) + " credits each)" : "") + "\n" +
       rows.filter(function (r) { return r.cost !== null; }).map(function (r) { return "  " + r.short + ": " + usd(r.cost) + "/month"; }).join("\n") +
       "\nAnnual billing, list prices, excluding VAT and AI add-ons. Estimates, not a quote.";
   }
