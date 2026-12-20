@@ -816,7 +816,7 @@ OpsStack Guide earns money through affiliate commissions. If you click a link to
 Where a link on this site is an affiliate link, it points to the vendor's own sign-up page with an identifier attached. Links to these vendors may carry that identifier:
 
 ### Our own products
-We sell two spreadsheet tools of our own on Whop and Gumroad: the AI Automation ROI & Ops Cost Calculator Pack at $49 and a Team Pack at $99. Links to them appear on the home page and in a labelled block near the end of our articles. They are not affiliate links: we are the seller, and the money is ours whether or not you ever click. They are planning models, not accounting or legal advice.
+We sell two spreadsheet tools of our own on Whop and Gumroad: the Automation ROI & Ops Cost Calculator Pack at $49 and a Team Pack at $99. Links to them appear on the home page and in a labelled block near the end of our articles. They are not affiliate links: we are the seller, and the money is ours whether or not you ever click. They are planning models, not accounting or legal advice.
 
 ### What that does not buy
 No paid placement. Nobody can pay to appear in an article, to move up a table, or to be described as a "best buy".
@@ -877,7 +877,7 @@ Headline: Contact OpsStack Guide
 Open an issue on the public repository with the page address and what you see on the vendor's site. That is the fastest channel and it keeps the correction visible to the next reader. Substantive corrections are applied with the date rather than silently edited out.
 
 ### A purchase, licence key or download
-AI Automation ROI & Ops Cost pack ($49 / $99): sold on Whop and Gumroad. Reply to the receipt email you got from the store; it reaches the same inbox as this site and keeps the order reference attached.
+Automation ROI & Ops Cost pack ($49 / $99): sold on Whop and Gumroad. Reply to the receipt email you got from the store; it reaches the same inbox as this site and keeps the order reference attached.
 
 ### Privacy and data requests
 The site counts page views without cookies and stores no reader profile — the privacy page lists exactly what is recorded. If a request needs privacy, write through one of the two channels above and say what you need without putting personal details in the public issue.
