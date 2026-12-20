@@ -15,6 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
+<meta property="article:modified_time" content="2026-12-20">
 <link rel="stylesheet" href="styles.css?v=20261219a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
@@ -26,7 +27,7 @@
       "name": "n8n self-hosted vs Cloud TCO calculator",
       "url": "https://whdgus1021-png.github.io/opsstack-guide/n8n-tco-calculator.html",
       "applicationCategory": "BusinessApplication",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-20",
       "operatingSystem": "Any browser",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -114,7 +115,7 @@
     <div class="wrap">
       <div class="calc" id="calc">
         <div class="calc-head">
-          <h2>Your two bills</h2>
+          <h2>What are your two bills?</h2>
           <p>Change the server and the hours; the cloud side follows your execution volume.</p>
         </div>
         <div class="calc-grid">
@@ -195,7 +196,7 @@
         <p>Which means the question is not "is the server cheaper". It is "will this instance cost me less than half an hour a month, every month, including the bad one". If the answer is no, buy Cloud, unless you need something Cloud does not sell.</p>
       </div>
 
-      <h2 id="cash">The part that is actually cheap</h2>
+      <h2 id="cash">Which part is actually cheap?</h2>
       <p>The server really is the small line. Two providers cover almost every agency instance, and both add about 20% for backups:</p>
       <div class="table-scroll">
         <table>
@@ -211,11 +212,11 @@
       </div>
       <p>Against Cloud Starter at €20 or Pro at €50, that looks unbeatable — and on cash alone, it is. What the table cannot show is that a server is not a product. It is a small production system you now operate: something to update, something to back up, something that stops at 2 a.m. and something whose TLS certificate expires quietly.</p>
 
-      <h2 id="upkeep-hours">The part that is not on the bill</h2>
+      <h2 id="upkeep-hours">What is the part that is not on the bill?</h2>
       <p>n8n asks to be updated at least monthly. Add a backup you have restored at least once, a database that grows, disk and memory checks, and the ordinary hour when a credential stops working. One to three hours a month is a fair range for a single instance, and it does not go down over time.</p>
       <p>Price that at what the hour would otherwise earn. At $65 an hour, two hours is $130 a month against a $40 gap to Cloud Pro. The arithmetic does not bend: self-hosting is a $1,560-a-year decision to save about $475 of subscription — unless the things the subscription does not do are what you actually need.</p>
 
-      <h2 id="breakeven">The break-even, in minutes</h2>
+      <h2 id="breakeven">What is the break-even, in minutes?</h2>
       <p>Restating the same sum as a question you can answer in a week rather than a year:</p>
       <blockquote>Self-hosting is cheaper while the upkeep costs less than the gap between the two bills. Break-even minutes a month = (Cloud price − server cash) ÷ your hourly value × 60.</blockquote>
       <div class="table-scroll">
@@ -232,11 +233,11 @@
       </div>
       <p>Above 50,000 executions a month the comparison changes shape, because Cloud Pro's self-serve ceiling is 50,000 and the next tier is $144 a month or an Enterprise quote. That is the one volume where self-hosting starts to win on cash as well as control — and it is also where maintenance grows, because queue mode adds Postgres and Redis to look after.</p>
 
-      <h2 id="licence">The licence line an agency must not cross</h2>
+      <h2 id="licence">What is the licence line an agency must not cross?</h2>
       <p>Self-hosted n8n is not open source in the usual sense. The Sustainable Use License grants use for your own <em>internal business purposes</em>. Running the Community Edition as something you sell, or hosting it on behalf of clients as a service, is outside that grant and needs a commercial agreement with n8n.</p>
       <p>For an agency this usually means: your own workflows, your own client automations under your own account — internal use. A product where every client gets an n8n instance you operate for them — a conversation with n8n first. Our <a href="n8n-self-host-vs-cloud.html">full n8n comparison</a> covers the licence text and the plan limits in more detail.</p>
 
-      <h2 id="notincluded">What this calculator leaves out</h2>
+      <h2 id="notincluded">What does this calculator leave out?</h2>
       <ul>
         <li><strong>Egress and storage.</strong> Small at these volumes, not zero once execution data and files accumulate.</li>
         <li><strong>A staging copy.</strong> Testing a workflow change against production data usually needs a second instance, and nobody costs the second instance.</li>
@@ -245,7 +246,7 @@
         <li><strong>VAT.</strong> Hetzner and DigitalOcean add it depending on your billing country.</li>
       </ul>
 
-      <h2 id="when">When to self-host anyway</h2>
+      <h2 id="when">When should you self-host anyway?</h2>
       <p>This is not an argument against self-hosting. It is an argument for doing it for the right reason, because the cost is real and the reason should be worth it:</p>
       <ul>
         <li><strong>Custom nodes, bash and Python steps.</strong> Cloud will not run them.</li>
@@ -254,12 +255,12 @@
         <li><strong>Data residency</strong>: a server in a country you choose, rather than the region the vendor offers.</li>
       </ul>
 
-      <h2 id="next">Put your own numbers on the decision</h2>
+      <h2 id="next">How do you put your own numbers on the decision?</h2>
       <p>A hosting decision is one line of a bigger model: what the automation returns, what the platform costs, and what the build consumed. Our workbook is that model with the formulas visible, so a partner can audit the assumption instead of trusting the total.</p>
 
       <div class="callout good">
         <span class="label">Our own tool &middot; bought directly, not an affiliate link</span>
-        <p><strong>AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</strong> — ten sheets, 394 live formulas: net monthly benefit, payback month, 12-month return, break-even adoption and a sensitivity grid. The <strong>Team Pack ($99)</strong> adds five pre-modelled business cases, a business case template and unlimited internal users. On <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/">Whop</a> or <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-calculator">Gumroad</a>; the Team Pack is <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/">here on Whop</a> and <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack">here on Gumroad</a>. A planning model, not accounting advice.</p>
+        <p><strong>AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</strong> — ten sheets, 394 live formulas: net monthly benefit, payback month, 12-month return, break-even adoption and a sensitivity grid. The <strong>Team Pack ($99)</strong> adds five pre-modelled business cases, a business case template and unlimited internal users. On <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-calculator-pack/">Whop</a> or <a href="https://whdgus7.gumroad.com/l/automation-roi-calculator">Gumroad</a>; the Team Pack is <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-team-pack/">here on Whop</a> and <a href="https://whdgus7.gumroad.com/l/automation-roi-team-pack">here on Gumroad</a>. A planning model, not accounting advice.</p>
       </div>
 
       <div class="cta-row">
@@ -268,7 +269,7 @@
         <a class="cta" href="automation-roi-calculator.html">What the automation is worth</a>
       </div>
 
-      <h2 id="faq">Questions this calculator gets</h2>
+      <h2 id="faq">What questions does this calculator get?</h2>
       <h3>How many hours a month does self-hosting really take?</h3>
       <p>One to three for a single instance, and more once queue mode is on. The lower end assumes nothing breaks, which is a monthly assumption rather than a yearly one. Set the slider to 1 and then to 3: the decision usually flips between them, and that is the point.</p>
       <h3>Isn't Cloud expensive at high volume?</h3>
@@ -303,7 +304,7 @@
     <div class="wrap">
       <div class="subscribe-copy">
         <p class="eyebrow">The OpsStack Dispatch</p>
-        <h2>One email when a price actually moves</h2>
+        <h2>Want one email when a price actually moves?</h2>
         <p>New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.</p>
         <p>No drip sequence, no daily nudges, no upsell funnel. One click unsubscribes.</p>
       </div>

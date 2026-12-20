@@ -15,6 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
+<meta property="article:modified_time" content="2026-12-20">
 <link rel="stylesheet" href="styles.css?v=20261219a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
@@ -27,7 +28,7 @@
       "headline": "n8n self-hosted vs n8n Cloud for a 5-person team",
       "description": "A cost breakdown of self-hosted n8n against Cloud Starter and Pro, including maintenance hours, licensing limits and execution caps.",
       "datePublished": "2026-11-22",
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-20",
       "author": { "@type": "Organization", "name": "OpsStack Guide" },
       "publisher": { "@type": "Organization", "name": "OpsStack Guide" },
       "mainEntityOfPage": "https://whdgus1021-png.github.io/opsstack-guide/n8n-self-host-vs-cloud.html"
@@ -110,7 +111,7 @@
         <p>Do not self-host to save money you have not counted in hours. Below, that comes out to roughly 1.5 hours a month before self-hosting loses to Pro.</p>
       </div>
 
-      <h2 id="numbers">The two numbers people compare</h2>
+      <h2 id="numbers">What are the two numbers people compare?</h2>
       <div class="table-scroll">
         <table>
           <caption>n8n Cloud (yearly billing) against a self-hosted server</caption>
@@ -129,7 +130,7 @@
       <p class="tnote">Sources: n8n.io/pricing and digitalocean.com/pricing/droplets, hetzner.com/cloud, all read 22 November 2026. EUR prices are n8n's; cloud hosting is billed in USD at DigitalOcean and EUR at Hetzner.</p>
       <p>On paper it looks absurd: €600 a year against €66. This is the calculation that convinces people to self-host, and it is missing exactly one line — the hours — plus a set of limits that decide whether the cheap Cloud plan is even usable.</p>
 
-      <h2 id="hours">Pricing the hours nobody invoices</h2>
+      <h2 id="hours">How do you price the hours nobody invoices?</h2>
       <p>A self-hosted n8n instance is a small production system. In a normal month it needs: Docker image and n8n version updates (they ship frequently), a database backup you have actually restored once, a certificate that renews itself, disk and memory checks, and an hour of attention when something breaks at the worst moment. For a five-person team that is realistically <strong>1.5–3 hours a month</strong>, spiking on the month something goes wrong.</p>
       <div class="table-scroll">
         <table>
@@ -148,7 +149,7 @@
       <p>At €40 an hour, one hour of maintenance a month already makes self-hosting more expensive than Cloud Pro. That is the honest break-even: <strong>self-hosting wins only if you are below roughly 1.5 hours a month, or if you would not otherwise be billing those hours</strong> — a founder on a Sunday, a technical co-owner, a quiet week.</p>
       <p>There is a second, subtler cost: risk concentration. A Cloud outage is an outage someone else is fixing, and it is on their status page. A self-hosted outage at 6pm on invoice day is yours, including the client conversation.</p>
 
-      <h2 id="limits">The limits that decide this before price does</h2>
+      <h2 id="limits">Which limits decide this before price does?</h2>
       <h3>Five-minute runs (Starter)</h3>
       <p>Cloud Starter caps a single execution at five minutes; Pro allows 40. Self-hosted has no cap beyond your own configuration. Any workflow that pages through a few thousand spreadsheet rows, generates a large PDF, or waits for a human approval will hit Starter's cap and fail mid-run. If that is your workload, Starter is not a cheaper Pro — it is a different product.</p>
       <h3>Five concurrent executions (Starter)</h3>
@@ -158,14 +159,14 @@
       <h3>Logs and saved executions</h3>
       <p>Seven days of execution history on Starter vs 30 on Pro. When a client says "the report was wrong last month", seven days is not enough to reconstruct what happened. Self-hosted keeps whatever you configure, but you are the one storing and pruning it.</p>
 
-      <h2 id="licence">The licence line agencies must not cross</h2>
+      <h2 id="licence">What is the licence line agencies must not cross?</h2>
       <div class="callout warn">
         <span class="label">Read this before you host for a client</span>
         <p>Self-hosted n8n ships under the <strong>Sustainable Use License</strong>, which grants use for your own internal business purposes. <strong>Running n8n as a service for other businesses — hosting a client's workflows on your instance, or reselling it as part of a managed service — is outside that grant</strong> and requires a commercial agreement with n8n. Hosting your own agency's automations is internal use; hosting your client's automations on the same box is where the line sits.</p>
       </div>
       <p>This matters more than it looks, because "we'll put each client in their own project" is the natural agency plan. If the client owns and operates the workflows, the cleanest structure is a Cloud account in the client's name with you as an invited user — they pay €20–50, you do the work, and nobody is running a hosting service on a licence that does not cover it. Confirm the current terms on n8n's licence page before you build a commercial arrangement on top of your reading of them.</p>
 
-      <h2 id="keys">If you do self-host, get these right</h2>
+      <h2 id="keys">If you do self-host, what should you get right?</h2>
       <ul>
         <li><strong>Back up the encryption key with the database.</strong> Credentials are encrypted with the instance key. Rebuild without it and every connection has to be re-authorised — the data is not gone, but your whole integration layer is.</li>
         <li><strong>Use Postgres, not the default SQLite,</strong> once more than one person depends on it. SQLite is fine for a test instance and becomes a liability with backup and concurrency.</li>
@@ -174,7 +175,7 @@
         <li><strong>Put it behind TLS</strong> and do not expose the editor to the open internet without at least basic authentication and a firewall rule.</li>
       </ul>
 
-      <h2 id="breakdown">What we would pick</h2>
+      <h2 id="breakdown">What would we pick?</h2>
       <div class="table-scroll">
         <table>
           <caption>Decision table for a five-person team, November 2026 prices</caption>
@@ -196,7 +197,7 @@
         <p>Start on Cloud Starter for a month with two real client workflows. You will learn whether your slowest workflow fits in five minutes and how often you hit concurrency before you have paid for a server or committed to maintenance. Move to Pro, or to a self-hosted instance, with evidence in hand instead of a spreadsheet guess.</p>
       </div>
 
-      <h2 id="faq">FAQ</h2>
+      <h2 id="faq">What questions do readers ask?</h2>
       <h3>Can an agency host n8n for its clients?</h3>
       <p>Under the Sustainable Use License, self-hosted n8n is licensed for your own internal business purposes. Hosting it as a service you sell, or running client-owned automations on your instance, is outside that grant and needs a commercial agreement with n8n.</p>
       <h3>How much server does five people need?</h3>
@@ -215,7 +216,7 @@
 
       <div class="callout good">
         <span class="label">Our own tool &middot; bought directly, not an affiliate link</span>
-        <p><strong>Want this arithmetic on your own numbers?</strong> We turned the model behind these articles into a spreadsheet: the <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/">AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</a> &mdash; ten sheets, 394 live formulas, a payback month, a 12-month return and a break-even adoption figure &mdash; and a <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/">Team Pack ($99)</a> that adds five pre-modelled business cases and unlimited internal users. It puts a number on the server hours this article cannot price for you, which is the line that decides self-hosting. The same two packs are also on Gumroad: <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-calculator">$49 single pack</a> and <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack">$99 Team Pack</a>. A planning model, not accounting or legal advice.</p>
+        <p><strong>Want this arithmetic on your own numbers?</strong> We turned the model behind these articles into a spreadsheet: the <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-calculator-pack/">AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</a> &mdash; ten sheets, 394 live formulas, a payback month, a 12-month return and a break-even adoption figure &mdash; and a <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-team-pack/">Team Pack ($99)</a> that adds five pre-modelled business cases and unlimited internal users. It puts a number on the server hours this article cannot price for you, which is the line that decides self-hosting. The same two packs are also on Gumroad: <a href="https://whdgus7.gumroad.com/l/automation-roi-calculator">$49 single pack</a> and <a href="https://whdgus7.gumroad.com/l/automation-roi-team-pack">$99 Team Pack</a>. A planning model, not accounting or legal advice.</p>
       </div>
 
       <p class="tnote" style="margin-top:2.5em">Prices from n8n.io/pricing (yearly billing), digitalocean.com/pricing/droplets and hetzner.com/cloud, read 22 November 2026 and re-read on 28 November 2026 (Starter &euro;20, Pro &euro;50, Business &euro;667 unchanged). Licence terms as published by n8n; read the current licence text before relying on it for a commercial arrangement.</p>
@@ -240,7 +241,7 @@
     <div class="wrap">
       <div class="subscribe-copy">
         <p class="eyebrow">The OpsStack Dispatch</p>
-        <h2>One email when a price actually moves</h2>
+        <h2>Want one email when a price actually moves?</h2>
         <p>New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.</p>
         <p>No drip sequence, no daily nudges, no upsell funnel. One click unsubscribes.</p>
       </div>

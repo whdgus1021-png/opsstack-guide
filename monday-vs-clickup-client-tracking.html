@@ -15,6 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
+<meta property="article:modified_time" content="2026-12-20">
 <link rel="stylesheet" href="styles.css?v=20261219a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
@@ -27,7 +28,7 @@
       "headline": "monday.com vs ClickUp for client project tracking",
       "description": "Seat minimums, client guest pricing and automation limits on monday.com and ClickUp, with worked monthly and yearly bills for 5- and 10-person agencies.",
       "datePublished": "2026-11-24",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-20",
       "author": { "@type": "Organization", "name": "OpsStack Guide" },
       "publisher": { "@type": "Organization", "name": "OpsStack Guide" },
       "mainEntityOfPage": "https://whdgus1021-png.github.io/opsstack-guide/monday-vs-clickup-client-tracking.html"
@@ -125,7 +126,7 @@
         <p>monday.com wins when the work is board-shaped and the client wants a timeline: Standard at $12 a seat includes shareable boards and Gantt. But guests consume seats from the fourth, so <strong>Pro at $19 is usually the real comparison</strong> rather than Standard.</p>
       </div>
 
-      <h2 id="plans">The plans, and the limits that decide them</h2>
+      <h2 id="plans">What are the plans, and which limits decide them?</h2>
       <p>Both price per seat and bury the same three things: a seat floor, a guest rule and a monthly automation allowance — read from each vendor's page on 5 December 2026, yearly and monthly.</p>
       <div class="table-scroll">
         <table>
@@ -148,7 +149,7 @@
       </div>
       <p class="tnote">monday.com: $9/$12/$19 billed yearly and $12/$14/$24 billed monthly, with the seat selector starting at three. At that seat count the page also shows a temporary $20-a-month discount on Standard and $30 on Pro, marked here as a promotion. Prices exclude tax and are set by billing country. ClickUp: $12/$25/$120 shown as "regular price", with $9/$17/$100 in effect when billed yearly; actions are counted per Workspace, not per user.</p>
 
-      <h2 id="guests">Client access is what changes the bill</h2>
+      <h2 id="guests">Why does client access change the bill?</h2>
       <p>Agencies buy these tools so a client can open a link and see where the retainer stands. That is a guest in both products — handled very differently.</p>
       <h3>monday.com: three guests, then a quarter of a seat each</h3>
       <p>On Standard, guests are free to three. From the fourth, they are counted in groups of four against paid seats: four to seven guests use one seat, eight to eleven use two. Guests need a different email domain from the account creator — fine for clients, awkward for freelancers on your own domain. Separately, unlimited free viewers from Basic upward give read-only access that never touches the bill.</p>
@@ -159,7 +160,7 @@
         <p>On monday.com's Standard plan the fourth client guest is where the bill starts moving. Carry five or more clients at two contacts each and the guest seats cost about the gap to Pro, where guests are unlimited. Price Pro before committing to Standard.</p>
       </div>
 
-      <h2 id="cost">What a five- and a ten-person agency pays</h2>
+      <h2 id="cost">What does a five- or ten-person agency pay?</h2>
       <p>Two examples from the table, with clients only looking or commenting: five people with five clients and ten client users; ten with eight clients and sixteen.</p>
       <div class="table-scroll">
         <table>
@@ -179,17 +180,17 @@
       <p>Per client per month, the five-person agency pays <strong>$16.80 on monday Standard, $19 on Pro, $9 on ClickUp Core and $17 on Business</strong>; at ten people over eight clients, $21, $23.75, $11.25 and $21.25. The gap between the two Business-class plans is one dollar at five people and twenty at ten — small enough that limits, not price, should decide.</p>
       <p>Two structural differences sit underneath. monday.com's three-seat floor means a two-person studio pays for three seats; ClickUp bills per user, so two people on Core is $18 a month. And every ClickUp member must be on one plan, so each client Workspace is a second subscription.</p>
 
-      <h2 id="diff">Where they differ once you are inside</h2>
+      <h2 id="diff">Where do they differ once you are inside?</h2>
       <p><strong>Automations.</strong> monday.com has none on Free or Basic; Standard gives 250 automation and 250 integration actions a month, and its own help centre warns that allowance is usually gone within days once a recipe notifies several people or maps several columns. Pro multiplies it by a hundred. For client tracking — status emails, deadline moves, form submissions — that is the limit that pushes Standard buyers to Pro. ClickUp counts actions per Workspace: 1,000 on Core with 500 active rules, 10,000 on Business with unlimited rules. Webhook, email and SMS automations start at Business.</p>
       <p><strong>Reporting and history.</strong> monday.com lets dashboards span several boards from Standard, and Pro adds private boards and private docs — the feature that keeps a rate card off a client-visible board. ClickUp includes dashboards from Business (a trial on Core), alongside private views and private docs. ClickUp's activity view keeps seven days on Core and is unlimited only from Business; monday.com keeps a six-month activity log on Standard and a year on Pro. When a client disputes what was agreed in a comment, that history is worth more than the price gap.</p>
       <p><strong>API calls.</strong> monday.com Standard allows 1,000 a day, Pro 10,000; ClickUp's self-serve plans allow 100 a minute. If you pull project data into Looker Studio every morning, monday's daily ceiling arrives sooner than expected across ten boards.</p>
 
-      <h2 id="not">Who should not buy this</h2>
+      <h2 id="not">Who should not buy this?</h2>
       <p><strong>Not monday.com if</strong> you are two people and the seat floor stings, if you expect automations on the cheapest paid plan (Basic has none), or if more than three clients need guest access on Standard — the fourth starts eating seats. Not if your reporting build makes many API calls a day on Standard.</p>
       <p><strong>Not ClickUp if</strong> client reporting matters on a cheap plan: dashboards and timesheets are Business features, so Core is a decoy for that agency. Not if clients must edit in volume — past thirteen guests on a five-person Core Workspace the next becomes a paid seat. Not if you need audit trails, SCIM, custom roles or branded forms; those are Enterprise.</p>
       <p><strong>Not either</strong> if you run under ten active projects and the client only wants a monthly PDF. A shared sheet and a scheduled report will do for a while — our <a href="client-reporting-automation.html">client reporting build</a> covers that route, including the free-tier trap that leaves dashboards a week behind.</p>
 
-      <h2 id="pick">What we would pick</h2>
+      <h2 id="pick">What would we pick?</h2>
       <div class="table-scroll">
         <table>
           <caption>Decision table, November 2026 prices, yearly billing</caption>
@@ -209,7 +210,7 @@
         <p>Run both free plans on the same two client projects for a fortnight, inviting one client as a viewer. You will learn whether the team thinks in boards or spaces and how many automations a normal week burns — before either vendor has your card.</p>
       </div>
 
-      <h2 id="faq">FAQ</h2>
+      <h2 id="faq">What questions do readers ask?</h2>
       <h3>Does monday.com have a minimum number of seats?</h3>
       <p>Yes, three on every paid plan. Free allows two; above that the seat selector starts at three, so a two-person studio pays for three. ClickUp publishes no seat minimum and bills per paid user, though the whole Workspace moves at once.</p>
       <h3>How many client guests can I add for free?</h3>
@@ -227,7 +228,7 @@
 
       <div class="callout good">
         <span class="label">Our own tool &middot; bought directly, not an affiliate link</span>
-        <p><strong>Want this arithmetic on your own numbers?</strong> We turned the model behind these articles into a spreadsheet: the <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/">AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</a> &mdash; ten sheets, 394 live formulas, a payback month, a 12-month return and a break-even adoption figure &mdash; and a <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/">Team Pack ($99)</a> that adds five pre-modelled business cases and unlimited internal users. It prices guest and seat churn as a recurring cost, which is where both vendors' bills drift. The same two packs are also on Gumroad: <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-calculator">$49 single pack</a> and <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack">$99 Team Pack</a>. A planning model, not accounting or legal advice.</p>
+        <p><strong>Want this arithmetic on your own numbers?</strong> We turned the model behind these articles into a spreadsheet: the <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-calculator-pack/">AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</a> &mdash; ten sheets, 394 live formulas, a payback month, a 12-month return and a break-even adoption figure &mdash; and a <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-team-pack/">Team Pack ($99)</a> that adds five pre-modelled business cases and unlimited internal users. It prices guest and seat churn as a recurring cost, which is where both vendors' bills drift. The same two packs are also on Gumroad: <a href="https://whdgus7.gumroad.com/l/automation-roi-calculator">$49 single pack</a> and <a href="https://whdgus7.gumroad.com/l/automation-roi-team-pack">$99 Team Pack</a>. A planning model, not accounting or legal advice.</p>
       </div>
 
       <p class="tnote" style="margin-top:2.5em">Prices from <a href="https://monday.com/pricing" rel="sponsored nofollow noopener" data-aff="monday">monday.com/pricing</a> and <a href="https://clickup.com/pricing" rel="sponsored nofollow noopener" data-aff="clickup">clickup.com/pricing</a>, read 5 December 2026 with the yearly and monthly toggle checked on both. Guest and automation rules from monday.com's support articles "Pricing for guests" and "Automations and integrations pricing", and from ClickUp's help centre on guest roles and automation limits. monday.com prices are USD excluding tax and set by billing country; the promotion above was showing at the three-seat selection on the check date. ClickUp is migrating Workspaces to new plans and says price updates for upgraded Workspaces begin no earlier than January 2027. Corrections: <a href="https://github.com/whdgus1021-png/opsstack-guide/issues">open an issue</a>.</p>
@@ -252,7 +253,7 @@
     <div class="wrap">
       <div class="subscribe-copy">
         <p class="eyebrow">The OpsStack Dispatch</p>
-        <h2>One email when a price actually moves</h2>
+        <h2>Want one email when a price actually moves?</h2>
         <p>New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.</p>
         <p>No drip sequence, no daily nudges, no upsell funnel. One click unsubscribes.</p>
       </div>

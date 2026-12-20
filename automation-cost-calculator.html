@@ -15,6 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
+<meta property="article:modified_time" content="2026-12-20">
 <link rel="stylesheet" href="styles.css?v=20261219a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
@@ -26,7 +27,7 @@
       "name": "Make vs Zapier vs n8n cost calculator",
       "url": "https://whdgus1021-png.github.io/opsstack-guide/automation-cost-calculator.html",
       "applicationCategory": "BusinessApplication",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-20",
       "operatingSystem": "Any browser",
       "browserRequirements": "Requires JavaScript for live results",
       "isAccessibleForFree": true,
@@ -116,7 +117,7 @@
     <div class="wrap">
       <div class="calc" id="calc">
         <div class="calc-head">
-          <h2>Your monthly bill</h2>
+          <h2>What is your monthly bill?</h2>
           <p>Everything is calculated in this page. No account, nothing sent anywhere.</p>
         </div>
         <div class="calc-grid">
@@ -177,7 +178,7 @@
       </div>
 
 
-      <h2 id="counting">What each platform counts, and why the same run has three prices</h2>
+      <h2 id="counting">What does each platform count, and why does the same run have three prices?</h2>
       <p>The three vendors are not selling the same thing. Make sells credits, Zapier sells tasks and n8n sells executions. One run of the six-module workflow in the example above — trigger, read a row, look up a contact, create a record, update a sheet, post to Slack — is billed like this:</p>
       <div class="table-scroll">
         <table>
@@ -192,7 +193,7 @@
       </div>
       <p>That is why a table of "starting prices" tells you almost nothing. Make's $9 and Zapier's $19.99 look comparable until you notice that the first is 10,000 credits and the second is 750 tasks — 1,666 runs of a six-step workflow on one and 150 on the other.</p>
 
-      <h2 id="example">Worked example: 2,000 runs of a six-step workflow</h2>
+      <h2 id="example">What does 2,000 runs of a six-step workflow cost on each platform?</h2>
       <div class="table-scroll">
         <table>
           <caption>Annual billing, list price, read 2 December 2026</caption>
@@ -207,7 +208,7 @@
       </div>
       <p>The Zapier number is not a mistake or a scare quote. 2,000 runs × 5 tasks is 10,000 tasks, and Zapier's published annual rate at that tier is $129. The same work on Make needs 12,000 credits, which is one $9 plan plus two top-up bundles. If your team only ever builds short workflows, this is the whole decision in one line.</p>
 
-      <h2 id="bands">Where the order flips</h2>
+      <h2 id="bands">Where does the order flip?</h2>
       <p>Volumes move the ranking. Holding the workflow at six steps and pricing each platform on its cheapest published plan that fits:</p>
       <div class="table-scroll">
         <table>
@@ -225,12 +226,12 @@
       </div>
       <p>Two things worth noticing. First, n8n's advantage is a step-length advantage, not a volume advantage: at six steps it only overtakes Make somewhere around 26,000 runs a month, and at four steps the crossing point moves further out. Second, above 50,000 executions n8n has no self-serve plan, so "n8n is cheapest at scale" stops being true inside the published grid and you are into an Enterprise quote or a server of your own. Change the step count in the calculator and watch the crossing point move — that is the number that should decide your platform, not the sticker price.</p>
 
-      <h2 id="clients">If every client needs its own workspace</h2>
+      <h2 id="clients">What if every client needs its own workspace?</h2>
       <p>Agencies hit a cost wall that has nothing to do with volume. Make bills per <em>organisation</em>: one plan, one credit pool, one bill. Separate a client's connections and credits into their own organisation and you buy a second plan, however small its usage. Eight clients at Core is $72 a month before anyone has run a scenario.</p>
       <p>Zapier and n8n do not sell that separation below their top tiers in the same way — Zapier's teams and folders share one task pool, n8n's projects share one instance. So the honest comparison for an eight-client agency is not "Make $9 vs Zapier $129"; it is "Make $72 for eight bills nobody has to share, or $29 for Make Teams with one shared pool". The organisation slider above prices the first version; our <a href="make-alternatives-client-sub-accounts.html">Make alternatives for client sub-accounts</a> article prices the second.</p>
           <a href="hubspot-alternatives-recurring-pricing.html">HubSpot alternatives &amp; affiliate terms</a>
 
-      <h2 id="limits">The limits the monthly bill does not show</h2>
+      <h2 id="limits">What limits does the monthly bill not show?</h2>
       <p>A plan that fits your volume on paper can still be the wrong plan, because the ceiling that stops real work is usually not the volume one:</p>
       <ul>
         <li><strong>Make Free</strong> allows 1,000 credits but only two active scenarios, a 15-minute minimum interval and a five-minute run cap. Two scenarios is one real workflow and a test.</li>
@@ -241,7 +242,7 @@
       </ul>
       <p>Our <a href="make-vs-zapier-vs-n8n.html">full comparison</a> goes through each of these against the same test workflow, including the 40-minute execution ceiling and the polling intervals.</p>
 
-      <h2 id="notincluded">What this calculator leaves out</h2>
+      <h2 id="notincluded">What does this calculator leave out?</h2>
       <ul>
         <li><strong>VAT and sales tax.</strong> Every figure is the vendor's list price before tax, which differs by country and by whether you can reclaim it.</li>
         <li><strong>Monthly billing.</strong> All three vendors charge more when you pay month to month. Make shows 15% off for annual, n8n's Starter is $24 a month billed monthly against €20 billed yearly, and Zapier publishes its tiers on the annual rate.</li>
@@ -250,12 +251,12 @@
         <li><strong>Your hours.</strong> Building and maintaining the workflow, and self-hosting n8n, are time — priced in the <a href="n8n-tco-calculator.html">n8n TCO calculator</a> instead.</li>
       </ul>
 
-      <h2 id="next">What to do with the number</h2>
+      <h2 id="next">What should you do with the number?</h2>
       <p>The calculator tells you what the platform charges. The harder figure is what the workflow is worth: the hours it gives back, the hours it takes to build, and the month it pays for itself. That is the model behind our own workbook — the same arithmetic these articles run on, with your numbers in it.</p>
 
       <div class="callout good">
         <span class="label">Our own tool &middot; bought directly, not an affiliate link</span>
-        <p><strong>AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</strong> — ten sheets, 394 live formulas: net monthly benefit, payback month, 12-month return, break-even adoption, and a sensitivity grid across 40–100% adoption. The <strong>Team Pack ($99)</strong> adds five pre-modelled business cases (invoice intake, reporting, lead follow-up, support triage, onboarding), a one-page business case template and unlimited internal users. Both are on <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/">Whop</a> and <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-calculator">Gumroad</a>; the Team Pack is <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/">here on Whop</a> and <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack">here on Gumroad</a>. A planning model, not accounting advice.</p>
+        <p><strong>AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</strong> — ten sheets, 394 live formulas: net monthly benefit, payback month, 12-month return, break-even adoption, and a sensitivity grid across 40–100% adoption. The <strong>Team Pack ($99)</strong> adds five pre-modelled business cases (invoice intake, reporting, lead follow-up, support triage, onboarding), a one-page business case template and unlimited internal users. Both are on <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-calculator-pack/">Whop</a> and <a href="https://whdgus7.gumroad.com/l/automation-roi-calculator">Gumroad</a>; the Team Pack is <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-team-pack/">here on Whop</a> and <a href="https://whdgus7.gumroad.com/l/automation-roi-team-pack">here on Gumroad</a>. A planning model, not accounting advice.</p>
       </div>
 
       <div class="cta-row">
@@ -264,7 +265,7 @@
         <a class="cta" href="zapier-pricing-explained.html">Zapier's 17 task tiers, explained</a>
       </div>
 
-      <h2 id="faq">Questions this calculator gets</h2>
+      <h2 id="faq">What questions does this calculator get?</h2>
       <h3>Is Make really cheaper than Zapier?</h3>
       <p>Per unit of work, yes — by roughly a factor of ten at 2,000 runs of a six-step workflow. The reasons are structural: Make bills the trigger as one cheap credit, and its per-credit rate at the 10,000-credit position is $0.90 against Zapier's $12.90 per 1,000 tasks at the 10,000-task tier. What you buy with the difference is connector coverage, a simpler failure model and a much larger library of pre-built Zaps.</p>
       <h3>Why is n8n cheaper at high volume?</h3>
@@ -300,7 +301,7 @@
     <div class="wrap">
       <div class="subscribe-copy">
         <p class="eyebrow">The OpsStack Dispatch</p>
-        <h2>One email when a price actually moves</h2>
+        <h2>Want one email when a price actually moves?</h2>
         <p>New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.</p>
         <p>No drip sequence, no daily nudges, no upsell funnel. One click unsubscribes.</p>
       </div>

@@ -15,6 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
+<meta property="article:modified_time" content="2026-12-20">
 <link rel="stylesheet" href="styles.css?v=20261219a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
 <script type="application/ld+json">
@@ -27,7 +28,7 @@
       "headline": "Automate the monthly client report with Sheets, Looker Studio and Make",
       "description": "A step-by-step build for a repeatable client reporting stack, with cost per client and the caching behaviour to design around.",
       "datePublished": "2026-11-22",
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-20",
       "author": { "@type": "Organization", "name": "OpsStack Guide" },
       "publisher": { "@type": "Organization", "name": "OpsStack Guide" },
       "mainEntityOfPage": "https://whdgus1021-png.github.io/opsstack-guide/client-reporting-automation.html"
@@ -102,7 +103,7 @@
         <p><strong>Real cost: a day of setup</strong>, and the discipline to keep one column schema for every client instead of a bespoke sheet per account.</p>
       </div>
 
-      <h2 id="cost">What it costs to run, per client</h2>
+      <h2 id="cost">What does it cost to run, per client?</h2>
       <div class="table-scroll">
         <table>
           <caption>Monthly cost of the stack at 8 and 20 clients</caption>
@@ -120,7 +121,7 @@
       <p class="tnote">Make Core: $9/month with annual billing for 10,000 credits, $0.90 per additional 1,000. A month-end workflow that runs once per client per month — a handful of modules, maybe 30–60 credits each — leaves most of the allowance unused. The credits become the constraint only if you also run per-row syncs.</p>
       <p>The honest comparison is not with a $50 reporting tool; it is with the three hours a designer spends rebuilding the same deck every month. At eight clients that is 24 hours, which is half a working week, every month, for a document nobody reads closely.</p>
 
-      <h2 id="schema">Step 1: fix the schema before you touch a chart</h2>
+      <h2 id="schema">Step 1: Why fix the schema before you touch a chart?</h2>
       <p>The reason most reporting builds collapse is that every client gets a slightly different sheet, so every month is a small bespoke job. Pick one row shape and refuse to change it per client. Ours looks like this:</p>
       <div class="table-scroll">
         <table>
@@ -160,7 +161,7 @@
       </div>
       <p>We default to the flat tab. One data source in Looker Studio, one filter dimension, and a month-end append that touches one row per client per channel. Access separation, if a client insists on it, is a separate file with an <code>IMPORTRANGE</code> — not a separate schema.</p>
 
-      <h2 id="looker">Step 3: build one report, copy it</h2>
+      <h2 id="looker">Step 3: How do you build one report and copy it?</h2>
       <p>Connect Looker Studio to the sheet once. Then build a single page that answers six things and stop:</p>
       <ol>
         <li><strong>Month vs previous month</strong> on sessions, leads, and revenue — three scorecards, with the change shown as a number, not a colour.</li>
@@ -177,7 +178,7 @@
         <p>Looker Studio does not read your sheet every time someone opens the report. A Sheets data source has a freshness setting measured in hours, and the default is long enough that a number you corrected this morning may not show this afternoon. Set <strong>data freshness explicitly</strong> on the data source, and remember that the Extract Data connector is the opposite tool: it freezes a snapshot, which is right for a closed month and wrong for a live dashboard. If a client says "these numbers are from last week", this setting is the answer nine times out of ten.</p>
       </div>
 
-      <h2 id="make">Step 4: the month-end workflow</h2>
+      <h2 id="make">Step 4: What does the month-end workflow look like?</h2>
       <p>The Make scenario does four small things and stops. Keep it that small; the temptation to make it clever is what turns a reporting pipeline into a maintenance item.</p>
       <ol>
         <li><strong>Trigger:</strong> schedule, first business day of the month, 07:00 in your timezone.</li>
@@ -188,7 +189,7 @@
       <p>That is about 25–60 credits per client per month on Make's counting. Eight clients is a few hundred credits against a 10,000-credit plan, which is why the whole stack fits in $9.</p>
       <p>Two guardrails worth building on day one: an <strong>error handler</strong> that emails you (not the client) if a step fails, and a <strong>dry-run toggle</strong> in the config tab so you can test the month-end run without emailing eight people.</p>
 
-      <h2 id="effort">What it actually takes, month to month</h2>
+      <h2 id="effort">What does it actually take, month to month?</h2>
       <div class="table-scroll">
         <table>
           <caption>Effort before and after</caption>
@@ -206,7 +207,7 @@
       </div>
       <p>At eight clients that is the difference between about 18 hours and about 3 hours a month. The saving is real, but notice which part did not disappear: the ten minutes where someone decides whether the number is believable. Automating that away is how agencies send reports with a tracking gap in them and spend the next call apologising.</p>
 
-      <h2 id="when">When to stop building and buy</h2>
+      <h2 id="when">When should you stop building and buy?</h2>
       <p>This build has a ceiling, and it is roughly <strong>20 clients or three stakeholders per client</strong>. Past that you want white-labelled domains, per-client logins, scheduled PDFs with your logo, and a way to let a client's marketing manager log in without seeing anyone else's numbers. Those are paid features in dedicated reporting tools, and at that point the subscription is cheaper than the maintenance.</p>
       <p>It also stops being the right answer if a client contract requires row-level security or an audit log of who viewed what. Google Sheets sharing is not that, and no amount of dashboard polish changes it.</p>
 
@@ -217,7 +218,7 @@
         <a class="cta" href="assets/client-report-template.csv" download>Download the sheet template <span class="tag">· CSV</span></a>
       </div>
 
-      <h2 id="faq">FAQ</h2>
+      <h2 id="faq">What questions do readers ask?</h2>
       <h3>How much does this stack cost?</h3>
       <p>$9/month in total: Make Core at $9 (annual billing, 10,000 credits). Sheets and Looker Studio are free. At eight clients that is about $1.13 per client per month.</p>
       <h3>Why does the report show old numbers?</h3>
@@ -229,7 +230,7 @@
 
       <div class="callout good">
         <span class="label">Our own tool &middot; bought directly, not an affiliate link</span>
-        <p><strong>Want this arithmetic on your own numbers?</strong> We turned the model behind these articles into a spreadsheet: the <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/">AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</a> &mdash; ten sheets, 394 live formulas, a payback month, a 12-month return and a break-even adoption figure &mdash; and a <a href="https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/">Team Pack ($99)</a> that adds five pre-modelled business cases and unlimited internal users. It costs the build across seven phases and the running month, so an eight-client report gets a payback date instead of a feeling. The same two packs are also on Gumroad: <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-calculator">$49 single pack</a> and <a href="https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack">$99 Team Pack</a>. A planning model, not accounting or legal advice.</p>
+        <p><strong>Want this arithmetic on your own numbers?</strong> We turned the model behind these articles into a spreadsheet: the <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-calculator-pack/">AI Automation ROI &amp; Ops Cost Calculator Pack ($49)</a> &mdash; ten sheets, 394 live formulas, a payback month, a 12-month return and a break-even adoption figure &mdash; and a <a href="https://whop.com/whdgus1021-png-github-io/automation-roi-team-pack/">Team Pack ($99)</a> that adds five pre-modelled business cases and unlimited internal users. It costs the build across seven phases and the running month, so an eight-client report gets a payback date instead of a feeling. The same two packs are also on Gumroad: <a href="https://whdgus7.gumroad.com/l/automation-roi-calculator">$49 single pack</a> and <a href="https://whdgus7.gumroad.com/l/automation-roi-team-pack">$99 Team Pack</a>. A planning model, not accounting or legal advice.</p>
       </div>
 
       <p class="tnote" style="margin-top:2.5em">Make pricing from make.com/pricing, annual billing, read 22 November 2026. Looker Studio and Google Sheets are free products; their data-freshness behaviour is Google's documented connector setting. Build steps are our own and were assembled from running this stack, not copied from vendor documentation.</p>
@@ -255,7 +256,7 @@
     <div class="wrap">
       <div class="subscribe-copy">
         <p class="eyebrow">The OpsStack Dispatch</p>
-        <h2>One email when a price actually moves</h2>
+        <h2>Want one email when a price actually moves?</h2>
         <p>New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.</p>
         <p>No drip sequence, no daily nudges, no upsell funnel. One click unsubscribes.</p>
       </div>

@@ -28,6 +28,7 @@
 - [About & editorial policy](https://whdgus1021-png.github.io/opsstack-guide/about.html): who publishes the site, how prices are checked, funding, corrections.
 - [Affiliate disclosure](https://whdgus1021-png.github.io/opsstack-guide/affiliate-disclosure.html): which affiliate programmes the site uses and what that does not change.
 - [Privacy](https://whdgus1021-png.github.io/opsstack-guide/privacy.html): what the site collects (email list, address), processor, cookie-free page counts.
+- [Contact](https://whdgus1021-png.github.io/opsstack-guide/contact.html): the contact address (kept only on this page), price corrections and store support.
 
 ## How to cite
 - Name the page and the check date printed on it, e.g. "OpsStack Guide, prices read 1 December 2026".

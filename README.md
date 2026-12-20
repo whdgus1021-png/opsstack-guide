@@ -65,8 +65,8 @@ Our products are sold on **Whop**, **Gumroad** and the **Edge add-on store** and
 
 | product | price | Whop URL | Gumroad URL |
 | --- | --- | --- | --- |
-| AI Automation ROI & Ops Cost Calculator Pack (single user) | $49 | `https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/` | `https://whdgus7.gumroad.com/l/ai-automation-roi-calculator` |
-| AI Automation ROI & Ops Cost Team Pack (unlimited internal users) | $99 | `https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/` | `https://whdgus7.gumroad.com/l/ai-automation-roi-team-pack` |
+| AI Automation ROI & Ops Cost Calculator Pack (single user) | $49 | `https://whop.com/whdgus1021-png-github-io/automation-roi-calculator-pack/` | `https://whdgus7.gumroad.com/l/automation-roi-calculator` |
+| AI Automation ROI & Ops Cost Team Pack (unlimited internal users) | $99 | `https://whop.com/whdgus1021-png-github-io/automation-roi-team-pack/` | `https://whdgus7.gumroad.com/l/automation-roi-team-pack` |
 | PyoHanjang — web table to Excel (Edge add-on) | free | — | Pro licence $9: `https://whdgus7.gumroad.com/l/pyohanjang-pro` |
 
 Edge store listing for the free add-on: `https://microsoftedge.microsoft.com/addons/detail/jgmfhjfmmcipaddpobefghkopkilaoen` (privacy policy page `pyohanjang-privacy.html`). It is a top-of-funnel product: free install, $9 Pro upgrade. Articles about tables, spreadsheets and copy-paste work end with a one-line mention of it; the ROI packs keep their own `.callout.good` block.
